@@ -2,6 +2,41 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1795981682159,
+      "id": "fc7f4470-f6af-4cc4-9587-f3f22ce3fa5e",
+      "name": "The Sulphur Sea",
+      "changes": {
+        "demand": {
+          "from": 3,
+          "to": 2
+        },
+        "holoDemand": {
+          "from": null,
+          "to": 2
+        }
+      },
+      "before": {
+        "valueOverride": null,
+        "holoOverride": null,
+        "demand": 3,
+        "holoDemand": null,
+        "priceStatus": null,
+        "note": "",
+        "confirmed": true
+      },
+      "by": "lilysquared_"
+    },
+    {
+      "at": 1795981682159,
+      "by": "lilysquared_",
+      "byId": "908366777417891921",
+      "action": "approve",
+      "proposal": "1aaa9024-28e8-4202-beb5-6a470b14afb2",
+      "proposalBy": "emeryaku",
+      "proposalById": "610560453705465856",
+      "count": 1
+    },
+    {
       "at": 1795966403571,
       "by": "import",
       "action": "sheet-import",
