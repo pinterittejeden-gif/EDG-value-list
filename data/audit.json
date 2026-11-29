@@ -2,6 +2,44 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1795982214062,
+      "id": "70607b1e-a97c-444a-b598-dbeb9bb2f30b",
+      "name": "frame reframe",
+      "changes": {
+        "value": {
+          "from": 0.4,
+          "to": null
+        },
+        "holo": {
+          "from": 1.4,
+          "to": null
+        },
+        "demand": {
+          "from": 7,
+          "to": null
+        },
+        "holoDemand": {
+          "from": 10,
+          "to": null
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": null
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 0.4,
+        "holoOverride": 1.4,
+        "demand": 7,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "new card so inflated price",
+        "confirmed": true
+      },
+      "by": "lilysquared_"
+    },
+    {
       "at": 1795982182448,
       "id": "ed9c1e0f-05ee-4e4f-84eb-9cb172cd526e",
       "name": "Trickshot",
