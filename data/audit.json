@@ -2,6 +2,28 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1795982443856,
+      "id": "c586d155-f78c-43f6-933c-3c11c4aa6600",
+      "name": "poocubed",
+      "changes": {
+        "value": {
+          "from": 0.72,
+          "to": 0.727
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 0.72,
+        "holoOverride": null,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "A bit of demand bcs of doogs",
+        "confirmed": true
+      },
+      "by": "lilysquared_"
+    },
+    {
       "at": 1795982252570,
       "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
       "name": "METROPOLIS",
