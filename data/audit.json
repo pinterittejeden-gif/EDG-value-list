@@ -2,6 +2,24 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1795982090776,
+      "id": "da77ff62-f03a-40e5-a11c-4753ea7f568a",
+      "name": "Critical Heat",
+      "changes": {
+        "note": true
+      },
+      "before": {
+        "valueOverride": null,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": null,
+        "priceStatus": null,
+        "note": "you found the secret cduking note!\n- cduking",
+        "confirmed": true
+      },
+      "by": "lilysquared_"
+    },
+    {
       "at": 1795982037539,
       "id": "59a49d83-77fd-4890-a04d-689f1947ad16",
       "name": "Damascus",
