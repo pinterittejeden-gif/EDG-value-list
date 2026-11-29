@@ -2,6 +2,24 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1795981818451,
+      "id": "94fddf8f-5edf-4db6-8ba7-9106d5b67d08",
+      "name": "Society",
+      "changes": {
+        "note": true
+      },
+      "before": {
+        "valueOverride": 6,
+        "holoOverride": 23,
+        "demand": 9,
+        "holoDemand": 10,
+        "priceStatus": "fair",
+        "note": "Only popular because former top 1\n\n- cduking",
+        "confirmed": true
+      },
+      "by": "lilysquared_"
+    },
+    {
       "at": 1795981787180,
       "id": "9c12bb17-9512-4771-b6e9-9e51c819ed01",
       "name": "Coalescence",
