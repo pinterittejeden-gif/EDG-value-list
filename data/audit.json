@@ -2,6 +2,32 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1795982037539,
+      "id": "59a49d83-77fd-4890-a04d-689f1947ad16",
+      "name": "Damascus",
+      "changes": {
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 5,
+          "to": 7
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 0.26,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 5,
+        "priceStatus": "fair",
+        "note": "only wanted for index, nothing special",
+        "confirmed": true
+      },
+      "by": "lilysquared_"
+    },
+    {
       "at": 1795981851976,
       "by": "lilysquared_",
       "byId": "908366777417891921",
