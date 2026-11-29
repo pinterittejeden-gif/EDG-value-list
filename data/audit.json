@@ -2,6 +2,16 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1795981851976,
+      "by": "lilysquared_",
+      "byId": "908366777417891921",
+      "action": "reject",
+      "proposal": "2172c5a2-98a5-4649-8df8-48af0d29e117",
+      "proposalBy": "ytforlife_59723",
+      "proposalById": "1426350278944358462",
+      "count": 1
+    },
+    {
       "at": 1795981818451,
       "id": "94fddf8f-5edf-4db6-8ba7-9106d5b67d08",
       "name": "Society",
