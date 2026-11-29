@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1795983015448,
+      "id": "d3a53d45-e7e1-4ec4-9395-441816eb8425",
+      "name": "Solar Flare",
+      "changes": {
+        "holo": {
+          "from": 0.839,
+          "to": null
+        }
+      },
+      "before": {
+        "valueOverride": 0.673,
+        "holoOverride": 0.839,
+        "demand": 8,
+        "holoDemand": 9,
+        "priceStatus": "over",
+        "note": "At least 5 ppl are fighting for most",
+        "confirmed": true
+      },
+      "by": "lilysquared_"
+    },
+    {
       "at": 1795982443856,
       "id": "c586d155-f78c-43f6-933c-3c11c4aa6600",
       "name": "poocubed",
