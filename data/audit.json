@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1795982182448,
+      "id": "ed9c1e0f-05ee-4e4f-84eb-9cb172cd526e",
+      "name": "Trickshot",
+      "changes": {
+        "value": {
+          "from": 0.08,
+          "to": null
+        }
+      },
+      "before": {
+        "valueOverride": 0.08,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": null,
+        "priceStatus": null,
+        "note": "",
+        "confirmed": true
+      },
+      "by": "lilysquared_"
+    },
+    {
       "at": 1795982090776,
       "id": "da77ff62-f03a-40e5-a11c-4753ea7f568a",
       "name": "Critical Heat",
