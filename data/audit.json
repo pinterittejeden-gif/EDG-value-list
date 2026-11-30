@@ -2,6 +2,30 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796065932371,
+      "by": "import",
+      "action": "sheet-import",
+      "url": "https://docs.google.com/spreadsheets/d/1zSUN6pZ-kzTptvaG_gEPOAkldx38Qwuv16_4iNqG1d0/edit?gid=0#gid=0",
+      "priced": 1,
+      "holoPriced": 0,
+      "demands": 0,
+      "holoDemands": 0,
+      "unitValue": 775
+    },
+    {
+      "at": 1796065932371,
+      "by": "sheet",
+      "action": "card",
+      "id": "ed9c1e0f-05ee-4e4f-84eb-9cb172cd526e",
+      "name": "Trickshot",
+      "changes": {
+        "value": {
+          "from": null,
+          "to": 0.161
+        }
+      }
+    },
+    {
       "at": 1795983015448,
       "id": "d3a53d45-e7e1-4ec4-9395-441816eb8425",
       "name": "Solar Flare",
