@@ -1,4 +1,33 @@
 {
   "schema": 1,
-  "proposals": []
+  "proposals": [
+    {
+      "id": "9481901b-53a0-4c21-9708-d48560c5875e",
+      "at": 1796139347044,
+      "by": "revtarded",
+      "byId": "780863683525869599",
+      "kind": "suggestion",
+      "reason": "eco shifting, ppl trading 4 legys w/o many issues for gb",
+      "message": "eco shifting, ppl trading 4 legys w/o many issues for gb",
+      "changes": [
+        {
+          "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
+          "fields": [
+            "valueOverride",
+            "holoOverride",
+            "demand",
+            "holoDemand",
+            "priceStatus"
+          ],
+          "valueOverride": 4,
+          "holoOverride": 11,
+          "demand": 8,
+          "holoDemand": 9,
+          "priceStatus": "fair",
+          "note": ""
+        }
+      ],
+      "images": []
+    }
+  ]
 }
