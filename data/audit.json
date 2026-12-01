@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796103674312,
+      "id": "dbafbb7d-f925-406c-95e1-7298733def71",
+      "name": "Avernus",
+      "changes": {
+        "holo": {
+          "from": 3.871,
+          "to": 4
+        }
+      },
+      "before": {
+        "valueOverride": 1,
+        "holoOverride": 3.871,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "very fair card",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796103658216,
       "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
       "name": "Silent clubstep",
