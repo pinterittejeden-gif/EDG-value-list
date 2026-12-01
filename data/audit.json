@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796103497523,
+      "id": "298bb7f4-38e4-4376-b8b6-8659cf2d2c00",
+      "name": "Anathema",
+      "changes": {
+        "holo": {
+          "from": 4.3,
+          "to": 4.4
+        }
+      },
+      "before": {
+        "valueOverride": 1.1,
+        "holoOverride": 4.3,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796103460745,
       "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
       "name": "Silent clubstep",
