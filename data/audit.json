@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796103428391,
+      "id": "596c8672-afa6-43c3-83f2-2078756a0554",
+      "name": "Subsuming Vortex",
+      "changes": {
+        "value": {
+          "from": 1,
+          "to": 1.4
+        },
+        "holo": {
+          "from": 4.4,
+          "to": 5.4
+        }
+      },
+      "before": {
+        "valueOverride": 1,
+        "holoOverride": 4.4,
+        "demand": 4,
+        "holoDemand": 6,
+        "priceStatus": "under",
+        "note": "who even trades this card?",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796065932371,
       "by": "import",
       "action": "sheet-import",
