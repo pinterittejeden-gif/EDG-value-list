@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796103572214,
+      "id": "9d96d090-5022-4cde-801d-72e03e0b1a1b",
+      "name": "Defeated Circles",
+      "changes": {
+        "value": {
+          "from": 1.2,
+          "to": 1.1
+        }
+      },
+      "before": {
+        "valueOverride": 1.2,
+        "holoOverride": 4.4,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796103534013,
       "id": "45036980-77db-4bb5-9720-59ef3001a12e",
       "name": "andromeda",
