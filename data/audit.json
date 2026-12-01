@@ -2,6 +2,16 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796138938228,
+      "by": "vxef",
+      "byId": "1172223881122152540",
+      "action": "reject",
+      "proposal": "95b6676c-268b-415a-bec8-a4b2afd550d7",
+      "proposalBy": "demairbreathe",
+      "proposalById": "749394722526593085",
+      "count": 1
+    },
+    {
       "at": 1796138409167,
       "by": "demairbreathe",
       "byId": "749394722526593085",

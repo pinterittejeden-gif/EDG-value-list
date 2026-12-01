@@ -1,31 +1,4 @@
 {
   "schema": 1,
-  "proposals": [
-    {
-      "id": "95b6676c-268b-415a-bec8-a4b2afd550d7",
-      "at": 1796138409167,
-      "by": "demairbreathe",
-      "byId": "749394722526593085",
-      "kind": "suggestion",
-      "reason": "personal experience idk",
-      "message": "personal experience idk",
-      "changes": [
-        {
-          "id": "94fddf8f-5edf-4db6-8ba7-9106d5b67d08",
-          "fields": [
-            "holoOverride",
-            "demand",
-            "priceStatus"
-          ],
-          "valueOverride": 6,
-          "holoOverride": 22,
-          "demand": 8,
-          "holoDemand": 10,
-          "priceStatus": "over",
-          "note": "Only popular because former top 1\n\n- cduking\n\nits also peak\n\n- iris"
-        }
-      ],
-      "images": []
-    }
-  ]
+  "proposals": []
 }
