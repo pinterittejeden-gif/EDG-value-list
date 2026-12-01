@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796103460745,
+      "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
+      "name": "Silent clubstep",
+      "changes": {
+        "value": {
+          "from": 1.7,
+          "to": 1.4
+        },
+        "holo": {
+          "from": 6.4,
+          "to": 5.4
+        }
+      },
+      "before": {
+        "valueOverride": 1.7,
+        "holoOverride": 6.4,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "scs is extremely overpaid for, added very often in trades",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796103428391,
       "id": "596c8672-afa6-43c3-83f2-2078756a0554",
       "name": "Subsuming Vortex",
