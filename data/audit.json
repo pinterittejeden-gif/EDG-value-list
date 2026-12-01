@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796103759950,
+      "id": "298bb7f4-38e4-4376-b8b6-8659cf2d2c00",
+      "name": "Anathema",
+      "changes": {
+        "holo": {
+          "from": 4.4,
+          "to": 4.6
+        }
+      },
+      "before": {
+        "valueOverride": 1.1,
+        "holoOverride": 4.4,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796103726056,
       "id": "9ca78081-b7f1-4cd4-b5f8-c87ec4279a3c",
       "name": "Penumbral",
