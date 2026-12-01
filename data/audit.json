@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796103658216,
+      "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
+      "name": "Silent clubstep",
+      "changes": {
+        "value": {
+          "from": 1.4,
+          "to": 1.5
+        }
+      },
+      "before": {
+        "valueOverride": 1.4,
+        "holoOverride": 5.4,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "scs is extremely overpaid for, added very often in trades",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796103632396,
       "id": "7274331e-37b4-4e90-8711-dec7a5d0f00f",
       "name": "KILLSTEALER",
