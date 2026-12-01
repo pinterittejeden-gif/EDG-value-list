@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796103632396,
+      "id": "7274331e-37b4-4e90-8711-dec7a5d0f00f",
+      "name": "KILLSTEALER",
+      "changes": {
+        "value": {
+          "from": 1.4,
+          "to": 1.6
+        }
+      },
+      "before": {
+        "valueOverride": 1.4,
+        "holoOverride": 5,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796103591984,
       "id": "45036980-77db-4bb5-9720-59ef3001a12e",
       "name": "andromeda",
