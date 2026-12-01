@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796103803553,
+      "id": "7274331e-37b4-4e90-8711-dec7a5d0f00f",
+      "name": "KILLSTEALER",
+      "changes": {
+        "holo": {
+          "from": 5,
+          "to": 6
+        }
+      },
+      "before": {
+        "valueOverride": 1.6,
+        "holoOverride": 5,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796103788154,
       "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
       "name": "Silent clubstep",
