@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796103591984,
+      "id": "45036980-77db-4bb5-9720-59ef3001a12e",
+      "name": "andromeda",
+      "changes": {
+        "value": {
+          "from": 1.3,
+          "to": 1.2
+        }
+      },
+      "before": {
+        "valueOverride": 1.3,
+        "holoOverride": 5,
+        "demand": 7,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "very wacky price rating. either overpriced, fair or underpriced, really depends on the trade and context",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796103572214,
       "id": "9d96d090-5022-4cde-801d-72e03e0b1a1b",
       "name": "Defeated Circles",
