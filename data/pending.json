@@ -2,6 +2,33 @@
   "schema": 1,
   "proposals": [
     {
+      "id": "63c526ab-cb36-490c-9082-f24037fe313b",
+      "at": 1796243130404,
+      "by": "person_12011",
+      "byId": "1487881234293067920",
+      "kind": "suggestion",
+      "reason": "One person hoards this card in the dc server making demand go up.",
+      "message": "One person hoards this card in the dc server making demand go up.",
+      "changes": [
+        {
+          "id": "e31148dd-811a-41b9-97ce-36060707882e",
+          "fields": [
+            "valueOverride",
+            "demand",
+            "holoDemand",
+            "priceStatus"
+          ],
+          "valueOverride": 0.019,
+          "holoOverride": null,
+          "demand": 2,
+          "holoDemand": 1,
+          "priceStatus": "over",
+          "note": ""
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "9481901b-53a0-4c21-9708-d48560c5875e",
       "at": 1796139347044,
       "by": "revtarded",
