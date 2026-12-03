@@ -2,6 +2,30 @@
   "schema": 1,
   "proposals": [
     {
+      "id": "5c1aadba-0d6c-4b0a-824c-41ea18f84053",
+      "at": 1796313985597,
+      "by": "ningshawng",
+      "byId": "742639338701062204",
+      "kind": "suggestion",
+      "reason": "I have no idea why holo Society and holo Artemis are still the same. Maybe a few days ago, but come on nobody’s trading them 1:1",
+      "message": "I have no idea why holo Society and holo Artemis are still the same. Maybe a few days ago, but come on nobody’s trading them 1:1",
+      "changes": [
+        {
+          "id": "034634f7-f216-4f34-82dd-003eebd2897e",
+          "fields": [
+            "holoOverride"
+          ],
+          "valueOverride": 7,
+          "holoOverride": 25,
+          "demand": 10,
+          "holoDemand": 10,
+          "priceStatus": "over",
+          "note": "Wanted for index preety much\nless wanted then grief for sure\n8.9/10 imo\n\n- cduking"
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "63c526ab-cb36-490c-9082-f24037fe313b",
       "at": 1796243130404,
       "by": "person_12011",
