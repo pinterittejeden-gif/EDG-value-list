@@ -2,6 +2,30 @@
   "schema": 1,
   "proposals": [
     {
+      "id": "9c3f4ce7-4b3c-4833-807a-994774be1822",
+      "at": 1796373289734,
+      "by": "gweogmd",
+      "byId": "1472142049863270423",
+      "kind": "suggestion",
+      "reason": "I don’t have much of an opinion except that I’ve seen multiple people say grief is 27 legs (some others I have seen say 25 so I think it’s somewhere between 25-27) the biggest examples of people saying 27 are swiffles and proguyz (#3 and #1 players)",
+      "message": "I don’t have much of an opinion except that I’ve seen multiple people say grief is 27 legs (some others I have seen say 25 so I think it’s somewhere between 25-27) the biggest examples of people saying 27 are swiffles and proguyz (#3 and #1 players)",
+      "changes": [
+        {
+          "id": "034634f7-f216-4f34-82dd-003eebd2897e",
+          "fields": [
+            "note"
+          ],
+          "valueOverride": 7,
+          "holoOverride": 23,
+          "demand": 10,
+          "holoDemand": 10,
+          "priceStatus": "over",
+          "note": ""
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "e7d97442-88c1-48e3-9da6-a74868e507b0",
       "at": 1796314699894,
       "by": "ningshawng",
