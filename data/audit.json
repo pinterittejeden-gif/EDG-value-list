@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796390256020,
+      "id": "1085c65b-4d52-45d0-b7dd-f29e94266f4b",
+      "name": "cognitohazard",
+      "changes": {
+        "priceStatus": {
+          "from": "under",
+          "to": "over"
+        }
+      },
+      "before": {
+        "valueOverride": 0.7,
+        "holoOverride": 2.5,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "under",
+        "note": "now that it fell off to epic its somewhat worth a bit more",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796390230695,
       "id": "ae0be266-2806-4af8-9cb1-d962a8a83010",
       "name": "Based After Based",
