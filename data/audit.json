@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796390230695,
+      "id": "ae0be266-2806-4af8-9cb1-d962a8a83010",
+      "name": "Based After Based",
+      "changes": {
+        "priceStatus": {
+          "from": "fair",
+          "to": "under"
+        }
+      },
+      "before": {
+        "valueOverride": 0.7,
+        "holoOverride": 2.9,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "falls out of legendary soon. somewhat better than cognitohazard by a tiny margin",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796390207432,
       "id": "06898192-2f94-4b57-a18b-d95cc73c69e5",
       "name": "Kyouki",
