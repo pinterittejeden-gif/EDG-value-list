@@ -2,6 +2,16 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796395245069,
+      "by": "lilysquared_",
+      "byId": "908366777417891921",
+      "action": "reject",
+      "proposal": "9c3f4ce7-4b3c-4833-807a-994774be1822",
+      "proposalBy": "gweogmd",
+      "proposalById": "1472142049863270423",
+      "count": 1
+    },
+    {
       "at": 1796393015293,
       "id": "034634f7-f216-4f34-82dd-003eebd2897e",
       "name": "Artemis 13",
