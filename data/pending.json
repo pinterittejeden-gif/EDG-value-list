@@ -2,31 +2,6 @@
   "schema": 1,
   "proposals": [
     {
-      "id": "a2a10204-5b7f-418b-9eff-dc6ffa748cea",
-      "at": 1796373530540,
-      "by": "gweogmd",
-      "byId": "1472142049863270423",
-      "kind": "suggestion",
-      "reason": "I don’t have much of an opinion except I have seen multiple players say anywhere between 25 and 27 on value biggest examples of this are both (#1) swiffles and (#3) proguyz saying it is 27 legs value",
-      "message": "I don’t have much of an opinion except I have seen multiple players say anywhere between 25 and 27 on value biggest examples of this are both (#1) swiffles and (#3) proguyz saying it is 27 legs value",
-      "changes": [
-        {
-          "id": "034634f7-f216-4f34-82dd-003eebd2897e",
-          "fields": [
-            "holoOverride",
-            "note"
-          ],
-          "valueOverride": 7,
-          "holoOverride": 27,
-          "demand": 10,
-          "holoDemand": 10,
-          "priceStatus": "over",
-          "note": ""
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "9c3f4ce7-4b3c-4833-807a-994774be1822",
       "at": 1796373289734,
       "by": "gweogmd",

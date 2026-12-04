@@ -2,6 +2,38 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796393015293,
+      "id": "034634f7-f216-4f34-82dd-003eebd2897e",
+      "name": "Artemis 13",
+      "changes": {
+        "holo": {
+          "from": 23,
+          "to": 27
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 7,
+        "holoOverride": 23,
+        "demand": 10,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "Wanted for index preety much\nless wanted then grief for sure\n8.9/10 imo\n\n- cduking",
+        "confirmed": true
+      },
+      "by": "lilysquared_"
+    },
+    {
+      "at": 1796393015293,
+      "by": "lilysquared_",
+      "byId": "908366777417891921",
+      "action": "approve",
+      "proposal": "a2a10204-5b7f-418b-9eff-dc6ffa748cea",
+      "proposalBy": "gweogmd",
+      "proposalById": "1472142049863270423",
+      "count": 1
+    },
+    {
       "at": 1796392952948,
       "by": "lilysquared_",
       "byId": "908366777417891921",
