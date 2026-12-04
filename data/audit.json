@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796389976937,
+      "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
+      "name": "Green Bullet",
+      "changes": {
+        "holo": {
+          "from": 9,
+          "to": 10.5
+        }
+      },
+      "before": {
+        "valueOverride": 3.2,
+        "holoOverride": 9,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "under",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796389958289,
       "id": "84080532-a440-4069-882c-88a286aabee1",
       "name": "ORBIT",
