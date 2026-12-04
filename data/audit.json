@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796390207432,
+      "id": "06898192-2f94-4b57-a18b-d95cc73c69e5",
+      "name": "Kyouki",
+      "changes": {
+        "holo": {
+          "from": 3,
+          "to": 3.2
+        }
+      },
+      "before": {
+        "valueOverride": 0.7,
+        "holoOverride": 3,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796390141112,
       "id": "7b90f819-624d-461a-9987-f1b6a0a54ef2",
       "name": "Ashley Wave Trials",
