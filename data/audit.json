@@ -2,6 +2,16 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796392952948,
+      "by": "lilysquared_",
+      "byId": "908366777417891921",
+      "action": "reject",
+      "proposal": "e7d97442-88c1-48e3-9da6-a74868e507b0",
+      "proposalBy": "ningshawng",
+      "proposalById": "742639338701062204",
+      "count": 1
+    },
+    {
       "at": 1796390256020,
       "id": "1085c65b-4d52-45d0-b7dd-f29e94266f4b",
       "name": "cognitohazard",

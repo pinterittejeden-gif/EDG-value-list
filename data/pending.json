@@ -51,36 +51,6 @@
       "images": []
     },
     {
-      "id": "e7d97442-88c1-48e3-9da6-a74868e507b0",
-      "at": 1796314699894,
-      "by": "ningshawng",
-      "byId": "742639338701062204",
-      "kind": "suggestion",
-      "reason": "More evidence it’s at least 25 - this is an offer I received",
-      "message": "More evidence it’s at least 25 - this is an offer I received",
-      "changes": [
-        {
-          "id": "034634f7-f216-4f34-82dd-003eebd2897e",
-          "fields": [
-            "holoOverride"
-          ],
-          "valueOverride": 7,
-          "holoOverride": 26,
-          "demand": 10,
-          "holoDemand": 10,
-          "priceStatus": "over",
-          "note": "Wanted for index preety much\nless wanted then grief for sure\n8.9/10 imo\n\n- cduking"
-        }
-      ],
-      "images": [
-        {
-          "path": "data/suggestions/e7d97442-88c1-48e3-9da6-a74868e507b0/0.jpg",
-          "type": "image/jpeg",
-          "name": "IMG_2778.jpeg"
-        }
-      ]
-    },
-    {
       "id": "5c1aadba-0d6c-4b0a-824c-41ea18f84053",
       "at": 1796313985597,
       "by": "ningshawng",
