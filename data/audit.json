@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796390098949,
+      "id": "2d363340-d8ae-4049-a729-a5cf50c0252b",
+      "name": "BOOBAWAMBA",
+      "changes": {
+        "holo": {
+          "from": 6.8,
+          "to": 6.2
+        }
+      },
+      "before": {
+        "valueOverride": 1.8,
+        "holoOverride": 6.8,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "fair",
+        "note": "VERY Often used as a filler for higher trades",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796389976937,
       "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
       "name": "Green Bullet",
