@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796562991476,
+      "id": "7b90f819-624d-461a-9987-f1b6a0a54ef2",
+      "name": "Ashley Wave Trials",
+      "changes": {
+        "holo": {
+          "from": 6.2,
+          "to": 5
+        }
+      },
+      "before": {
+        "valueOverride": 1.6,
+        "holoOverride": 6.2,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "this card is the son of a devil\noverpriced as hell",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796562976053,
       "id": "2d363340-d8ae-4049-a729-a5cf50c0252b",
       "name": "BOOBAWAMBA",
