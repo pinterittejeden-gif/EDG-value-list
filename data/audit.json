@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796563265325,
+      "id": "45036980-77db-4bb5-9720-59ef3001a12e",
+      "name": "andromeda",
+      "changes": {
+        "holo": {
+          "from": 5,
+          "to": 4.3
+        }
+      },
+      "before": {
+        "valueOverride": 1.2,
+        "holoOverride": 5,
+        "demand": 7,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "very wacky price rating. either overpriced, fair or underpriced, really depends on the trade and context",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796563251697,
       "id": "298bb7f4-38e4-4376-b8b6-8659cf2d2c00",
       "name": "Anathema",
