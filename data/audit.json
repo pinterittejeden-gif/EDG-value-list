@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796563644983,
+      "id": "ae0be266-2806-4af8-9cb1-d962a8a83010",
+      "name": "Based After Based",
+      "changes": {
+        "holo": {
+          "from": 2.9,
+          "to": 2.5
+        }
+      },
+      "before": {
+        "valueOverride": 0.6,
+        "holoOverride": 2.9,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "under",
+        "note": "falls out of legendary soon. somewhat better than cognitohazard by a tiny margin",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796563603176,
       "id": "ae0be266-2806-4af8-9cb1-d962a8a83010",
       "name": "Based After Based",
