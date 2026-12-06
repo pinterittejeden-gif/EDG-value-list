@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796563109650,
+      "id": "596c8672-afa6-43c3-83f2-2078756a0554",
+      "name": "Subsuming Vortex",
+      "changes": {
+        "holo": {
+          "from": 5.4,
+          "to": 4.4
+        }
+      },
+      "before": {
+        "valueOverride": 1.4,
+        "holoOverride": 5.4,
+        "demand": 4,
+        "holoDemand": 6,
+        "priceStatus": "under",
+        "note": "who even trades this card?",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796563092897,
       "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
       "name": "Silent clubstep",
