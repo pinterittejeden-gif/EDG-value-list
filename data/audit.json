@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796562906804,
+      "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
+      "name": "GRIEF",
+      "changes": {
+        "holo": {
+          "from": 70,
+          "to": 80
+        }
+      },
+      "before": {
+        "valueOverride": 20,
+        "holoOverride": 70,
+        "demand": 10,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "Mostly used for trading, or completing index's\nHolo: just hypergamy bro..",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796485060839,
       "by": "import",
       "action": "sheet-import",
