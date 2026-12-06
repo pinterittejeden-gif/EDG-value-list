@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796563436484,
+      "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
+      "name": "Silent clubstep",
+      "changes": {
+        "holo": {
+          "from": 4.5,
+          "to": 4.6
+        }
+      },
+      "before": {
+        "valueOverride": 1.5,
+        "holoOverride": 4.5,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "scs is extremely overpaid for, added very often in trades",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796563417800,
       "id": "4736d3e3-6166-44eb-941d-d94a5f2d6cc4",
       "name": "Ultra Paracosm",
