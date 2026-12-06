@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796562976053,
+      "id": "2d363340-d8ae-4049-a729-a5cf50c0252b",
+      "name": "BOOBAWAMBA",
+      "changes": {
+        "holo": {
+          "from": 6.2,
+          "to": 5.3
+        }
+      },
+      "before": {
+        "valueOverride": 1.8,
+        "holoOverride": 6.2,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "fair",
+        "note": "VERY Often used as a filler for higher trades",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796562955835,
       "id": "64f09701-c651-41ef-ab1b-96a1c4913bd3",
       "name": "Nullscapes",
