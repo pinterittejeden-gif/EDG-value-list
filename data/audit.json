@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796563057132,
+      "id": "7274331e-37b4-4e90-8711-dec7a5d0f00f",
+      "name": "KILLSTEALER",
+      "changes": {
+        "holo": {
+          "from": 6,
+          "to": 4.8
+        }
+      },
+      "before": {
+        "valueOverride": 1.6,
+        "holoOverride": 6,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796563018392,
       "id": "b986f5e6-2368-40df-9082-060d509d14f1",
       "name": "The Bloop",
