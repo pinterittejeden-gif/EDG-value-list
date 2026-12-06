@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796563576586,
+      "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
+      "name": "METROPOLIS",
+      "changes": {
+        "value": {
+          "from": 1.4,
+          "to": 1.1
+        },
+        "holo": {
+          "from": 5.5,
+          "to": 4.2
+        }
+      },
+      "before": {
+        "valueOverride": 1.4,
+        "holoOverride": 5.5,
+        "demand": 8,
+        "holoDemand": 9,
+        "priceStatus": "over",
+        "note": "lose of value",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796563458492,
       "id": "4736d3e3-6166-44eb-941d-d94a5f2d6cc4",
       "name": "Ultra Paracosm",
