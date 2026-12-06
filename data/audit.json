@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796562940917,
+      "id": "e7d15483-bd3b-48b5-ae5a-1a1538d9d7bf",
+      "name": "Quanteuse processing",
+      "changes": {
+        "holo": {
+          "from": 6.4,
+          "to": 5.5
+        }
+      },
+      "before": {
+        "valueOverride": 2,
+        "holoOverride": 6.4,
+        "demand": 6,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "Often used as a filler for higher trades",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796562906804,
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
       "name": "GRIEF",
