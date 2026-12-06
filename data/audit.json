@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796563603176,
+      "id": "ae0be266-2806-4af8-9cb1-d962a8a83010",
+      "name": "Based After Based",
+      "changes": {
+        "value": {
+          "from": 0.7,
+          "to": 0.6
+        }
+      },
+      "before": {
+        "valueOverride": 0.7,
+        "holoOverride": 2.9,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "under",
+        "note": "falls out of legendary soon. somewhat better than cognitohazard by a tiny margin",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796563576586,
       "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
       "name": "METROPOLIS",
