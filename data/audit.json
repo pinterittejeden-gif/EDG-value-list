@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796563310467,
+      "id": "9d96d090-5022-4cde-801d-72e03e0b1a1b",
+      "name": "Defeated Circles",
+      "changes": {
+        "holo": {
+          "from": 4.3,
+          "to": 4.2
+        }
+      },
+      "before": {
+        "valueOverride": 1.1,
+        "holoOverride": 4.3,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796563296582,
       "id": "9d96d090-5022-4cde-801d-72e03e0b1a1b",
       "name": "Defeated Circles",
