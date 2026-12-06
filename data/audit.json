@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796563251697,
+      "id": "298bb7f4-38e4-4376-b8b6-8659cf2d2c00",
+      "name": "Anathema",
+      "changes": {
+        "holo": {
+          "from": 4.6,
+          "to": 4.3
+        }
+      },
+      "before": {
+        "valueOverride": 1.1,
+        "holoOverride": 4.6,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796563236600,
       "id": "4736d3e3-6166-44eb-941d-d94a5f2d6cc4",
       "name": "Ultra Paracosm",
