@@ -1,18 +1,11 @@
 {
   "schema": 1,
   "syncedAt": 1796570838774,
-  "generatedAt": 1796563644983,
+  "generatedAt": 1796736803239,
   "total": 1657,
   "confirmed": 1631,
   "pending": 26,
   "valued": 105,
   "demandSet": 1631,
-  "revision": 309,
-  "updatedAt": 1796571545125,
-  "pages": 9,
-  "lastChange": {
-    "added": 0,
-    "updated": 0,
-    "touched": 259
-  }
+  "revision": 310
 }

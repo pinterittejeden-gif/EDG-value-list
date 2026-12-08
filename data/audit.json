@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1796736803239,
+      "id": "b0b509de-4eed-4415-b419-a02abdc481c1",
+      "name": "Tidal Wave",
+      "changes": {
+        "holo": {
+          "from": 12,
+          "to": 13
+        }
+      },
+      "before": {
+        "valueOverride": 4,
+        "holoOverride": 12,
+        "demand": 7,
+        "holoDemand": 10,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "endergamerz."
+    },
+    {
       "at": 1796693728150,
       "by": "clinicalburnout",
       "byId": "1540904296865075282",
