@@ -2,6 +2,31 @@
   "schema": 1,
   "proposals": [
     {
+      "id": "53f88a43-09f5-4685-885c-d599bf5aa7ef",
+      "at": 1796693728150,
+      "by": "clinicalburnout",
+      "byId": "1540904296865075282",
+      "kind": "suggestion",
+      "reason": "people get rid of bab its the opposite of demand imo :sob:",
+      "message": "people get rid of bab its the opposite of demand imo :sob:",
+      "changes": [
+        {
+          "id": "ae0be266-2806-4af8-9cb1-d962a8a83010",
+          "fields": [
+            "demand",
+            "holoDemand"
+          ],
+          "valueOverride": 0.6,
+          "holoOverride": 2.5,
+          "demand": 4,
+          "holoDemand": 6,
+          "priceStatus": "under",
+          "note": "falls out of legendary soon. somewhat better than cognitohazard by a tiny margin"
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "5c1aadba-0d6c-4b0a-824c-41ea18f84053",
       "at": 1796313985597,
       "by": "ningshawng",
