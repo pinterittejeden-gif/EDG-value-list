@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "syncedAt": 1796751971292,
+  "syncedAt": 1796844966933,
   "generatedAt": 1796754285935,
   "total": 1658,
   "confirmed": 1631,
   "pending": 27,
   "valued": 105,
   "demandSet": 1631,
-  "revision": 318,
-  "updatedAt": 1796754271147,
+  "revision": 319,
+  "updatedAt": 1796849830144,
   "pages": 9,
   "lastChange": {
-    "added": 1,
+    "added": 0,
     "updated": 0,
-    "touched": 1656
+    "touched": 19
   },
   "sheetImport": {
     "url": "https://docs.google.com/spreadsheets/d/1zSUN6pZ-kzTptvaG_gEPOAkldx38Qwuv16_4iNqG1d0/edit?gid=0#gid=0",
