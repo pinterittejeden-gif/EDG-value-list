@@ -2,6 +2,17 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797031794475,
+      "by": "import",
+      "action": "sheet-import",
+      "url": "https://docs.google.com/spreadsheets/d/1zSUN6pZ-kzTptvaG_gEPOAkldx38Qwuv16_4iNqG1d0/edit?gid=0#gid=0",
+      "priced": 1,
+      "holoPriced": 0,
+      "demands": 0,
+      "holoDemands": 0,
+      "unitValue": 775
+    },
+    {
       "at": 1796949853898,
       "by": "ejb3_",
       "byId": "1453865127513428200",
