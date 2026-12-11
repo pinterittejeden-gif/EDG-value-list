@@ -2,6 +2,31 @@
   "schema": 1,
   "proposals": [
     {
+      "id": "f0bb9cad-e979-4099-9186-72f860bdbf99",
+      "at": 1796949853898,
+      "by": "ejb3_",
+      "byId": "1453865127513428200",
+      "kind": "suggestion",
+      "reason": "None i not hace non",
+      "message": "None i not hace non",
+      "changes": [
+        {
+          "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
+          "fields": [
+            "demand",
+            "holoDemand"
+          ],
+          "valueOverride": 20,
+          "holoOverride": 80,
+          "demand": 1,
+          "holoDemand": null,
+          "priceStatus": "over",
+          "note": "Mostly used for trading, or completing index's\nHolo: just hypergamy bro.."
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "53f88a43-09f5-4685-885c-d599bf5aa7ef",
       "at": 1796693728150,
       "by": "clinicalburnout",
