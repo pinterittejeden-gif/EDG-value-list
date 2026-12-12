@@ -2,6 +2,36 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797104429740,
+      "id": "40bcb305-39c9-45e6-8e79-8e50a3964577",
+      "name": "TIGERS EYE",
+      "changes": {
+        "value": {
+          "from": null,
+          "to": 0.0285
+        },
+        "holo": {
+          "from": null,
+          "to": 0.0855
+        },
+        "demand": {
+          "from": null,
+          "to": 3
+        },
+        "confirmed": true
+      },
+      "before": {
+        "valueOverride": null,
+        "holoOverride": null,
+        "demand": null,
+        "holoDemand": null,
+        "priceStatus": null,
+        "note": "",
+        "confirmed": false
+      },
+      "by": "zrissy"
+    },
+    {
       "at": 1797104324273,
       "id": "993a6939-b6bc-4136-9772-e69b1c84c87b",
       "name": "Curare",
