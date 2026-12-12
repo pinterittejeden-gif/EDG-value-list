@@ -2,6 +2,17 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797103986371,
+      "by": "vxef",
+      "byId": "1172223881122152540",
+      "action": "roles",
+      "owner": 0,
+      "admins": 1,
+      "mods": 3,
+      "helpers": 1,
+      "blocked": 0
+    },
+    {
       "at": 1797031794475,
       "by": "import",
       "action": "sheet-import",
