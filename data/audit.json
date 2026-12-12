@@ -2,6 +2,41 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797103998677,
+      "id": "ae0be266-2806-4af8-9cb1-d962a8a83010",
+      "name": "Based After Based",
+      "changes": {
+        "demand": {
+          "from": 5,
+          "to": 4
+        },
+        "holoDemand": {
+          "from": 7,
+          "to": 6
+        }
+      },
+      "before": {
+        "valueOverride": 0.6,
+        "holoOverride": 2.5,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "under",
+        "note": "falls out of legendary soon. somewhat better than cognitohazard by a tiny margin",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797103998677,
+      "by": "vxef",
+      "byId": "1172223881122152540",
+      "action": "approve",
+      "proposal": "53f88a43-09f5-4685-885c-d599bf5aa7ef",
+      "proposalBy": "clinicalburnout",
+      "proposalById": "1540904296865075282",
+      "count": 1
+    },
+    {
       "at": 1797103986371,
       "by": "vxef",
       "byId": "1172223881122152540",
