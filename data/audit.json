@@ -2,6 +2,37 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797104276431,
+      "id": "5095bed6-806c-4963-9b0d-d120e9a0e7f4",
+      "name": "Amok",
+      "changes": {
+        "value": {
+          "from": null,
+          "to": 5.5
+        },
+        "demand": {
+          "from": null,
+          "to": 9
+        },
+        "priceStatus": {
+          "from": null,
+          "to": "fair"
+        },
+        "note": true,
+        "confirmed": true
+      },
+      "before": {
+        "valueOverride": null,
+        "holoOverride": null,
+        "demand": null,
+        "holoDemand": null,
+        "priceStatus": null,
+        "note": "",
+        "confirmed": false
+      },
+      "by": "lilysquared_"
+    },
+    {
       "at": 1797104141113,
       "by": "lilysquared_",
       "byId": "908366777417891921",
