@@ -2,6 +2,36 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797104324273,
+      "id": "993a6939-b6bc-4136-9772-e69b1c84c87b",
+      "name": "Curare",
+      "changes": {
+        "value": {
+          "from": null,
+          "to": 0.0485
+        },
+        "holo": {
+          "from": null,
+          "to": 0.0146
+        },
+        "demand": {
+          "from": null,
+          "to": 3
+        },
+        "confirmed": true
+      },
+      "before": {
+        "valueOverride": null,
+        "holoOverride": null,
+        "demand": null,
+        "holoDemand": null,
+        "priceStatus": null,
+        "note": "",
+        "confirmed": false
+      },
+      "by": "zrissy"
+    },
+    {
       "at": 1797104276431,
       "id": "5095bed6-806c-4963-9b0d-d120e9a0e7f4",
       "name": "Amok",
