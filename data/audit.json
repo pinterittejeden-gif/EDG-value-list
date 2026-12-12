@@ -2,6 +2,17 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797113443904,
+      "by": "import",
+      "action": "sheet-import",
+      "url": "https://docs.google.com/spreadsheets/d/1zSUN6pZ-kzTptvaG_gEPOAkldx38Qwuv16_4iNqG1d0/edit?gid=0#gid=0",
+      "priced": 1,
+      "holoPriced": 0,
+      "demands": 0,
+      "holoDemands": 0,
+      "unitValue": 775
+    },
+    {
       "at": 1797104429740,
       "id": "40bcb305-39c9-45e6-8e79-8e50a3964577",
       "name": "TIGERS EYE",
