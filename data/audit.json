@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797273568293,
+      "id": "7b90f819-624d-461a-9987-f1b6a0a54ef2",
+      "name": "Ashley Wave Trials",
+      "changes": {
+        "value": {
+          "from": 1.6,
+          "to": 1.5
+        }
+      },
+      "before": {
+        "valueOverride": 1.6,
+        "holoOverride": 5,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "this card is the son of a devil\noverpriced as hell",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1797273475430,
       "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
       "name": "Green Bullet",
