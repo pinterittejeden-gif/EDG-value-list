@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797273475430,
+      "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
+      "name": "Green Bullet",
+      "changes": {
+        "value": {
+          "from": 3.2,
+          "to": 3.5
+        },
+        "demand": {
+          "from": 6,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 3.2,
+        "holoOverride": 10.5,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "under",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1797273349264,
       "id": "458bbbdb-a121-4a8f-a7a4-5ea68be04484",
       "name": "Every End",
