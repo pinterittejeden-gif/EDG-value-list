@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797273264003,
+      "id": "64f09701-c651-41ef-ab1b-96a1c4913bd3",
+      "name": "Nullscapes",
+      "changes": {
+        "value": {
+          "from": 2.2,
+          "to": 2
+        }
+      },
+      "before": {
+        "valueOverride": 2.2,
+        "holoOverride": 6,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "Often used as a filler for higher trades",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1797113443904,
       "by": "import",
       "action": "sheet-import",
