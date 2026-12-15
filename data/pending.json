@@ -2,6 +2,35 @@
   "schema": 1,
   "proposals": [
     {
+      "id": "238b8e7c-96bb-4c31-872a-2622b2836454",
+      "at": 1797295542928,
+      "by": "person_12011",
+      "byId": "1487881234293067920",
+      "kind": "suggestion",
+      "reason": "I have it now",
+      "message": "I have it now",
+      "changes": [
+        {
+          "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
+          "fields": [
+            "valueOverride",
+            "holoOverride",
+            "demand",
+            "holoDemand",
+            "priceStatus",
+            "note"
+          ],
+          "valueOverride": 6,
+          "holoOverride": 16,
+          "demand": 4,
+          "holoDemand": 5,
+          "priceStatus": null,
+          "note": "It sucks cuz i got it now"
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "3b9657c6-8664-4efa-899a-8b23a7388be7",
       "at": 1797295450813,
       "by": "person_12011",
