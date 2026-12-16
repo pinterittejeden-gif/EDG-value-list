@@ -2,63 +2,6 @@
   "schema": 1,
   "proposals": [
     {
-      "id": "238b8e7c-96bb-4c31-872a-2622b2836454",
-      "at": 1797295542928,
-      "by": "person_12011",
-      "byId": "1487881234293067920",
-      "kind": "suggestion",
-      "reason": "I have it now",
-      "message": "I have it now",
-      "changes": [
-        {
-          "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
-          "fields": [
-            "valueOverride",
-            "holoOverride",
-            "demand",
-            "holoDemand",
-            "priceStatus",
-            "note"
-          ],
-          "valueOverride": 6,
-          "holoOverride": 16,
-          "demand": 4,
-          "holoDemand": 5,
-          "priceStatus": null,
-          "note": "It sucks cuz i got it now"
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "3b9657c6-8664-4efa-899a-8b23a7388be7",
-      "at": 1797295450813,
-      "by": "person_12011",
-      "byId": "1487881234293067920",
-      "kind": "suggestion",
-      "reason": "Its good trust",
-      "message": "Its good trust",
-      "changes": [
-        {
-          "id": "d3a53d45-e7e1-4ec4-9395-441816eb8425",
-          "fields": [
-            "valueOverride",
-            "demand",
-            "holoDemand",
-            "priceStatus",
-            "note"
-          ],
-          "valueOverride": 400,
-          "holoOverride": null,
-          "demand": 0,
-          "holoDemand": 0,
-          "priceStatus": null,
-          "note": "I felt like it"
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "5c1aadba-0d6c-4b0a-824c-41ea18f84053",
       "at": 1796313985597,
       "by": "ningshawng",
@@ -78,33 +21,6 @@
           "holoDemand": 10,
           "priceStatus": "over",
           "note": "Wanted for index preety much\nless wanted then grief for sure\n8.9/10 imo\n\n- cduking"
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "63c526ab-cb36-490c-9082-f24037fe313b",
-      "at": 1796243130404,
-      "by": "person_12011",
-      "byId": "1487881234293067920",
-      "kind": "suggestion",
-      "reason": "One person hoards this card in the dc server making demand go up.",
-      "message": "One person hoards this card in the dc server making demand go up.",
-      "changes": [
-        {
-          "id": "e31148dd-811a-41b9-97ce-36060707882e",
-          "fields": [
-            "valueOverride",
-            "demand",
-            "holoDemand",
-            "priceStatus"
-          ],
-          "valueOverride": 0.019,
-          "holoOverride": null,
-          "demand": 2,
-          "holoDemand": 1,
-          "priceStatus": "over",
-          "note": ""
         }
       ],
       "images": []
