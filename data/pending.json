@@ -2,6 +2,30 @@
   "schema": 1,
   "proposals": [
     {
+      "id": "02793b45-91c5-48ec-b036-30a9315fd0bd",
+      "at": 1797465619531,
+      "by": "idyvist",
+      "byId": "758877387151900762",
+      "kind": "suggestion",
+      "reason": "Constantly gets well above its current value, practically no one will give it away for 20-22",
+      "message": "Constantly gets well above its current value, practically no one will give it away for 20-22",
+      "changes": [
+        {
+          "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
+          "fields": [
+            "valueOverride"
+          ],
+          "valueOverride": 23,
+          "holoOverride": 80,
+          "demand": 10,
+          "holoDemand": 10,
+          "priceStatus": "over",
+          "note": "Mostly used for trading, or completing index's\nHolo: just hypergamy bro.."
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "c1d398bd-8ed3-4caf-9c9c-d0ba18d3fe2a",
       "at": 1797465378632,
       "by": "snowiigd",
