@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797724556373,
+      "id": "f9158d5d-ecda-414c-a507-b8eb99d4d99f",
+      "name": "Thinking Space II",
+      "changes": {
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 5.5,
+        "holoOverride": 18,
+        "demand": 8,
+        "holoDemand": 9,
+        "priceStatus": "over",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797724402833,
       "id": "b0c5c3a8-02a4-4a64-ad6f-46253ff77c9a",
       "name": "KOCMOC",
