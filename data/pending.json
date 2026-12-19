@@ -53,30 +53,6 @@
       "images": []
     },
     {
-      "id": "c1d398bd-8ed3-4caf-9c9c-d0ba18d3fe2a",
-      "at": 1797465378632,
-      "by": "snowiigd",
-      "byId": "1543271812182315098",
-      "kind": "suggestion",
-      "reason": "people want tung 🥹",
-      "message": "people want tung 🥹",
-      "changes": [
-        {
-          "id": "7544cdf8-4882-4a54-ba7b-201d983b9174",
-          "fields": [
-            "demand"
-          ],
-          "valueOverride": null,
-          "holoOverride": null,
-          "demand": 2,
-          "holoDemand": null,
-          "priceStatus": null,
-          "note": ""
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "5c1aadba-0d6c-4b0a-824c-41ea18f84053",
       "at": 1796313985597,
       "by": "ningshawng",
