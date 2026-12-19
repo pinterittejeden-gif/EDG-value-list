@@ -2,6 +2,40 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797724346821,
+      "id": "e31148dd-811a-41b9-97ce-36060707882e",
+      "name": "Acu",
+      "changes": {
+        "value": {
+          "from": null,
+          "to": 0.02
+        },
+        "holo": {
+          "from": null,
+          "to": 0.06
+        },
+        "demand": {
+          "from": 1,
+          "to": 2
+        },
+        "holoDemand": {
+          "from": null,
+          "to": 3
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": null,
+        "holoOverride": null,
+        "demand": 1,
+        "holoDemand": null,
+        "priceStatus": null,
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797724304054,
       "id": "7544cdf8-4882-4a54-ba7b-201d983b9174",
       "name": "Tung Tung Sahurcles",
