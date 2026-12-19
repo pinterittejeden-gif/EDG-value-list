@@ -6,7 +6,7 @@ A community value list and demand tracker for [demongacha.com](https://demongach
 - **Demand is a separate axis** from value. Normal and holo copies each have a demand score (D to S), and demand never changes a card's value on its own.
 - Holo values come from the community sheet where known, and otherwise default to **3x** value.
 - Top-tier values, holo values and demand are based on the community value spreadsheet credited below.
-- New cards are added automatically by a scheduled GitHub Action as **pending**, and still show the curve value and tier-seeded demand until a moderator confirms them.
+- New cards are added automatically by a scheduled GitHub Action with their curve value and tier-seeded demand.
 - **Only people you choose can edit.** Everyone signs in with **Discord**. You add editors by **Discord ID** in the admin panel. Only **vxef** gets the admin panel. No one needs a GitHub token.
 
 ## Deploy to GitHub Pages
@@ -120,7 +120,7 @@ The sheet is sparse by design (it carries the high end, not every common), so lo
 
 - updates official fields (rank, points, site value, tier, drop chance, thumbnails, tags, description),
 - preserves every hand edit,
-- appends **new cards as pending** (curve value and tier-seeded demand shown),
+- appends **new cards** with curve value and tier-seeded demand,
 - marks cards that disappeared from the source as inactive instead of deleting them,
 - commits only when something changed.
 

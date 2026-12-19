@@ -129,8 +129,5 @@ export function officialCard(card, now) {
 }
 
 export function blankNewCard(card, now) {
-  return {
-    ...officialCard(card, now),
-    confirmed: false
-  };
+  return officialCard(card, now);
 }
