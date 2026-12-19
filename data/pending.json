@@ -2,6 +2,33 @@
   "schema": 1,
   "proposals": [
     {
+      "id": "d4cfd075-af74-49b9-b88b-e312bbbe6db2",
+      "at": 1797699870172,
+      "by": "vatira4",
+      "byId": "1227748486804410391",
+      "kind": "suggestion",
+      "reason": "alot of overpays usually for this card usually for a legendary",
+      "message": "alot of overpays usually for this card usually for a legendary",
+      "changes": [
+        {
+          "id": "488d1d33-47df-4e76-af49-915eccc315fa",
+          "fields": [
+            "valueOverride",
+            "demand",
+            "holoDemand",
+            "priceStatus"
+          ],
+          "valueOverride": 1,
+          "holoOverride": null,
+          "demand": 8,
+          "holoDemand": 6,
+          "priceStatus": "over",
+          "note": ""
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "02793b45-91c5-48ec-b036-30a9315fd0bd",
       "at": 1797465619531,
       "by": "idyvist",
