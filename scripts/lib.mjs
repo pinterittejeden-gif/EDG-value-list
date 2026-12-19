@@ -131,8 +131,6 @@ export function officialCard(card, now) {
 export function blankNewCard(card, now) {
   return {
     ...officialCard(card, now),
-    confirmed: false,
-    demand: null,
-    demandSource: null
+    confirmed: false
   };
 }

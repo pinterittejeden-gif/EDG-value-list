@@ -137,23 +137,29 @@
     }
     return unitRank || (pts.length ? pts[pts.length - 1].rank : 25);
   }
+  function seedDemandForTier(tier) {
+    var seeds = { Apex: 10, Mythic: 9, Legendary: 8, Epic: 7, Rare: 5, Uncommon: 3, Common: 1 };
+    return seeds[tier] != null ? seeds[tier] : null;
+  }
   function displayValue(card) {
-    if (!card || card.confirmed === false) return null;
+    if (!card) return null;
     if (card.valueOverride != null) return num(card.valueOverride);
     return curveValue(card.rank);
   }
   function holoOf(card) {
-    if (!card || card.confirmed === false) return null;
+    if (!card) return null;
     if (card.holoOverride != null) return num(card.holoOverride);
     var v = displayValue(card);
     return v == null ? null : v * 3;
   }
   function normalDemandOf(card) {
-    if (!card || card.confirmed === false) return null;
-    return card.demand == null ? null : num(card.demand);
+    if (!card) return null;
+    if (card.demand != null) return num(card.demand);
+    if (card.confirmed === false) return seedDemandForTier(card.tier);
+    return null;
   }
   function holoDemandOf(card) {
-    if (!card || card.confirmed === false) return null;
+    if (!card) return null;
     return card.holoDemand == null ? null : num(card.holoDemand);
   }
   function demandOf(card) {
