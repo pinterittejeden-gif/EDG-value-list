@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797724569356,
+      "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
+      "name": "GRIEF",
+      "changes": {
+        "holoDemand": {
+          "from": 9,
+          "to": 10
+        }
+      },
+      "before": {
+        "valueOverride": 20,
+        "holoOverride": 80,
+        "demand": 8,
+        "holoDemand": 9,
+        "priceStatus": "over",
+        "note": "Mostly used for trading, or completing index's\nHolo: just hypergamy bro..",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797724556373,
       "id": "f9158d5d-ecda-414c-a507-b8eb99d4d99f",
       "name": "Thinking Space II",
