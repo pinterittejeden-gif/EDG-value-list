@@ -2,6 +2,28 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797730071851,
+      "id": "21bb5019-d59c-4f9b-94de-281cf4b0ced7",
+      "name": "LIMBO",
+      "changes": {
+        "value": {
+          "from": 0.83,
+          "to": 0.6
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 0.83,
+        "holoOverride": null,
+        "demand": 8,
+        "holoDemand": 9,
+        "priceStatus": "over",
+        "note": "😍😍😍😍😍😍😍😍😍😍😍 overpriced rn bcs of vapestinct",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797729821704,
       "id": "72bf2c18-1299-408b-bca2-3da986956632",
       "name": "KOSETSU",
