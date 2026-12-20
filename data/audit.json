@@ -2,6 +2,35 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797724875926,
+      "id": "06898192-2f94-4b57-a18b-d95cc73c69e5",
+      "name": "Kyouki",
+      "changes": {
+        "demand": {
+          "from": 6,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 6
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 0.7,
+        "holoOverride": 3.2,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797724852613,
       "id": "9d96d090-5022-4cde-801d-72e03e0b1a1b",
       "name": "Defeated Circles",
