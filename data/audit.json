@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797729821704,
+      "id": "72bf2c18-1299-408b-bca2-3da986956632",
+      "name": "KOSETSU",
+      "changes": {
+        "value": {
+          "from": 6.35,
+          "to": 0.635
+        }
+      },
+      "before": {
+        "valueOverride": 6.35,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 5,
+        "priceStatus": "fair",
+        "note": "An epic card used to trade legendaries. also used in alot of trading for holos",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797729810172,
       "id": "51200df7-7a51-455c-b2c8-25cc6f6f0114",
       "name": "NervHell",
