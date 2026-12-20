@@ -2,6 +2,177 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797726907236,
+      "id": "4736d3e3-6166-44eb-941d-d94a5f2d6cc4",
+      "name": "Ultra Paracosm",
+      "changes": {
+        "value": {
+          "from": 1.3,
+          "to": 1
+        },
+        "holo": {
+          "from": 4.4,
+          "to": 3.5
+        }
+      },
+      "before": {
+        "valueOverride": 1.3,
+        "holoOverride": 4.4,
+        "demand": 7,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
+      "at": 1797726907236,
+      "id": "45036980-77db-4bb5-9720-59ef3001a12e",
+      "name": "andromeda",
+      "changes": {
+        "value": {
+          "from": 1.2,
+          "to": 1
+        },
+        "holo": {
+          "from": 4.4,
+          "to": 3.5
+        }
+      },
+      "before": {
+        "valueOverride": 1.2,
+        "holoOverride": 4.4,
+        "demand": 7,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "very wacky price rating. either overpriced, fair or underpriced, really depends on the trade and context",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
+      "at": 1797726907236,
+      "id": "298bb7f4-38e4-4376-b8b6-8659cf2d2c00",
+      "name": "Anathema",
+      "changes": {
+        "value": {
+          "from": 1.1,
+          "to": 1
+        },
+        "holo": {
+          "from": 4.3,
+          "to": 3.5
+        }
+      },
+      "before": {
+        "valueOverride": 1.1,
+        "holoOverride": 4.3,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
+      "at": 1797726907236,
+      "id": "9d96d090-5022-4cde-801d-72e03e0b1a1b",
+      "name": "Defeated Circles",
+      "changes": {
+        "value": {
+          "from": 1.1,
+          "to": 1
+        },
+        "holo": {
+          "from": 4.2,
+          "to": 3.5
+        }
+      },
+      "before": {
+        "valueOverride": 1.1,
+        "holoOverride": 4.2,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
+      "at": 1797726907236,
+      "id": "dbafbb7d-f925-406c-95e1-7298733def71",
+      "name": "Avernus",
+      "changes": {
+        "holo": {
+          "from": 4,
+          "to": 3.5
+        }
+      },
+      "before": {
+        "valueOverride": 1,
+        "holoOverride": 4,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "very fair card",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
+      "at": 1797726907236,
+      "id": "a94a4e9e-c3e6-4d65-a77d-1533b33cd05d",
+      "name": "FOREST OF SPIKES",
+      "changes": {
+        "value": {
+          "from": 0.9,
+          "to": 1
+        },
+        "holo": {
+          "from": 3.6,
+          "to": 3.5
+        }
+      },
+      "before": {
+        "valueOverride": 0.9,
+        "holoOverride": 3.6,
+        "demand": 6,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "A filler card for higher trades",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
+      "at": 1797726907236,
+      "id": "4ae11fe6-fd93-4a4b-8481-3048d3edf736",
+      "name": "Acheron",
+      "changes": {
+        "value": {
+          "from": 0.9,
+          "to": 1
+        },
+        "holo": {
+          "from": 3.7,
+          "to": 3.5
+        }
+      },
+      "before": {
+        "valueOverride": 0.9,
+        "holoOverride": 3.7,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797726792170,
       "id": "9ca78081-b7f1-4cd4-b5f8-c87ec4279a3c",
       "name": "Penumbral",
