@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761075200,
+      "id": "59a49d83-77fd-4890-a04d-689f1947ad16",
+      "name": "Damascus",
+      "changes": {
+        "holo": {
+          "from": 0.89,
+          "to": 0.748
+        }
+      },
+      "before": {
+        "valueOverride": 0.187,
+        "holoOverride": 0.89,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "only wanted for index, nothing special\n\nive seen some ppl saythat holo rainbow level = cool (agreed)\n- iris",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797761069755,
       "id": "7b90f819-624d-461a-9987-f1b6a0a54ef2",
       "name": "Ashley Wave Trials",
@@ -11016,35 +11037,6 @@
     {
       "id": "94000633-1b00-4e52-ae77-48fab8aecf9d",
       "name": "Edge of Destiny",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "64b042d2-a084-4a84-83c6-fcc830e84a2e",
-      "name": "Losing Your Mind",
       "changes": {
         "demand": {
           "from": 7,
