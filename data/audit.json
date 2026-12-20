@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739470433,
+      "id": "210ae17a-e6bf-4851-91be-85501194dbf3",
+      "name": "Voltage (ThePurgatory)",
+      "changes": {
+        "value": {
+          "from": 0.6067,
+          "to": 0.3067
+        }
+      },
+      "before": {
+        "valueOverride": 0.6067,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "An epic card used to trade legendaries",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739461260,
       "id": "db14f08e-b813-475f-8518-6cdcd7db20b9",
       "name": "BLAZEIT",
@@ -11256,33 +11277,6 @@
       "owner": 0,
       "admins": 1,
       "mods": 2
-    },
-    {
-      "id": "78d2148c-d0eb-468e-979a-aee250514f02",
-      "name": "ANNIHILATED",
-      "changes": {
-        "value": {
-          "from": 67,
-          "to": null
-        },
-        "demand": {
-          "from": 10,
-          "to": null
-        },
-        "holoDemand": {
-          "from": 10,
-          "to": null
-        }
-      },
-      "before": {
-        "valueOverride": 67,
-        "holoOverride": null,
-        "demand": 10,
-        "holoDemand": 10,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
     }
   ]
 }
