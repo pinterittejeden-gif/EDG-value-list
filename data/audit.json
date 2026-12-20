@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797728176025,
+      "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
+      "name": "Silent clubstep",
+      "changes": {
+        "priceStatus": {
+          "from": "fair",
+          "to": "over"
+        }
+      },
+      "before": {
+        "valueOverride": 1.2,
+        "holoOverride": 4.6,
+        "demand": 7,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "ehh random kid level",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797728154790,
       "id": "596c8672-afa6-43c3-83f2-2078756a0554",
       "name": "Subsuming Vortex",
