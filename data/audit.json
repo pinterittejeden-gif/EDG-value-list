@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739686360,
+      "id": "4cfb07b5-3e6e-4d7e-9833-d7f013a85064",
+      "name": "The Plunge",
+      "changes": {
+        "value": {
+          "from": 0.436,
+          "to": 0.336
+        }
+      },
+      "before": {
+        "valueOverride": 0.436,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739678269,
       "id": "0e3577a5-b567-4ea0-b39b-43920d3b7caf",
       "name": "Sevvend Clubstep",
@@ -11211,31 +11232,6 @@
         "confirmed": true
       },
       "by": "proguyz78"
-    },
-    {
-      "id": "3237ed55-fa08-43ae-a93e-bd485ffe8d55",
-      "name": "THE JET ENGINE",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.25
-        },
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
     }
   ]
 }
