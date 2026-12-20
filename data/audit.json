@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797738674735,
+      "id": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
+      "name": "ORDINARY",
+      "changes": {
+        "value": {
+          "from": 0.489,
+          "to": 0.32
+        }
+      },
+      "before": {
+        "valueOverride": 0.489,
+        "holoOverride": null,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "Popular level by vit12 (aka. Daily Dose of GD), wanted alot,",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797738643802,
       "id": "9ca78081-b7f1-4cd4-b5f8-c87ec4279a3c",
       "name": "Penumbral",
