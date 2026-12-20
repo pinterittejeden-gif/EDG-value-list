@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739496782,
+      "id": "c40aeba7-841e-47e8-8c05-9e02dddedb83",
+      "name": "Loops of Fury",
+      "changes": {
+        "value": {
+          "from": 0.59,
+          "to": 0.345
+        }
+      },
+      "before": {
+        "valueOverride": 0.59,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739479686,
       "id": "56d52163-e3e2-4357-9843-29002b100e07",
       "name": "NOMAD",
@@ -11261,34 +11282,6 @@
       "owner": 0,
       "admins": 1,
       "mods": 3
-    },
-    {
-      "id": "78d2148c-d0eb-468e-979a-aee250514f02",
-      "name": "ANNIHILATED",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 165.22
-        },
-        "demand": {
-          "from": null,
-          "to": 10
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 10
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": null,
-        "holoDemand": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
     }
   ]
 }
