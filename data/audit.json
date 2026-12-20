@@ -2,6 +2,40 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797771634404,
+      "id": "581d8714-28e4-4f11-ab8a-e7ebcbd76b2e",
+      "name": "Dajski",
+      "changes": {
+        "value": {
+          "from": null,
+          "to": 200
+        },
+        "demand": {
+          "from": 7,
+          "to": 9
+        },
+        "holoDemand": {
+          "from": null,
+          "to": 9
+        },
+        "priceStatus": {
+          "from": null,
+          "to": "over"
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": null,
+        "holoOverride": null,
+        "demand": 7,
+        "holoDemand": null,
+        "priceStatus": null,
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797768925602,
       "by": "import",
       "action": "sheet-import",
@@ -11008,27 +11042,6 @@
         "value": {
           "from": null,
           "to": 0.528
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193481442,
-      "id": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
-      "name": "Deadlier Clubstep",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.537
         }
       },
       "before": {
