@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761134414,
+      "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
+      "name": "METROPOLIS",
+      "changes": {
+        "value": {
+          "from": 1.2,
+          "to": 1
+        },
+        "holo": {
+          "from": 3.4,
+          "to": 3.5
+        }
+      },
+      "before": {
+        "valueOverride": 1.2,
+        "holoOverride": 3.4,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "slightly overpriced as it still has less cards in circulation then most other legendary cards",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797761106615,
       "id": "9e4fe89f-e634-41f6-a1d7-c388d426856b",
       "name": "Decks Dark",
@@ -11009,35 +11034,6 @@
       },
       "before": {
         "valueOverride": 0.232,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
-      "name": "Stellar Night",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
         "holoOverride": null,
         "demand": 7,
         "holoDemand": null,
