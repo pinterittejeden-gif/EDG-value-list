@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739510692,
+      "id": "68f7dca1-2735-431b-84f5-5fe940e27da8",
+      "name": "Fracture",
+      "changes": {
+        "value": {
+          "from": 0.58,
+          "to": 0.34
+        }
+      },
+      "before": {
+        "valueOverride": 0.58,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739496782,
       "id": "c40aeba7-841e-47e8-8c05-9e02dddedb83",
       "name": "Loops of Fury",
@@ -11273,15 +11294,6 @@
         "confirmed": true
       },
       "by": "purnaciroberto"
-    },
-    {
-      "at": 1795102979089,
-      "by": "vxef",
-      "byId": "1172223881122152540",
-      "action": "roles",
-      "owner": 0,
-      "admins": 1,
-      "mods": 3
     }
   ]
 }
