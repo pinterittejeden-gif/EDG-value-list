@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761337401,
+      "id": "7b90f819-624d-461a-9987-f1b6a0a54ef2",
+      "name": "Ashley Wave Trials",
+      "changes": {
+        "value": {
+          "from": 1.4,
+          "to": 1.5
+        }
+      },
+      "before": {
+        "valueOverride": 1.4,
+        "holoOverride": 5,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "this card is the son of a devil\noverpriced as hell\nrecently its value has gone down",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797761306686,
       "id": "cfad0fb6-7ff9-4c8d-841b-d9cf2221443d",
       "name": "SARYYX NEVER CLEAR",
@@ -10929,35 +10950,6 @@
     {
       "id": "51200df7-7a51-455c-b2c8-25cc6f6f0114",
       "name": "NervHell",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "c40aeba7-841e-47e8-8c05-9e02dddedb83",
-      "name": "Loops of Fury",
       "changes": {
         "demand": {
           "from": 7,
