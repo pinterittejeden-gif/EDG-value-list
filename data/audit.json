@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761461140,
+      "id": "9ca78081-b7f1-4cd4-b5f8-c87ec4279a3c",
+      "name": "Penumbral",
+      "changes": {
+        "holo": {
+          "from": 4.3,
+          "to": 4
+        }
+      },
+      "before": {
+        "valueOverride": 1.1,
+        "holoOverride": 4.3,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "under",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797761363254,
       "id": "596c8672-afa6-43c3-83f2-2078756a0554",
       "name": "Subsuming Vortex",
@@ -10960,26 +10981,6 @@
       "proposalBy": "sillypersoniguess",
       "proposalById": "1533018753112215634",
       "count": 1
-    },
-    {
-      "id": "84080532-a440-4069-882c-88a286aabee1",
-      "name": "ORBIT",
-      "changes": {
-        "demand": {
-          "from": 6,
-          "to": 7
-        }
-      },
-      "before": {
-        "valueOverride": 3.2,
-        "holoOverride": 10,
-        "demand": 6,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
     }
   ]
 }
