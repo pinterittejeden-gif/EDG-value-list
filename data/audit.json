@@ -2,6 +2,22 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761196974,
+      "id": "2c273751-18cc-4871-87e4-5a1a9879e05e",
+      "name": "Infinite Chaos",
+      "changes": {},
+      "before": {
+        "valueOverride": 0.2,
+        "holoOverride": 0.8,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797761134414,
       "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
       "name": "METROPOLIS",
@@ -11005,35 +11021,6 @@
       },
       "before": {
         "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
-      "name": "BRITNEY NO SCLEARS",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 0.232,
         "holoOverride": null,
         "demand": 7,
         "holoDemand": null,
