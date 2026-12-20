@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739046148,
+      "id": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
+      "name": "CHIL",
+      "changes": {
+        "value": {
+          "from": 0.7,
+          "to": 0.34
+        }
+      },
+      "before": {
+        "valueOverride": 0.7,
+        "holoOverride": null,
+        "demand": 8,
+        "holoDemand": 7,
+        "priceStatus": "over",
+        "note": "People know it becayse it was the hardest level with the letter \"C\" at the begining",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739031933,
       "id": "a7dce4c2-1503-4a62-94b5-15afaf40e0dc",
       "name": "Prismline",
@@ -11231,17 +11252,6 @@
     },
     {
       "at": 1795097478584,
-      "by": "import",
-      "action": "sheet-import",
-      "url": "https://docs.google.com/spreadsheets/d/1zSUN6pZ-kzTptvaG_gEPOAkldx38Qwuv16_4iNqG1d0/edit?gid=0#gid=0",
-      "priced": 45,
-      "holoPriced": 36,
-      "demands": 42,
-      "holoDemands": 34,
-      "unitValue": 775
-    },
-    {
-      "at": 1795096966224,
       "by": "import",
       "action": "sheet-import",
       "url": "https://docs.google.com/spreadsheets/d/1zSUN6pZ-kzTptvaG_gEPOAkldx38Qwuv16_4iNqG1d0/edit?gid=0#gid=0",
