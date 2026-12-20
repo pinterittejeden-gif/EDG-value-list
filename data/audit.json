@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761521598,
+      "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
+      "name": "Silent clubstep",
+      "changes": {
+        "holo": {
+          "from": 4.6,
+          "to": 4.5
+        }
+      },
+      "before": {
+        "valueOverride": 1.3,
+        "holoOverride": 4.6,
+        "demand": 7,
+        "holoDemand": 7,
+        "priceStatus": "over",
+        "note": "ehh random kid level",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797761512258,
       "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
       "name": "Silent clubstep",
@@ -10984,14 +11005,6 @@
         "confirmed": true
       },
       "by": "vxef"
-    },
-    {
-      "at": 1795122783753,
-      "by": "sillypersoniguess",
-      "byId": "1533018753112215634",
-      "action": "suggest",
-      "proposal": "80196136-6c50-4968-8be0-22dcaf18659f",
-      "count": 1
     }
   ]
 }
