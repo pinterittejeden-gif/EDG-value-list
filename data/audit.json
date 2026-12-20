@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739031933,
+      "id": "a7dce4c2-1503-4a62-94b5-15afaf40e0dc",
+      "name": "Prismline",
+      "changes": {
+        "value": {
+          "from": 0.612,
+          "to": 0.312
+        }
+      },
+      "before": {
+        "valueOverride": 0.612,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "under",
+        "note": "preety niche level",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739018156,
       "id": "ca07a223-dd23-437a-8aed-03a5df95f863",
       "name": "zorin",
