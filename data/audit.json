@@ -2,6 +2,36 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797728813302,
+      "id": "345a0d2d-b272-4f17-9264-4ef3407f5314",
+      "name": "walter white",
+      "changes": {
+        "demand": {
+          "from": null,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": null,
+          "to": 6
+        },
+        "priceStatus": {
+          "from": null,
+          "to": "fair"
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": null,
+        "holoOverride": null,
+        "demand": null,
+        "holoDemand": null,
+        "priceStatus": null,
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797728780028,
       "id": "345a0d2d-b272-4f17-9264-4ef3407f5314",
       "name": "walter white",
