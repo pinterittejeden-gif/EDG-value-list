@@ -2,6 +2,22 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761988488,
+      "id": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
+      "name": "ORDINARY",
+      "changes": {},
+      "before": {
+        "valueOverride": 0.164,
+        "holoOverride": 0.656,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "Popular level by vit12 (aka. Daily Dose of GD), wanted alot,",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797761910793,
       "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
       "name": "Silent clubstep",
@@ -11006,27 +11022,6 @@
         "value": {
           "from": null,
           "to": 0.58
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193354043,
-      "id": "c40aeba7-841e-47e8-8c05-9e02dddedb83",
-      "name": "Loops of Fury",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.57
         }
       },
       "before": {
