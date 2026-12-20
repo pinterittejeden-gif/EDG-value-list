@@ -2,6 +2,31 @@
   "schema": 1,
   "proposals": [
     {
+      "id": "98a33931-c881-46c3-9162-a938d7889880",
+      "at": 1797789382679,
+      "by": "ziad_exe",
+      "byId": "1112057769391046657",
+      "kind": "suggestion",
+      "reason": "i feel like ar13 is too low reg value, shud b a bit higher",
+      "message": "i feel like ar13 is too low reg value, shud b a bit higher",
+      "changes": [
+        {
+          "id": "034634f7-f216-4f34-82dd-003eebd2897e",
+          "fields": [
+            "valueOverride",
+            "holoOverride"
+          ],
+          "valueOverride": 8,
+          "holoOverride": 28,
+          "demand": 9,
+          "holoDemand": 10,
+          "priceStatus": "over",
+          "note": ""
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "5c1aadba-0d6c-4b0a-824c-41ea18f84053",
       "at": 1796313985597,
       "by": "ningshawng",
