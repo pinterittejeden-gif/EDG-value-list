@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797760842834,
+      "id": "fe68a17e-503f-4d9c-bec0-fde6bd847a69",
+      "name": "Make Paul Dance",
+      "changes": {
+        "value": {
+          "from": 0.25,
+          "to": 0.196
+        }
+      },
+      "before": {
+        "valueOverride": 0.25,
+        "holoOverride": 1,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "Making him dance rn",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797760783589,
       "id": "67708587-274e-4de8-9be9-55385bbcbc9f",
       "name": "Slaughterhouse ",
@@ -11076,35 +11097,6 @@
     {
       "id": "7d12b962-b2e5-4e36-97f5-9b1da3db7b19",
       "name": "CHROMACAVE",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "5dd207e6-8773-471c-a153-4fae56250ad4",
-      "name": "Wavterminal",
       "changes": {
         "demand": {
           "from": 7,
