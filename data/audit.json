@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797760711934,
+      "id": "2d363340-d8ae-4049-a729-a5cf50c0252b",
+      "name": "BOOBAWAMBA",
+      "changes": {
+        "value": {
+          "from": 1.9,
+          "to": 1.7
+        },
+        "holo": {
+          "from": 5.5,
+          "to": 5
+        }
+      },
+      "before": {
+        "valueOverride": 1.9,
+        "holoOverride": 5.5,
+        "demand": 7,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "nice card ig",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797760549235,
       "id": "24d0f430-f42f-45b9-af35-b6eea34be7df",
       "name": "The Lightning Rod",
@@ -10980,21 +11005,6 @@
       "action": "suggest",
       "proposal": "cb444b4f-beb2-497d-9764-aaf08c24dbd3",
       "count": 1
-    },
-    {
-      "id": "fe68a17e-503f-4d9c-bec0-fde6bd847a69",
-      "name": "Make Paul Dance",
-      "changes": {},
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 6,
-        "priceStatus": "fair",
-        "note": "Making him dance rn",
-        "confirmed": true
-      },
-      "by": "dashipoh"
     }
   ]
 }
