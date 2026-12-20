@@ -2,6 +2,35 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797724852613,
+      "id": "9d96d090-5022-4cde-801d-72e03e0b1a1b",
+      "name": "Defeated Circles",
+      "changes": {
+        "demand": {
+          "from": 8,
+          "to": 6
+        },
+        "holoDemand": {
+          "from": 10,
+          "to": 8
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 1.1,
+        "holoOverride": 4.2,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797724569356,
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
       "name": "GRIEF",
