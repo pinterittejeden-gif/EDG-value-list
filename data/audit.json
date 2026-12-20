@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739583131,
+      "id": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
+      "name": "Deadlier Clubstep",
+      "changes": {
+        "value": {
+          "from": 0.537,
+          "to": 0.337
+        }
+      },
+      "before": {
+        "valueOverride": 0.537,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739574954,
       "id": "4fac9298-93ae-4553-abe9-72a562567318",
       "name": "MINUSdry",
@@ -11259,25 +11280,6 @@
         "confirmed": true
       },
       "by": "purnaciroberto"
-    },
-    {
-      "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
-      "name": "GRIEF",
-      "changes": {
-        "demand": {
-          "from": 9,
-          "to": 10
-        }
-      },
-      "before": {
-        "valueOverride": 20,
-        "holoOverride": 70,
-        "demand": 9,
-        "holoDemand": 10,
-        "note": "Mostly used for trading, or completing index's\nHolo: just hypergamy bro..",
-        "confirmed": true
-      },
-      "by": "proguyz78"
     }
   ]
 }
