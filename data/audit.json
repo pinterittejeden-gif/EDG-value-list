@@ -2,6 +2,39 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797762195872,
+      "id": "b0c5c3a8-02a4-4a64-ad6f-46253ff77c9a",
+      "name": "KOCMOC",
+      "changes": {
+        "value": {
+          "from": 0.3,
+          "to": 0.36
+        },
+        "holo": {
+          "from": 1.2,
+          "to": 2.8
+        },
+        "demand": {
+          "from": 6,
+          "to": 7
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.3,
+        "holoOverride": 1.2,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797762066395,
       "id": "3237ed55-fa08-43ae-a93e-bd485ffe8d55",
       "name": "THE JET ENGINE",
@@ -11006,27 +11039,6 @@
         "value": {
           "from": null,
           "to": 0.539
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193435006,
-      "id": "c59d6dce-489a-40b2-aa8e-e91ff760fc2e",
-      "name": "Calibrate",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.565
         }
       },
       "before": {
