@@ -2,6 +2,22 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739140190,
+      "id": "68de8323-1894-46b9-9d39-cda105d81155",
+      "name": "Maniacal Chains",
+      "changes": {},
+      "before": {
+        "valueOverride": 0.372,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "Most normal, highest epic card. preety rare",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739083107,
       "id": "70810896-8147-445f-82d0-028cce2297da",
       "name": "Master of Puppets",
@@ -11283,15 +11299,6 @@
         "confirmed": true
       },
       "by": "lilysquared_"
-    },
-    {
-      "at": 1795101015856,
-      "by": "vxef",
-      "byId": "1172223881122152540",
-      "action": "roles",
-      "owner": 0,
-      "admins": 1,
-      "mods": 1
     }
   ]
 }
