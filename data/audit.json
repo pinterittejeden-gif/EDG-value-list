@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797729611322,
+      "id": "c40aeba7-841e-47e8-8c05-9e02dddedb83",
+      "name": "Loops of Fury",
+      "changes": {
+        "value": {
+          "from": 0.57,
+          "to": 0.59
+        }
+      },
+      "before": {
+        "valueOverride": 0.57,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797729591499,
       "id": "210ae17a-e6bf-4851-91be-85501194dbf3",
       "name": "Voltage (ThePurgatory)",
