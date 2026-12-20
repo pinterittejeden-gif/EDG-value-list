@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797738776153,
+      "id": "52df535a-4674-4af7-8004-bcd5453883a9",
+      "name": "The Yangire",
+      "changes": {
+        "value": {
+          "from": 0.266,
+          "to": 0.223
+        }
+      },
+      "before": {
+        "valueOverride": 0.266,
+        "holoOverride": null,
+        "demand": 8,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "A popular level built and verified by Dorami (one of the most popular Korean GD C.C)",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797738764688,
       "id": "d7373b5b-fa60-4b67-9683-cf3c1f088a8d",
       "name": "Climax",
