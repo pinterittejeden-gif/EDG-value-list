@@ -2,6 +2,36 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797729445833,
+      "id": "cfb5fb27-a0d8-48bc-8ed9-bae291e24f1a",
+      "name": "Eyes in the Water",
+      "changes": {
+        "value": {
+          "from": 0.7,
+          "to": 0.6
+        },
+        "demand": {
+          "from": 8,
+          "to": 6
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 0.7,
+        "holoOverride": null,
+        "demand": 8,
+        "holoDemand": 6,
+        "priceStatus": "over",
+        "note": "really popular learny level",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797729394186,
       "id": "64f09701-c651-41ef-ab1b-96a1c4913bd3",
       "name": "Nullscapes",
