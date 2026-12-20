@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797729482620,
+      "id": "1178244d-6482-4ef5-a299-c022eb193757",
+      "name": "CONVULSION",
+      "changes": {
+        "value": {
+          "from": 0.65,
+          "to": 0.58
+        }
+      },
+      "before": {
+        "valueOverride": 0.65,
+        "holoOverride": null,
+        "demand": 4,
+        "holoDemand": 3,
+        "priceStatus": "fair",
+        "note": "An epic card used to trade legendaries",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797729467659,
       "id": "007000f3-c6b4-440a-a4b3-af7e86e132e9",
       "name": "Firework",
