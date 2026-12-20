@@ -2,6 +2,35 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797725093407,
+      "id": "3d351b86-3762-4eee-95aa-8dbd16189531",
+      "name": "Menace",
+      "changes": {
+        "demand": {
+          "from": 6,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 10,
+          "to": 7
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 0.8,
+        "holoOverride": 3.2,
+        "demand": 6,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797725016761,
       "id": "7274331e-37b4-4e90-8711-dec7a5d0f00f",
       "name": "KILLSTEALER",
