@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797729467659,
+      "id": "007000f3-c6b4-440a-a4b3-af7e86e132e9",
+      "name": "Firework",
+      "changes": {
+        "demand": {
+          "from": 6,
+          "to": 8
+        }
+      },
+      "before": {
+        "valueOverride": 0.87,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "a popular level both created and verified by Trick that might be worth to increase the value of the trade",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797729445833,
       "id": "cfb5fb27-a0d8-48bc-8ed9-bae291e24f1a",
       "name": "Eyes in the Water",
