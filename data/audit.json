@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761816460,
+      "id": "7274331e-37b4-4e90-8711-dec7a5d0f00f",
+      "name": "KILLSTEALER",
+      "changes": {
+        "holo": {
+          "from": 4,
+          "to": 4.6
+        }
+      },
+      "before": {
+        "valueOverride": 1.2,
+        "holoOverride": 4,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797761779425,
       "id": "d7373b5b-fa60-4b67-9683-cf3c1f088a8d",
       "name": "Climax",
@@ -10990,27 +11011,6 @@
         "demand": 6,
         "holoDemand": 9,
         "priceStatus": "fair",
-        "note": "Often used as a filler for higher trades",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1795124071983,
-      "id": "64f09701-c651-41ef-ab1b-96a1c4913bd3",
-      "name": "Nullscapes",
-      "changes": {
-        "holo": {
-          "from": 8.4,
-          "to": 6.6
-        }
-      },
-      "before": {
-        "valueOverride": 2.2,
-        "holoOverride": 8.4,
-        "demand": 8,
-        "holoDemand": 10,
-        "priceStatus": "over",
         "note": "Often used as a filler for higher trades",
         "confirmed": true
       },
