@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761363254,
+      "id": "596c8672-afa6-43c3-83f2-2078756a0554",
+      "name": "Subsuming Vortex",
+      "changes": {
+        "value": {
+          "from": 1.1,
+          "to": 1.2
+        }
+      },
+      "before": {
+        "valueOverride": 1.1,
+        "holoOverride": 4,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "under",
+        "note": "filler card",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797761354788,
       "id": "7274331e-37b4-4e90-8711-dec7a5d0f00f",
       "name": "KILLSTEALER",
@@ -10959,14 +10980,6 @@
         "confirmed": true
       },
       "by": "vxef"
-    },
-    {
-      "at": 1795122479442,
-      "by": "sillypersoniguess",
-      "byId": "1533018753112215634",
-      "action": "suggest",
-      "proposal": "0bcc30a8-4ec1-4ebf-94ba-9ca2271a1b5c",
-      "count": 1
     }
   ]
 }
