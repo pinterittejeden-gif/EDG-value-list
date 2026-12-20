@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797773158238,
+      "id": "581d8714-28e4-4f11-ab8a-e7ebcbd76b2e",
+      "name": "Dajski",
+      "changes": {
+        "value": {
+          "from": 200,
+          "to": 1
+        }
+      },
+      "before": {
+        "valueOverride": 200,
+        "holoOverride": null,
+        "demand": 9,
+        "holoDemand": 9,
+        "priceStatus": "over",
+        "note": "currently overpayed for",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797771634404,
       "id": "581d8714-28e4-4f11-ab8a-e7ebcbd76b2e",
       "name": "Dajski",
@@ -11033,27 +11054,6 @@
         "confirmed": true
       },
       "by": "endergamerz."
-    },
-    {
-      "at": 1795193517114,
-      "id": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
-      "name": "The Hallucination",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.528
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
     }
   ]
 }
