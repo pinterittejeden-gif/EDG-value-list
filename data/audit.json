@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739415546,
+      "id": "f79695b9-ddb2-46ab-bef6-a231917db6d5",
+      "name": "Apocalyptic Trilogy",
+      "changes": {
+        "value": {
+          "from": 0.635,
+          "to": 0.285
+        }
+      },
+      "before": {
+        "valueOverride": 0.635,
+        "holoOverride": null,
+        "demand": 4,
+        "holoDemand": 5,
+        "priceStatus": "fair",
+        "note": "An epic card used to trade legendaries",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739140190,
       "id": "68de8323-1894-46b9-9d39-cda105d81155",
       "name": "Maniacal Chains",
@@ -11280,25 +11301,6 @@
         "confirmed": true
       },
       "by": "vxef"
-    },
-    {
-      "id": "78d2148c-d0eb-468e-979a-aee250514f02",
-      "name": "ANNIHILATED",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 67
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": null,
-        "holoDemand": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "lilysquared_"
     }
   ]
 }
