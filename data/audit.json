@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797729535120,
+      "id": "72bf2c18-1299-408b-bca2-3da986956632",
+      "name": "KOSETSU",
+      "changes": {
+        "value": {
+          "from": 0.703,
+          "to": 0.575
+        }
+      },
+      "before": {
+        "valueOverride": 0.703,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 5,
+        "priceStatus": "fair",
+        "note": "An epic card used to trade legendaries. also used in alot of trading for holos",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797729521871,
       "id": "99bfbecd-4821-4914-85fd-dd0bb613510e",
       "name": "Silentlocked",
