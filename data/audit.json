@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797725596808,
+      "id": "b55de8a2-94d8-41c1-a933-17124e4461e9",
+      "name": "Antarctic Lights",
+      "changes": {
+        "demand": {
+          "from": 7,
+          "to": 6
+        }
+      },
+      "before": {
+        "valueOverride": 3,
+        "holoOverride": 8,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "under",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797725543776,
       "id": "795f5f4f-4b8b-4e65-9eb6-dc09a66e6fb5",
       "name": "Flamewall",
