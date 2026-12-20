@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797762001572,
+      "id": "9484f345-fbfb-4d82-bb6b-faa642aa3d80",
+      "name": "Sinister Silence",
+      "changes": {
+        "value": {
+          "from": 0.25,
+          "to": 0.16
+        },
+        "holo": {
+          "from": 1,
+          "to": 0.64
+        }
+      },
+      "before": {
+        "valueOverride": 0.25,
+        "holoOverride": 1,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "only wanted for %100 holo",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797761988488,
       "id": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
       "name": "ORDINARY",
@@ -11010,27 +11035,6 @@
         "holoDemand": 8,
         "priceStatus": "fair",
         "note": "A bit of demand bcs of doogs",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193379791,
-      "id": "68f7dca1-2735-431b-84f5-5fe940e27da8",
-      "name": "Fracture",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.58
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
         "confirmed": true
       },
       "by": "purnaciroberto"
