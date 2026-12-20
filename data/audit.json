@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797760988244,
+      "id": "9e4fe89f-e634-41f6-a1d7-c388d426856b",
+      "name": "Decks Dark",
+      "changes": {
+        "value": {
+          "from": 0.25,
+          "to": 0.182
+        },
+        "holo": {
+          "from": 1,
+          "to": 0.546
+        }
+      },
+      "before": {
+        "valueOverride": 0.25,
+        "holoOverride": 1,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "not any specialty, just for index, unknown level",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797760918602,
       "id": "59a49d83-77fd-4890-a04d-689f1947ad16",
       "name": "Damascus",
@@ -11060,35 +11085,6 @@
     {
       "id": "33f22458-6142-45b2-a45e-9cc488be8304",
       "name": "Collapse (Nexel)",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "46351fca-4eee-46c3-a8ac-c9f3d930e89d",
-      "name": "Belladonna",
       "changes": {
         "demand": {
           "from": 7,
