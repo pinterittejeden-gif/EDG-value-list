@@ -2,6 +2,17 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797768925602,
+      "by": "import",
+      "action": "sheet-import",
+      "url": "https://docs.google.com/spreadsheets/d/1zSUN6pZ-kzTptvaG_gEPOAkldx38Qwuv16_4iNqG1d0/edit?gid=0#gid=0",
+      "priced": 1,
+      "holoPriced": 0,
+      "demands": 0,
+      "holoDemands": 0,
+      "unitValue": 775
+    },
+    {
       "at": 1797762195872,
       "id": "b0c5c3a8-02a4-4a64-ad6f-46253ff77c9a",
       "name": "KOCMOC",
@@ -11018,27 +11029,6 @@
         "value": {
           "from": null,
           "to": 0.537
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193460169,
-      "id": "4fac9298-93ae-4553-abe9-72a562567318",
-      "name": "MINUSdry",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.539
         }
       },
       "before": {
