@@ -2,6 +2,43 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797725016761,
+      "id": "7274331e-37b4-4e90-8711-dec7a5d0f00f",
+      "name": "KILLSTEALER",
+      "changes": {
+        "value": {
+          "from": 1.6,
+          "to": 1.4
+        },
+        "holo": {
+          "from": 4.8,
+          "to": 4.6
+        },
+        "demand": {
+          "from": 6,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 1.6,
+        "holoOverride": 4.8,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797724922893,
       "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
       "name": "METROPOLIS",
