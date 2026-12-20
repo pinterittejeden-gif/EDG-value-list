@@ -2,6 +2,36 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797728722042,
+      "id": "3237ed55-fa08-43ae-a93e-bd485ffe8d55",
+      "name": "THE JET ENGINE",
+      "changes": {
+        "demand": {
+          "from": 5,
+          "to": 4
+        },
+        "holoDemand": {
+          "from": 7,
+          "to": 5
+        },
+        "priceStatus": {
+          "from": "fair",
+          "to": "under"
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 0.243,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "worthless other than holo %100",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797728668489,
       "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
       "name": "METROPOLIS",
