@@ -2,6 +2,16 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797726352891,
+      "by": "vxef",
+      "byId": "1172223881122152540",
+      "action": "reject",
+      "proposal": "d4cfd075-af74-49b9-b88b-e312bbbe6db2",
+      "proposalBy": "vatira4",
+      "proposalById": "1227748486804410391",
+      "count": 1
+    },
+    {
       "at": 1797725888640,
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
       "name": "GRIEF",
