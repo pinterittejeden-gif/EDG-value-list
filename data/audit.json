@@ -2,6 +2,40 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797728881489,
+      "id": "d3a53d45-e7e1-4ec4-9395-441816eb8425",
+      "name": "Solar Flare",
+      "changes": {
+        "value": {
+          "from": 0.673,
+          "to": 0.4
+        },
+        "demand": {
+          "from": 8,
+          "to": 6
+        },
+        "holoDemand": {
+          "from": 9,
+          "to": 7
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 0.673,
+        "holoOverride": null,
+        "demand": 8,
+        "holoDemand": 9,
+        "priceStatus": "over",
+        "note": "At least 5 ppl are fighting for most",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797728813302,
       "id": "345a0d2d-b272-4f17-9264-4ef3407f5314",
       "name": "walter white",
