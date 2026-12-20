@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739754215,
+      "id": "94000633-1b00-4e52-ae77-48fab8aecf9d",
+      "name": "Edge of Destiny",
+      "changes": {
+        "value": {
+          "from": 0.466,
+          "to": 0.276
+        }
+      },
+      "before": {
+        "valueOverride": 0.466,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739737469,
       "id": "7236da3d-a27b-4a7d-b3ac-aa2a6aff1119",
       "name": "Gaggatrondra",
@@ -11198,30 +11219,6 @@
         "confirmed": true
       },
       "by": "purnaciroberto"
-    },
-    {
-      "id": "f9158d5d-ecda-414c-a507-b8eb99d4d99f",
-      "name": "Thinking Space II",
-      "changes": {
-        "value": {
-          "from": 5,
-          "to": 5.3
-        },
-        "holo": {
-          "from": 15,
-          "to": 16
-        }
-      },
-      "before": {
-        "valueOverride": 5,
-        "holoOverride": 15,
-        "demand": 8,
-        "holoDemand": 9,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "proguyz78"
     }
   ]
 }
