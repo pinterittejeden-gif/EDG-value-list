@@ -2,6 +2,17 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797726389299,
+      "by": "vxef",
+      "byId": "1172223881122152540",
+      "action": "roles",
+      "owner": 0,
+      "admins": 1,
+      "mods": 4,
+      "helpers": 1,
+      "blocked": 2
+    },
+    {
       "at": 1797726352891,
       "by": "vxef",
       "byId": "1172223881122152540",
