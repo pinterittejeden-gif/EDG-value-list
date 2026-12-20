@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797738745736,
+      "id": "9484f345-fbfb-4d82-bb6b-faa642aa3d80",
+      "name": "Sinister Silence",
+      "changes": {
+        "value": {
+          "from": 0.246,
+          "to": 0.185
+        }
+      },
+      "before": {
+        "valueOverride": 0.246,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "only wanted for %100 holo",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797738734814,
       "id": "3237ed55-fa08-43ae-a93e-bd485ffe8d55",
       "name": "THE JET ENGINE",
