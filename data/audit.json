@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761679123,
+      "id": "458bbbdb-a121-4a8f-a7a4-5ea68be04484",
+      "name": "Every End",
+      "changes": {
+        "holo": {
+          "from": 5,
+          "to": 4.5
+        }
+      },
+      "before": {
+        "valueOverride": 1.4,
+        "holoOverride": 5,
+        "demand": 6,
+        "holoDemand": 10,
+        "priceStatus": "fair",
+        "note": "-",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797761657131,
       "id": "b986f5e6-2368-40df-9082-060d509d14f1",
       "name": "The Bloop",
@@ -10994,16 +11015,6 @@
         "confirmed": true
       },
       "by": "vxef"
-    },
-    {
-      "at": 1795123111115,
-      "by": "vxef",
-      "byId": "1172223881122152540",
-      "action": "reject",
-      "proposal": "80196136-6c50-4968-8be0-22dcaf18659f",
-      "proposalBy": "sillypersoniguess",
-      "proposalById": "1533018753112215634",
-      "count": 1
     }
   ]
 }
