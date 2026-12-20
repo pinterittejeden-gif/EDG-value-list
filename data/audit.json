@@ -2,6 +2,28 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797728668489,
+      "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
+      "name": "METROPOLIS",
+      "changes": {
+        "priceStatus": {
+          "from": "fair",
+          "to": "over"
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 1.2,
+        "holoOverride": 3.4,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797728375666,
       "id": "7b90f819-624d-461a-9987-f1b6a0a54ef2",
       "name": "Ashley Wave Trials",
