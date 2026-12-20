@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797738961105,
+      "id": "b0c5c3a8-02a4-4a64-ad6f-46253ff77c9a",
+      "name": "KOCMOC",
+      "changes": {
+        "demand": {
+          "from": 8,
+          "to": 6
+        },
+        "holoDemand": {
+          "from": 9,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.36,
+        "holoOverride": 2.8,
+        "demand": 8,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797738946642,
       "id": "8bc567c3-7110-499a-b4bf-d0c5a2d5ac7c",
       "name": "BEING HOME",
