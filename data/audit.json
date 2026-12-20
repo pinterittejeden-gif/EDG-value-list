@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797729810172,
+      "id": "51200df7-7a51-455c-b2c8-25cc6f6f0114",
+      "name": "NervHell",
+      "changes": {
+        "value": {
+          "from": 6.35,
+          "to": 0.635
+        }
+      },
+      "before": {
+        "valueOverride": 6.35,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797729784619,
       "id": "b2252317-dcf2-432d-ba36-59642218803c",
       "name": "Saul Goodman",
