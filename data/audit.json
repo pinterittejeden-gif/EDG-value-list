@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797725525359,
+      "id": "b0b509de-4eed-4415-b419-a02abdc481c1",
+      "name": "Tidal Wave",
+      "changes": {
+        "holoDemand": {
+          "from": 10,
+          "to": 9
+        }
+      },
+      "before": {
+        "valueOverride": 4,
+        "holoOverride": 13,
+        "demand": 7,
+        "holoDemand": 10,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797725406416,
       "id": "b986f5e6-2368-40df-9082-060d509d14f1",
       "name": "The Bloop",
