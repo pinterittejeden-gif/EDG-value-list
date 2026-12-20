@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739439922,
+      "id": "51200df7-7a51-455c-b2c8-25cc6f6f0114",
+      "name": "NervHell",
+      "changes": {
+        "value": {
+          "from": 0.635,
+          "to": 0.335
+        }
+      },
+      "before": {
+        "valueOverride": 0.635,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739426977,
       "id": "01746dbe-64c3-486a-ba55-e2008bedaed1",
       "name": "Pinnacle of Life",
@@ -11271,30 +11292,6 @@
         "holoOverride": 32.258,
         "demand": 10,
         "holoDemand": 10,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
-      "name": "GRIEF",
-      "changes": {
-        "demand": {
-          "from": 10,
-          "to": 9
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 10
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 23.226,
-        "holoOverride": 70.968,
-        "demand": 10,
-        "holoDemand": null,
         "note": "",
         "confirmed": true
       },
