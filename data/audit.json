@@ -2,6 +2,35 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797725406416,
+      "id": "b986f5e6-2368-40df-9082-060d509d14f1",
+      "name": "The Bloop",
+      "changes": {
+        "value": {
+          "from": 1.5,
+          "to": 1.55
+        },
+        "holo": {
+          "from": 5,
+          "to": 5.15
+        },
+        "holoDemand": {
+          "from": 9,
+          "to": 8
+        }
+      },
+      "before": {
+        "valueOverride": 1.5,
+        "holoOverride": 5,
+        "demand": 5,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "Forgotten card",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797725189222,
       "id": "2d363340-d8ae-4049-a729-a5cf50c0252b",
       "name": "BOOBAWAMBA",
