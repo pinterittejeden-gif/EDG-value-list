@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761859765,
+      "id": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
+      "name": "ORDINARY",
+      "changes": {
+        "value": {
+          "from": 0.25,
+          "to": 0.164
+        },
+        "holo": {
+          "from": 1,
+          "to": 0.656
+        }
+      },
+      "before": {
+        "valueOverride": 0.25,
+        "holoOverride": 1,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "Popular level by vit12 (aka. Daily Dose of GD), wanted alot,",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797761828187,
       "id": "52df535a-4674-4af7-8004-bcd5453883a9",
       "name": "The Yangire",
@@ -10991,27 +11016,6 @@
         "holoDemand": 10,
         "priceStatus": "over",
         "note": "this card is the son of a devil\noverpriced as hell",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1795124139302,
-      "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
-      "name": "Silent clubstep",
-      "changes": {
-        "holo": {
-          "from": 6.6,
-          "to": 6.4
-        }
-      },
-      "before": {
-        "valueOverride": 1.7,
-        "holoOverride": 6.6,
-        "demand": 8,
-        "holoDemand": 10,
-        "priceStatus": "over",
-        "note": "scs is extremely overpaid for, added very often in trades",
         "confirmed": true
       },
       "by": "vxef"
