@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739448965,
+      "id": "72bf2c18-1299-408b-bca2-3da986956632",
+      "name": "KOSETSU",
+      "changes": {
+        "value": {
+          "from": 0.635,
+          "to": 0.335
+        }
+      },
+      "before": {
+        "valueOverride": 0.635,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 5,
+        "priceStatus": "fair",
+        "note": "An epic card used to trade legendaries. also used in alot of trading for holos",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739439922,
       "id": "51200df7-7a51-455c-b2c8-25cc6f6f0114",
       "name": "NervHell",
@@ -11261,37 +11282,6 @@
         "holoOverride": null,
         "demand": null,
         "holoDemand": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "034634f7-f216-4f34-82dd-003eebd2897e",
-      "name": "Artemis 13",
-      "changes": {
-        "value": {
-          "from": 10.323,
-          "to": null
-        },
-        "holo": {
-          "from": 32.258,
-          "to": null
-        },
-        "demand": {
-          "from": 10,
-          "to": null
-        },
-        "holoDemand": {
-          "from": 10,
-          "to": null
-        }
-      },
-      "before": {
-        "valueOverride": 10.323,
-        "holoOverride": 32.258,
-        "demand": 10,
-        "holoDemand": 10,
         "note": "",
         "confirmed": true
       },
