@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761882425,
+      "id": "596c8672-afa6-43c3-83f2-2078756a0554",
+      "name": "Subsuming Vortex",
+      "changes": {
+        "holo": {
+          "from": 4,
+          "to": 4.4
+        }
+      },
+      "before": {
+        "valueOverride": 1.2,
+        "holoOverride": 4,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "under",
+        "note": "filler card",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797761869814,
       "id": "e7d15483-bd3b-48b5-ae5a-1a1538d9d7bf",
       "name": "Quanteuse processing",
@@ -11015,27 +11036,6 @@
         "holoDemand": 8,
         "priceStatus": "fair",
         "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193294774,
-      "id": "56d52163-e3e2-4357-9843-29002b100e07",
-      "name": "NOMAD",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.605
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "",
         "confirmed": true
       },
       "by": "purnaciroberto"
