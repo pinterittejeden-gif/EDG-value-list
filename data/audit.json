@@ -2,6 +2,32 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797729742981,
+      "id": "24d0f430-f42f-45b9-af35-b6eea34be7df",
+      "name": "The Lightning Rod",
+      "changes": {
+        "demand": {
+          "from": 6,
+          "to": 7
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 0.7,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 6,
+        "priceStatus": "over",
+        "note": "name of the level is a joke and people might want it because of it",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797729716142,
       "id": "d79120ff-015e-457f-a164-52e98b40f411",
       "name": "Subterminal Point",
