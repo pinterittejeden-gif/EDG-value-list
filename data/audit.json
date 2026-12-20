@@ -2,6 +2,1744 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797760379345,
+      "id": "1085c65b-4d52-45d0-b7dd-f29e94266f4b",
+      "name": "cognitohazard",
+      "changes": {
+        "value": {
+          "from": 0.4,
+          "to": 0.25
+        },
+        "holo": {
+          "from": 2.5,
+          "to": 1
+        },
+        "demand": {
+          "from": 6,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.4,
+        "holoOverride": 2.5,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "now that it fell off to epic its somewhat worth a bit more",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "24d0f430-f42f-45b9-af35-b6eea34be7df",
+      "name": "The Lightning Rod",
+      "changes": {
+        "value": {
+          "from": 0.4,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 7,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 6,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.4,
+        "holoOverride": null,
+        "demand": 7,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "68de8323-1894-46b9-9d39-cda105d81155",
+      "name": "Maniacal Chains",
+      "changes": {
+        "value": {
+          "from": 0.372,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 6,
+          "to": 5
+        }
+      },
+      "before": {
+        "valueOverride": 0.372,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "Most normal, highest epic card. preety rare",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "d79120ff-015e-457f-a164-52e98b40f411",
+      "name": "Subterminal Point",
+      "changes": {
+        "value": {
+          "from": 0.37,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 6,
+          "to": 5
+        }
+      },
+      "before": {
+        "valueOverride": 0.37,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "regular level",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "8bc567c3-7110-499a-b4bf-d0c5a2d5ac7c",
+      "name": "BEING HOME",
+      "changes": {
+        "value": {
+          "from": 0.356,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 5,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.356,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 5,
+        "priceStatus": "fair",
+        "note": "rank 41, not that bad, niche card",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "ca07a223-dd23-437a-8aed-03a5df95f863",
+      "name": "zorin",
+      "changes": {
+        "value": {
+          "from": 0.35,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 6,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 6,
+          "to": 7
+        },
+        "priceStatus": {
+          "from": "under",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 0.35,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 6,
+        "priceStatus": "under",
+        "note": "unknown and niche level",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "a7dce4c2-1503-4a62-94b5-15afaf40e0dc",
+      "name": "Prismline",
+      "changes": {
+        "value": {
+          "from": 0.312,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 6,
+          "to": 7
+        },
+        "priceStatus": {
+          "from": "under",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 0.312,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "under",
+        "note": "preety niche level",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
+      "name": "CHIL",
+      "changes": {
+        "value": {
+          "from": 0.34,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 8,
+          "to": 5
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 0.34,
+        "holoOverride": null,
+        "demand": 8,
+        "holoDemand": 7,
+        "priceStatus": "over",
+        "note": "People know it becayse it was the hardest level with the letter \"C\" at the begining",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "61ade6ee-e274-45b9-9537-3362259f8625",
+      "name": "The Salt Factory",
+      "changes": {
+        "value": {
+          "from": 0.333,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 4,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.333,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 4,
+        "priceStatus": "fair",
+        "note": "preety niche level, i didnt know if this level existed or nah",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "70810896-8147-445f-82d0-028cce2297da",
+      "name": "Master of Puppets",
+      "changes": {
+        "value": {
+          "from": 0.32,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 6,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.32,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "level known for chokepoints",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "99bfbecd-4821-4914-85fd-dd0bb613510e",
+      "name": "Silentlocked",
+      "changes": {
+        "value": {
+          "from": 0.63,
+          "to": 0.25
+        },
+        "holo": {
+          "from": 2,
+          "to": 1
+        },
+        "demand": {
+          "from": 7,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 6,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.63,
+        "holoOverride": 2,
+        "demand": 7,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "Deadlocked remake, crazy level",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "cfb5fb27-a0d8-48bc-8ed9-bae291e24f1a",
+      "name": "Eyes in the Water",
+      "changes": {
+        "value": {
+          "from": 0.6,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 6,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 6,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.6,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "1178244d-6482-4ef5-a299-c022eb193757",
+      "name": "CONVULSION",
+      "changes": {
+        "value": {
+          "from": 0.33,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 4,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 3,
+          "to": 7
+        },
+        "priceStatus": {
+          "from": "under",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 0.33,
+        "holoOverride": null,
+        "demand": 4,
+        "holoDemand": 3,
+        "priceStatus": "under",
+        "note": "An epic card used to trade legendaries\nrandom level never heard of it",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "7081880b-fe8c-4d3f-8557-a895b7aee521",
+      "name": "Snowbound",
+      "changes": {
+        "value": {
+          "from": 0.348,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 7,
+          "to": 5
+        }
+      },
+      "before": {
+        "valueOverride": 0.348,
+        "holoOverride": null,
+        "demand": 7,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "doggie, trick, diamond beat ts",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "213ff25e-eac6-47fb-baee-6180b436ec8d",
+      "name": "Through The Gates",
+      "changes": {
+        "value": {
+          "from": 0.31,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 5,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.31,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 5,
+        "priceStatus": "fair",
+        "note": "An epic card used to trade legendaries",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "f79695b9-ddb2-46ab-bef6-a231917db6d5",
+      "name": "Apocalyptic Trilogy",
+      "changes": {
+        "value": {
+          "from": 0.285,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 4,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 5,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.285,
+        "holoOverride": null,
+        "demand": 4,
+        "holoDemand": 5,
+        "priceStatus": "fair",
+        "note": "An epic card used to trade legendaries",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "01746dbe-64c3-486a-ba55-e2008bedaed1",
+      "name": "Pinnacle of Life",
+      "changes": {
+        "value": {
+          "from": 0.341,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 5,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.341,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 5,
+        "priceStatus": "fair",
+        "note": "An epic card used to trade legendaries",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "51200df7-7a51-455c-b2c8-25cc6f6f0114",
+      "name": "NervHell",
+      "changes": {
+        "value": {
+          "from": 0.335,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.335,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "72bf2c18-1299-408b-bca2-3da986956632",
+      "name": "KOSETSU",
+      "changes": {
+        "value": {
+          "from": 0.335,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 6,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 5,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.335,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 5,
+        "priceStatus": "fair",
+        "note": "An epic card used to trade legendaries. also used in alot of trading for holos",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "db14f08e-b813-475f-8518-6cdcd7db20b9",
+      "name": "BLAZEIT",
+      "changes": {
+        "value": {
+          "from": 0.31,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 6,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.31,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "210ae17a-e6bf-4851-91be-85501194dbf3",
+      "name": "Voltage (ThePurgatory)",
+      "changes": {
+        "value": {
+          "from": 0.3067,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 6,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.3067,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "An epic card used to trade legendaries",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "56d52163-e3e2-4357-9843-29002b100e07",
+      "name": "NOMAD",
+      "changes": {
+        "value": {
+          "from": 0.305,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.305,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "68f7dca1-2735-431b-84f5-5fe940e27da8",
+      "name": "Fracture",
+      "changes": {
+        "value": {
+          "from": 0.34,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.34,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "c40aeba7-841e-47e8-8c05-9e02dddedb83",
+      "name": "Loops of Fury",
+      "changes": {
+        "value": {
+          "from": 0.345,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.345,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "c59d6dce-489a-40b2-aa8e-e91ff760fc2e",
+      "name": "Calibrate",
+      "changes": {
+        "value": {
+          "from": 0.365,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.365,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "c586d155-f78c-43f6-933c-3c11c4aa6600",
+      "name": "poocubed",
+      "changes": {
+        "value": {
+          "from": 0.3,
+          "to": 0.25
+        },
+        "holo": {
+          "from": 2.6,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.3,
+        "holoOverride": 2.6,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "A bit of demand bcs of doogs\n\nhehe 727 wysi",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "4fac9298-93ae-4553-abe9-72a562567318",
+      "name": "MINUSdry",
+      "changes": {
+        "value": {
+          "from": 0.339,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.339,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
+      "name": "Deadlier Clubstep",
+      "changes": {
+        "value": {
+          "from": 0.337,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.337,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
+      "name": "The Hallucination",
+      "changes": {
+        "value": {
+          "from": 0.328,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.328,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "146c9eed-2b47-483c-93a2-6b336adea84a",
+      "name": "COMBUSTION",
+      "changes": {
+        "value": {
+          "from": 0.31,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 6,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.31,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Comobusatrion",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "b2252317-dcf2-432d-ba36-59642218803c",
+      "name": "Saul Goodman",
+      "changes": {
+        "value": {
+          "from": 0.31,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 6,
+          "to": 5
+        }
+      },
+      "before": {
+        "valueOverride": 0.31,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "wait doggie beat this?",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
+      "name": "BRITNEY NO SCLEARS",
+      "changes": {
+        "value": {
+          "from": 0.299,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.299,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
+      "name": "Stellar Night",
+      "changes": {
+        "value": {
+          "from": 0.291,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.291,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "7236da3d-a27b-4a7d-b3ac-aa2a6aff1119",
+      "name": "Gaggatrondra",
+      "changes": {
+        "value": {
+          "from": 0.288,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.288,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "0e3577a5-b567-4ea0-b39b-43920d3b7caf",
+      "name": "Sevvend Clubstep",
+      "changes": {
+        "value": {
+          "from": 0.3,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 6,
+          "to": 5
+        }
+      },
+      "before": {
+        "valueOverride": 0.3,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "fair priced level from what i've seen in trades",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "94000633-1b00-4e52-ae77-48fab8aecf9d",
+      "name": "Edge of Destiny",
+      "changes": {
+        "value": {
+          "from": 0.276,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.276,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "64b042d2-a084-4a84-83c6-fcc830e84a2e",
+      "name": "Losing Your Mind",
+      "changes": {
+        "value": {
+          "from": 0.35,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.35,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "2471e1cc-ff59-471f-bc1c-eca3651a8591",
+      "name": "Haunted Ship",
+      "changes": {
+        "value": {
+          "from": 0.344,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.344,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "4cfb07b5-3e6e-4d7e-9833-d7f013a85064",
+      "name": "The Plunge",
+      "changes": {
+        "value": {
+          "from": 0.336,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.336,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "822815ac-fcb8-40b3-b42d-bd692095129c",
+      "name": "The Catacombs",
+      "changes": {
+        "value": {
+          "from": 0.32,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.32,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "0bee4513-5d63-4c8a-b769-de32bdf5a331",
+      "name": "Mayhem",
+      "changes": {
+        "value": {
+          "from": 0.366,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.366,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "0029b449-c191-4a9b-91a2-40a3c96037f6",
+      "name": "Codependence (Solo)",
+      "changes": {
+        "value": {
+          "from": 0.295,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.295,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "33f22458-6142-45b2-a45e-9cc488be8304",
+      "name": "Collapse (Nexel)",
+      "changes": {
+        "value": {
+          "from": 0.28,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.28,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "46351fca-4eee-46c3-a8ac-c9f3d930e89d",
+      "name": "Belladonna",
+      "changes": {
+        "value": {
+          "from": 0.276,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.276,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "7d12b962-b2e5-4e36-97f5-9b1da3db7b19",
+      "name": "CHROMACAVE",
+      "changes": {
+        "value": {
+          "from": 0.34,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.34,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "5dd207e6-8773-471c-a153-4fae56250ad4",
+      "name": "Wavterminal",
+      "changes": {
+        "value": {
+          "from": 0.326,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.326,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "345a0d2d-b272-4f17-9264-4ef3407f5314",
+      "name": "walter white",
+      "changes": {
+        "value": {
+          "from": null,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 6,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": null,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "everyone forgot doggie played ts",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "2c273751-18cc-4871-87e4-5a1a9879e05e",
+      "name": "Infinite Chaos",
+      "changes": {
+        "value": {
+          "from": 0.306,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.306,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "fe68a17e-503f-4d9c-bec0-fde6bd847a69",
+      "name": "Make Paul Dance",
+      "changes": {
+        "value": {
+          "from": 0.34,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 6,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.34,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "Making him dance rn",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "876b0b3b-0916-4764-94dc-2e433f8109c3",
+      "name": "Operation Evolution",
+      "changes": {
+        "value": {
+          "from": 0.299,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.299,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "59a49d83-77fd-4890-a04d-689f1947ad16",
+      "name": "Damascus",
+      "changes": {
+        "value": {
+          "from": 0.26,
+          "to": 0.25
+        }
+      },
+      "before": {
+        "valueOverride": 0.26,
+        "holoOverride": 1,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "only wanted for index, nothing special\n\nive seen some ppl saythat holo rainbow level = cool (agreed)\n- iris",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "cfad0fb6-7ff9-4c8d-841b-d9cf2221443d",
+      "name": "SARYYX NEVER CLEAR",
+      "changes": {
+        "holo": {
+          "from": null,
+          "to": 1
+        }
+      },
+      "before": {
+        "valueOverride": 0.25,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "Popular level names like this gets much attencion",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "9e4fe89f-e634-41f6-a1d7-c388d426856b",
+      "name": "Decks Dark",
+      "changes": {
+        "value": {
+          "from": 0.255,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 4,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 6,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.255,
+        "holoOverride": null,
+        "demand": 4,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "not any specialty, just for index, unknown level",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "3237ed55-fa08-43ae-a93e-bd485ffe8d55",
+      "name": "THE JET ENGINE",
+      "changes": {
+        "value": {
+          "from": 0.158,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 4,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 5,
+          "to": 7
+        },
+        "priceStatus": {
+          "from": "under",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 0.158,
+        "holoOverride": null,
+        "demand": 4,
+        "holoDemand": 5,
+        "priceStatus": "under",
+        "note": "no one cares about the jet engine",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "9484f345-fbfb-4d82-bb6b-faa642aa3d80",
+      "name": "Sinister Silence",
+      "changes": {
+        "value": {
+          "from": 0.185,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        }
+      },
+      "before": {
+        "valueOverride": 0.185,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "only wanted for %100 holo",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
+      "name": "ORDINARY",
+      "changes": {
+        "value": {
+          "from": 0.24,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 6,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 6,
+          "to": 7
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 0.24,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 6,
+        "priceStatus": "over",
+        "note": "Popular level by vit12 (aka. Daily Dose of GD), wanted alot,",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "d7373b5b-fa60-4b67-9683-cf3c1f088a8d",
+      "name": "Climax",
+      "changes": {
+        "value": {
+          "from": 0.212,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "holoDemand": {
+          "from": 6,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.212,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "random kid",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760379345,
+      "id": "52df535a-4674-4af7-8004-bcd5453883a9",
+      "name": "The Yangire",
+      "changes": {
+        "value": {
+          "from": 0.223,
+          "to": 0.25
+        },
+        "holo": {
+          "from": null,
+          "to": 1
+        },
+        "demand": {
+          "from": 8,
+          "to": 5
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.223,
+        "holoOverride": null,
+        "demand": 8,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "A popular level built and verified by Dorami (one of the most popular Korean GD C.C)",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797760111959,
       "by": "vxef",
       "byId": "1172223881122152540",
@@ -9586,1604 +11324,6 @@
         "holoOverride": 4.258,
         "demand": 8,
         "holoDemand": 10,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "596c8672-afa6-43c3-83f2-2078756a0554",
-      "name": "Subsuming Vortex",
-      "changes": {
-        "value": {
-          "from": 1.161,
-          "to": 1
-        },
-        "holo": {
-          "from": 4.516,
-          "to": 4.4
-        },
-        "demand": {
-          "from": 8,
-          "to": 4
-        },
-        "holoDemand": {
-          "from": 10,
-          "to": 6
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "under"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 1.161,
-        "holoOverride": 4.516,
-        "demand": 8,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "cfb5fb27-a0d8-48bc-8ed9-bae291e24f1a",
-      "name": "Eyes in the Water",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.9
-        },
-        "demand": {
-          "from": 7,
-          "to": 8
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 6
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "7274331e-37b4-4e90-8711-dec7a5d0f00f",
-      "name": "KILLSTEALER",
-      "changes": {
-        "value": {
-          "from": 1.194,
-          "to": 1.4
-        },
-        "holo": {
-          "from": 4.645,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": 10,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        }
-      },
-      "before": {
-        "valueOverride": 1.194,
-        "holoOverride": 4.645,
-        "demand": 6,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "db14f08e-b813-475f-8518-6cdcd7db20b9",
-      "name": "BLAZEIT",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 8
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 9
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "dashipoh"
-    },
-    {
-      "id": "99bfbecd-4821-4914-85fd-dd0bb613510e",
-      "name": "Silentlocked",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.8
-        },
-        "holoDemand": {
-          "from": 8,
-          "to": 6
-        },
-        "priceStatus": {
-          "from": "fair",
-          "to": "over"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "99bfbecd-4821-4914-85fd-dd0bb613510e",
-      "name": "Silentlocked",
-      "changes": {
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "dashipoh"
-    },
-    {
-      "id": "70810896-8147-445f-82d0-028cce2297da",
-      "name": "Master of Puppets",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.663
-        },
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 6
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "45036980-77db-4bb5-9720-59ef3001a12e",
-      "name": "andromeda",
-      "changes": {
-        "value": {
-          "from": 1.29,
-          "to": 1.3
-        },
-        "holo": {
-          "from": 5.548,
-          "to": 5.6
-        },
-        "demand": {
-          "from": 8,
-          "to": 7
-        },
-        "holoDemand": {
-          "from": 10,
-          "to": 9
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 1.29,
-        "holoOverride": 5.548,
-        "demand": 8,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "61ade6ee-e274-45b9-9537-3362259f8625",
-      "name": "The Salt Factory",
-      "changes": {
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        }
-      },
-      "before": {
-        "valueOverride": 0.666,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 4,
-        "priceStatus": null,
-        "note": "preety niche level, i didnt know if this level existed or nah",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "b380be19-8f0a-4d65-9259-3107e338f895",
-      "name": "P a P a P",
-      "changes": {
-        "demand": {
-          "from": 3,
-          "to": 7
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 3,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "dashipoh"
-    },
-    {
-      "id": "61ade6ee-e274-45b9-9537-3362259f8625",
-      "name": "The Salt Factory",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.666
-        },
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 4
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "9ca78081-b7f1-4cd4-b5f8-c87ec4279a3c",
-      "name": "Penumbral",
-      "changes": {
-        "value": {
-          "from": 1.29,
-          "to": 1.3
-        },
-        "holo": {
-          "from": 5.548,
-          "to": 5.6
-        },
-        "demand": {
-          "from": 6,
-          "to": 3
-        },
-        "holoDemand": {
-          "from": 8,
-          "to": 6
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        }
-      },
-      "before": {
-        "valueOverride": 1.29,
-        "holoOverride": 5.548,
-        "demand": 6,
-        "holoDemand": 8,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "b0f62595-314d-4648-b23e-12756382c126",
-      "name": "Sakupen Circles",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 1.02
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "d3a53d45-e7e1-4ec4-9395-441816eb8425",
-      "name": "Solar Flare",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 8
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 9
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 0.206,
-        "holoOverride": 0.839,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "dashipoh"
-    },
-    {
-      "id": "a7dce4c2-1503-4a62-94b5-15afaf40e0dc",
-      "name": "Prismline",
-      "changes": {
-        "value": {
-          "from": 0.61,
-          "to": 0.612
-        }
-      },
-      "before": {
-        "valueOverride": 0.61,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 6,
-        "priceStatus": "under",
-        "note": "preety niche level",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "4736d3e3-6166-44eb-941d-d94a5f2d6cc4",
-      "name": "Ultra Paracosm",
-      "changes": {
-        "value": {
-          "from": 1.419,
-          "to": 1.4
-        },
-        "holo": {
-          "from": 5.806,
-          "to": 5.8
-        },
-        "demand": {
-          "from": 8,
-          "to": 7
-        },
-        "holoDemand": {
-          "from": 10,
-          "to": 9
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        }
-      },
-      "before": {
-        "valueOverride": 1.419,
-        "holoOverride": 5.806,
-        "demand": 8,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "b0f62595-314d-4648-b23e-12756382c126",
-      "name": "Sakupen Circles",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 1.02
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "146c9eed-2b47-483c-93a2-6b336adea84a",
-      "name": "COMBUSTION",
-      "changes": {
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "dashipoh"
-    },
-    {
-      "id": "a7dce4c2-1503-4a62-94b5-15afaf40e0dc",
-      "name": "Prismline",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.61
-        },
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 6
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "under"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "c586d155-f78c-43f6-933c-3c11c4aa6600",
-      "name": "poocubed",
-      "changes": {
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 0.258,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "dashipoh"
-    },
-    {
-      "id": "ca07a223-dd23-437a-8aed-03a5df95f863",
-      "name": "zorin",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.61
-        },
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 6
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "under"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
-      "name": "Silent clubstep",
-      "changes": {
-        "value": {
-          "from": 1.548,
-          "to": 1.7
-        },
-        "holo": {
-          "from": 6.452,
-          "to": 6.6
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 1.548,
-        "holoOverride": 6.452,
-        "demand": 8,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
-      "name": "CHIL",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.8
-        },
-        "demand": {
-          "from": 7,
-          "to": 8
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 7
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795105515346,
-      "by": "vxef",
-      "byId": "1172223881122152540",
-      "action": "roles",
-      "owner": 0,
-      "admins": 1,
-      "mods": 4
-    },
-    {
-      "id": "92b9d057-f34a-4358-820e-f8bb0af88a43",
-      "name": "Deimos (ItsHybrid)",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.7
-        },
-        "demand": {
-          "from": 6,
-          "to": 7
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 7
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 6,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "8bc567c3-7110-499a-b4bf-d0c5a2d5ac7c",
-      "name": "BEING HOME",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.652
-        },
-        "demand": {
-          "from": 6,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 5
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 6,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "67708587-274e-4de8-9be9-55385bbcbc9f",
-      "name": "Slaughterhouse ",
-      "changes": {
-        "demand": {
-          "from": 10,
-          "to": 9
-        }
-      },
-      "before": {
-        "valueOverride": 1.3,
-        "holoOverride": null,
-        "demand": 10,
-        "holoDemand": 10,
-        "priceStatus": "over",
-        "note": "Almost Perfect level to flex",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "b0c5c3a8-02a4-4a64-ad6f-46253ff77c9a",
-      "name": "KOCMOC",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.92
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 9
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 8,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "d79120ff-015e-457f-a164-52e98b40f411",
-      "name": "Subterminal Point",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.82
-        },
-        "demand": {
-          "from": 8,
-          "to": 6
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 7
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 8,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "b986f5e6-2368-40df-9082-060d509d14f1",
-      "name": "The Bloop",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 5
-        }
-      },
-      "before": {
-        "valueOverride": 1.3,
-        "holoOverride": 6.2,
-        "demand": 7,
-        "holoDemand": 9,
-        "priceStatus": "under",
-        "note": "Forgotten card",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "67708587-274e-4de8-9be9-55385bbcbc9f",
-      "name": "Slaughterhouse ",
-      "changes": {},
-      "before": {
-        "valueOverride": 1.3,
-        "holoOverride": null,
-        "demand": 10,
-        "holoDemand": 10,
-        "priceStatus": "over",
-        "note": "Almost Perfect level to flex",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "84080532-a440-4069-882c-88a286aabee1",
-      "name": "ORBIT",
-      "changes": {
-        "value": {
-          "from": 4.839,
-          "to": 3.2
-        },
-        "holo": {
-          "from": 14.194,
-          "to": 10
-        },
-        "demand": {
-          "from": 10,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": 10,
-          "to": 5
-        }
-      },
-      "before": {
-        "valueOverride": 4.839,
-        "holoOverride": 14.194,
-        "demand": 10,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "proguyz78"
-    },
-    {
-      "id": "68de8323-1894-46b9-9d39-cda105d81155",
-      "name": "Maniacal Chains",
-      "changes": {
-        "value": {
-          "from": 0.419,
-          "to": 0.672
-        },
-        "demand": {
-          "from": 8,
-          "to": 6
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 7
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 0.419,
-        "holoOverride": null,
-        "demand": 8,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "458bbbdb-a121-4a8f-a7a4-5ea68be04484",
-      "name": "Every End",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 6
-        }
-      },
-      "before": {
-        "valueOverride": 1.6,
-        "holoOverride": 6.2,
-        "demand": 7,
-        "holoDemand": 10,
-        "priceStatus": "fair",
-        "note": "-",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "b0b509de-4eed-4415-b419-a02abdc481c1",
-      "name": "Tidal Wave",
-      "changes": {
-        "value": {
-          "from": 5.484,
-          "to": 4
-        },
-        "holo": {
-          "from": 15.484,
-          "to": 12
-        },
-        "demand": {
-          "from": 10,
-          "to": 6
-        },
-        "holoDemand": {
-          "from": 10,
-          "to": 6
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 5.484,
-        "holoOverride": 15.484,
-        "demand": 10,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "proguyz78"
-    },
-    {
-      "id": "67708587-274e-4de8-9be9-55385bbcbc9f",
-      "name": "Slaughterhouse ",
-      "changes": {
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        }
-      },
-      "before": {
-        "valueOverride": 1.3,
-        "holoOverride": null,
-        "demand": 10,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "Almost Perfect level to flex",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "458bbbdb-a121-4a8f-a7a4-5ea68be04484",
-      "name": "Every End",
-      "changes": {
-        "demand": {
-          "from": 6,
-          "to": 7
-        }
-      },
-      "before": {
-        "valueOverride": 1.6,
-        "holoOverride": 6.2,
-        "demand": 6,
-        "holoDemand": 10,
-        "priceStatus": "fair",
-        "note": "-",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "24d0f430-f42f-45b9-af35-b6eea34be7df",
-      "name": "The Lightning Rod",
-      "changes": {
-        "value": {
-          "from": 0.452,
-          "to": 0.7
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 6
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 0.452,
-        "holoOverride": null,
-        "demand": 6,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "795f5f4f-4b8b-4e65-9eb6-dc09a66e6fb5",
-      "name": "Flamewall",
-      "changes": {
-        "value": {
-          "from": 5.806,
-          "to": 4.5
-        },
-        "holo": {
-          "from": 21.29,
-          "to": 14
-        },
-        "demand": {
-          "from": 10,
-          "to": 9
-        },
-        "holoDemand": {
-          "from": 10,
-          "to": 9
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 5.806,
-        "holoOverride": 21.29,
-        "demand": 10,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "proguyz78"
-    },
-    {
-      "id": "7b90f819-624d-461a-9987-f1b6a0a54ef2",
-      "name": "Ashley Wave Trials",
-      "changes": {
-        "value": {
-          "from": 1.484,
-          "to": 1.6
-        },
-        "holo": {
-          "from": 5.935,
-          "to": 6
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 1.484,
-        "holoOverride": 5.935,
-        "demand": 8,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "59a49d83-77fd-4890-a04d-689f1947ad16",
-      "name": "Damascus",
-      "changes": {
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        }
-      },
-      "before": {
-        "valueOverride": 0.26,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 5,
-        "priceStatus": null,
-        "note": "only wanted for index, nothing special",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "458bbbdb-a121-4a8f-a7a4-5ea68be04484",
-      "name": "Every End",
-      "changes": {
-        "value": {
-          "from": 1.548,
-          "to": 1.6
-        },
-        "holo": {
-          "from": 6.194,
-          "to": 6.2
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 1.548,
-        "holoOverride": 6.194,
-        "demand": 6,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "59a49d83-77fd-4890-a04d-689f1947ad16",
-      "name": "Damascus",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.26
-        },
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 5
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
-      "name": "GRIEF",
-      "changes": {
-        "priceStatus": {
-          "from": "over",
-          "to": "under"
-        }
-      },
-      "before": {
-        "valueOverride": 20,
-        "holoOverride": 70,
-        "demand": 10,
-        "holoDemand": 10,
-        "priceStatus": "over",
-        "note": "Mostly used for trading, or completing index's\nHolo: just hypergamy bro..",
-        "confirmed": true
-      },
-      "by": "proguyz78"
-    },
-    {
-      "id": "b986f5e6-2368-40df-9082-060d509d14f1",
-      "name": "The Bloop",
-      "changes": {
-        "value": {
-          "from": 1.548,
-          "to": 1.3
-        },
-        "holo": {
-          "from": 6.452,
-          "to": 6.2
-        },
-        "demand": {
-          "from": 8,
-          "to": 7
-        },
-        "holoDemand": {
-          "from": 10,
-          "to": 9
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "under"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 1.548,
-        "holoOverride": 6.452,
-        "demand": 8,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "67708587-274e-4de8-9be9-55385bbcbc9f",
-      "name": "Slaughterhouse ",
-      "changes": {
-        "value": {
-          "from": 0.452,
-          "to": 1.3
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 10
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 0.452,
-        "holoOverride": null,
-        "demand": 10,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "2d363340-d8ae-4049-a729-a5cf50c0252b",
-      "name": "BOOBAWAMBA",
-      "changes": {
-        "value": {
-          "from": 1.806,
-          "to": 1.8
-        },
-        "holo": {
-          "from": 6.839,
-          "to": 6.8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 1.806,
-        "holoOverride": 6.839,
-        "demand": 8,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "e7d15483-bd3b-48b5-ae5a-1a1538d9d7bf",
-      "name": "Quanteuse processing",
-      "changes": {
-        "holoDemand": {
-          "from": 10,
-          "to": 9
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 1.935,
-        "holoOverride": 7.097,
-        "demand": 6,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "9e4fe89f-e634-41f6-a1d7-c388d426856b",
-      "name": "Decks Dark",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.255
-        },
-        "demand": {
-          "from": 7,
-          "to": 4
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 6
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "64f09701-c651-41ef-ab1b-96a1c4913bd3",
-      "name": "Nullscapes",
-      "changes": {
-        "value": {
-          "from": 2.194,
-          "to": 2.2
-        },
-        "holo": {
-          "from": 8.387,
-          "to": 8.4
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 2.194,
-        "holoOverride": 8.387,
-        "demand": 8,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "cfad0fb6-7ff9-4c8d-841b-d9cf2221443d",
-      "name": "SARYYX NEVER CLEAR",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.25
-        },
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 7
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "b55de8a2-94d8-41c1-a933-17124e4461e9",
-      "name": "Antarctic Lights",
-      "changes": {
-        "priceStatus": {
-          "from": null,
-          "to": "under"
-        }
-      },
-      "before": {
-        "valueOverride": 2.4,
-        "holoOverride": 7,
-        "demand": 5,
-        "holoDemand": 5,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "52df535a-4674-4af7-8004-bcd5453883a9",
-      "name": "The Yangire",
-      "changes": {
-        "note": true
-      },
-      "before": {
-        "valueOverride": 0.266,
-        "holoOverride": null,
-        "demand": 8,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "A popular level built and verified by Dorami (on of the most popular Korean GD C.C)",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "52df535a-4674-4af7-8004-bcd5453883a9",
-      "name": "The Yangire",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.266
-        },
-        "demand": {
-          "from": 7,
-          "to": 8
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
-      "name": "Green Bullet",
-      "changes": {
-        "priceStatus": {
-          "from": null,
-          "to": "under"
-        }
-      },
-      "before": {
-        "valueOverride": 3.2,
-        "holoOverride": 9,
-        "demand": 6,
-        "holoDemand": 8,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "d7373b5b-fa60-4b67-9683-cf3c1f088a8d",
-      "name": "Climax",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.249
-        },
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 6
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "4ece95db-18aa-4dd2-9fba-9991e1cce1bc",
-      "name": "Amethyst",
-      "changes": {
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        }
-      },
-      "before": {
-        "valueOverride": 5,
-        "holoOverride": 15,
-        "demand": 8,
-        "holoDemand": 9,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "f9158d5d-ecda-414c-a507-b8eb99d4d99f",
-      "name": "Thinking Space II",
-      "changes": {
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        }
-      },
-      "before": {
-        "valueOverride": 5.3,
-        "holoOverride": 16,
-        "demand": 8,
-        "holoDemand": 9,
         "priceStatus": null,
         "note": "",
         "confirmed": true
