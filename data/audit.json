@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761050151,
+      "id": "876b0b3b-0916-4764-94dc-2e433f8109c3",
+      "name": "Operation Evolution",
+      "changes": {
+        "holo": {
+          "from": 0.9,
+          "to": 0.764
+        }
+      },
+      "before": {
+        "valueOverride": 0.191,
+        "holoOverride": 0.9,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797761033088,
       "id": "fe68a17e-503f-4d9c-bec0-fde6bd847a69",
       "name": "Make Paul Dance",
@@ -11057,35 +11078,6 @@
       },
       "before": {
         "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "822815ac-fcb8-40b3-b42d-bd692095129c",
-      "name": "The Catacombs",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 0.206,
         "holoOverride": null,
         "demand": 7,
         "holoDemand": null,
