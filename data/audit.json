@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761645811,
+      "id": "e7d15483-bd3b-48b5-ae5a-1a1538d9d7bf",
+      "name": "Quanteuse processing",
+      "changes": {
+        "holo": {
+          "from": 5,
+          "to": 4.8
+        }
+      },
+      "before": {
+        "valueOverride": 1.6,
+        "holoOverride": 5,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Often used as a filler for higher trades",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797761521598,
       "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
       "name": "Silent clubstep",
@@ -10976,31 +10997,6 @@
         "demand": 6,
         "holoDemand": 8,
         "priceStatus": "over",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1795123008540,
-      "id": "0e3577a5-b567-4ea0-b39b-43920d3b7caf",
-      "name": "Sevvend Clubstep",
-      "changes": {
-        "demand": {
-          "from": 5,
-          "to": 6
-        },
-        "priceStatus": {
-          "from": "fair",
-          "to": "over"
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
         "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
         "confirmed": true
       },
