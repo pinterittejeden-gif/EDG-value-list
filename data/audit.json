@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739461260,
+      "id": "db14f08e-b813-475f-8518-6cdcd7db20b9",
+      "name": "BLAZEIT",
+      "changes": {
+        "value": {
+          "from": 0.61,
+          "to": 0.31
+        }
+      },
+      "before": {
+        "valueOverride": 0.61,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739448965,
       "id": "72bf2c18-1299-408b-bca2-3da986956632",
       "name": "KOSETSU",
@@ -11258,30 +11279,6 @@
         "holoOverride": null,
         "demand": 10,
         "holoDemand": 10,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "034634f7-f216-4f34-82dd-003eebd2897e",
-      "name": "Artemis 13",
-      "changes": {
-        "demand": {
-          "from": null,
-          "to": 9
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 9
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": null,
-        "holoDemand": null,
         "note": "",
         "confirmed": true
       },
