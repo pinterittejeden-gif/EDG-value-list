@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797760918602,
+      "id": "59a49d83-77fd-4890-a04d-689f1947ad16",
+      "name": "Damascus",
+      "changes": {
+        "value": {
+          "from": 0.25,
+          "to": 0.187
+        },
+        "holo": {
+          "from": 1,
+          "to": 0.89
+        }
+      },
+      "before": {
+        "valueOverride": 0.25,
+        "holoOverride": 1,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "only wanted for index, nothing special\n\nive seen some ppl saythat holo rainbow level = cool (agreed)\n- iris",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797760869297,
       "id": "876b0b3b-0916-4764-94dc-2e433f8109c3",
       "name": "Operation Evolution",
@@ -11064,35 +11089,6 @@
     {
       "id": "46351fca-4eee-46c3-a8ac-c9f3d930e89d",
       "name": "Belladonna",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "0bee4513-5d63-4c8a-b769-de32bdf5a331",
-      "name": "Mayhem",
       "changes": {
         "demand": {
           "from": 7,
