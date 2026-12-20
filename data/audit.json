@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797729521871,
+      "id": "99bfbecd-4821-4914-85fd-dd0bb613510e",
+      "name": "Silentlocked",
+      "changes": {
+        "value": {
+          "from": 0.45,
+          "to": 0.63
+        }
+      },
+      "before": {
+        "valueOverride": 0.45,
+        "holoOverride": 2,
+        "demand": 7,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "Deadlocked remake, crazy level",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797729507207,
       "id": "1178244d-6482-4ef5-a299-c022eb193757",
       "name": "CONVULSION",
