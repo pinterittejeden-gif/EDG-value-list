@@ -2,6 +2,22 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761214876,
+      "id": "fe68a17e-503f-4d9c-bec0-fde6bd847a69",
+      "name": "Make Paul Dance",
+      "changes": {},
+      "before": {
+        "valueOverride": 0.196,
+        "holoOverride": 0.784,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "Making him dance rn",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797761196974,
       "id": "2c273751-18cc-4871-87e4-5a1a9879e05e",
       "name": "Infinite Chaos",
@@ -10975,35 +10991,6 @@
     {
       "id": "cadb645e-dbc2-4c08-9cbc-a26f5cb3ac6e",
       "name": "The Hallucination",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "35f5084b-8cf0-4896-bda2-1b4596f2fb9e",
-      "name": "Deadlier Clubstep",
       "changes": {
         "demand": {
           "from": 7,
