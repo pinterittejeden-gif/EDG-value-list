@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797738988803,
+      "id": "68de8323-1894-46b9-9d39-cda105d81155",
+      "name": "Maniacal Chains",
+      "changes": {
+        "value": {
+          "from": 0.672,
+          "to": 0.372
+        }
+      },
+      "before": {
+        "valueOverride": 0.672,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "Most normal, highest epic card. preety rare",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797738975624,
       "id": "92b9d057-f34a-4358-820e-f8bb0af88a43",
       "name": "Deimos (ItsHybrid)",
