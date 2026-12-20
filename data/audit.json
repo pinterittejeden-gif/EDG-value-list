@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761657131,
+      "id": "b986f5e6-2368-40df-9082-060d509d14f1",
+      "name": "The Bloop",
+      "changes": {
+        "holo": {
+          "from": 5,
+          "to": 4.5
+        }
+      },
+      "before": {
+        "valueOverride": 1.5,
+        "holoOverride": 5,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797761645811,
       "id": "e7d15483-bd3b-48b5-ae5a-1a1538d9d7bf",
       "name": "Quanteuse processing",
@@ -10983,24 +11004,6 @@
       "proposalBy": "sillypersoniguess",
       "proposalById": "1533018753112215634",
       "count": 1
-    },
-    {
-      "at": 1795123032304,
-      "id": "0e3577a5-b567-4ea0-b39b-43920d3b7caf",
-      "name": "Sevvend Clubstep",
-      "changes": {
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 6,
-        "holoDemand": 8,
-        "priceStatus": "over",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "vxef"
     }
   ]
 }
