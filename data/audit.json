@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797738764688,
+      "id": "d7373b5b-fa60-4b67-9683-cf3c1f088a8d",
+      "name": "Climax",
+      "changes": {
+        "value": {
+          "from": 0.249,
+          "to": 0.212
+        }
+      },
+      "before": {
+        "valueOverride": 0.249,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "random kid",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797738754923,
       "id": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
       "name": "ORDINARY",
