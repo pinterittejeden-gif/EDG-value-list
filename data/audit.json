@@ -2,6 +2,90 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761869814,
+      "id": "e7d15483-bd3b-48b5-ae5a-1a1538d9d7bf",
+      "name": "Quanteuse processing",
+      "changes": {
+        "holo": {
+          "from": 4.8,
+          "to": 5
+        }
+      },
+      "before": {
+        "valueOverride": 1.6,
+        "holoOverride": 4.8,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Often used as a filler for higher trades",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
+      "at": 1797761869814,
+      "id": "b986f5e6-2368-40df-9082-060d509d14f1",
+      "name": "The Bloop",
+      "changes": {
+        "holo": {
+          "from": 4.5,
+          "to": 5
+        }
+      },
+      "before": {
+        "valueOverride": 1.5,
+        "holoOverride": 4.5,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
+      "at": 1797761869814,
+      "id": "458bbbdb-a121-4a8f-a7a4-5ea68be04484",
+      "name": "Every End",
+      "changes": {
+        "holo": {
+          "from": 4.5,
+          "to": 5
+        }
+      },
+      "before": {
+        "valueOverride": 1.4,
+        "holoOverride": 4.5,
+        "demand": 6,
+        "holoDemand": 10,
+        "priceStatus": "fair",
+        "note": "-",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
+      "at": 1797761869814,
+      "id": "7b90f819-624d-461a-9987-f1b6a0a54ef2",
+      "name": "Ashley Wave Trials",
+      "changes": {
+        "holo": {
+          "from": 4.5,
+          "to": 5
+        }
+      },
+      "before": {
+        "valueOverride": 1.5,
+        "holoOverride": 4.5,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "this card is the son of a devil\noverpriced as hell\nrecently its value has gone down",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797761859765,
       "id": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
       "name": "ORDINARY",
@@ -10955,70 +11039,6 @@
         "confirmed": true
       },
       "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193053869,
-      "by": "vxef",
-      "byId": "1172223881122152540",
-      "action": "roles",
-      "owner": 0,
-      "admins": 1,
-      "mods": 6,
-      "helpers": 1,
-      "blocked": 0
-    },
-    {
-      "at": 1795175011397,
-      "by": "vxef",
-      "byId": "1172223881122152540",
-      "action": "roles",
-      "owner": 0,
-      "admins": 1,
-      "mods": 5,
-      "helpers": 1,
-      "blocked": 0
-    },
-    {
-      "at": 1795124191033,
-      "id": "56d52163-e3e2-4357-9843-29002b100e07",
-      "name": "NOMAD",
-      "changes": {
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1795124153425,
-      "id": "7b90f819-624d-461a-9987-f1b6a0a54ef2",
-      "name": "Ashley Wave Trials",
-      "changes": {
-        "holo": {
-          "from": 6,
-          "to": 6.4
-        }
-      },
-      "before": {
-        "valueOverride": 1.6,
-        "holoOverride": 6,
-        "demand": 8,
-        "holoDemand": 10,
-        "priceStatus": "over",
-        "note": "this card is the son of a devil\noverpriced as hell",
-        "confirmed": true
-      },
-      "by": "vxef"
     }
   ]
 }
