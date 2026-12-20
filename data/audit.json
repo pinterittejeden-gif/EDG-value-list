@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797738946642,
+      "id": "8bc567c3-7110-499a-b4bf-d0c5a2d5ac7c",
+      "name": "BEING HOME",
+      "changes": {
+        "value": {
+          "from": 0.652,
+          "to": 0.356
+        }
+      },
+      "before": {
+        "valueOverride": 0.652,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 5,
+        "priceStatus": "fair",
+        "note": "rank 41, not that bad, niche card",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797738924401,
       "id": "b0c5c3a8-02a4-4a64-ad6f-46253ff77c9a",
       "name": "KOCMOC",
