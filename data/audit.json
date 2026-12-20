@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761243983,
+      "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
+      "name": "GRIEF",
+      "changes": {
+        "demand": {
+          "from": 8,
+          "to": 9
+        }
+      },
+      "before": {
+        "valueOverride": 23,
+        "holoOverride": 80,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "Mostly used for trading, or completing index's\nHolo: just hypergamy bro..",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797761228841,
       "id": "876b0b3b-0916-4764-94dc-2e433f8109c3",
       "name": "Operation Evolution",
@@ -10949,35 +10970,6 @@
     {
       "id": "c59d6dce-489a-40b2-aa8e-e91ff760fc2e",
       "name": "Calibrate",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "4fac9298-93ae-4553-abe9-72a562567318",
-      "name": "MINUSdry",
       "changes": {
         "demand": {
           "from": 7,
