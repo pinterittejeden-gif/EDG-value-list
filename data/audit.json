@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797725734913,
+      "id": "4ece95db-18aa-4dd2-9fba-9991e1cce1bc",
+      "name": "Amethyst",
+      "changes": {
+        "demand": {
+          "from": 8,
+          "to": 7
+        },
+        "holoDemand": {
+          "from": 7,
+          "to": 8
+        }
+      },
+      "before": {
+        "valueOverride": 5,
+        "holoOverride": 16.5,
+        "demand": 8,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797725692623,
       "id": "b0b509de-4eed-4415-b419-a02abdc481c1",
       "name": "Tidal Wave",
