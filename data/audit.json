@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739018156,
+      "id": "ca07a223-dd23-437a-8aed-03a5df95f863",
+      "name": "zorin",
+      "changes": {
+        "value": {
+          "from": 0.61,
+          "to": 0.35
+        }
+      },
+      "before": {
+        "valueOverride": 0.61,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 6,
+        "priceStatus": "under",
+        "note": "unknown and niche level",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739003120,
       "id": "1085c65b-4d52-45d0-b7dd-f29e94266f4b",
       "name": "cognitohazard",
