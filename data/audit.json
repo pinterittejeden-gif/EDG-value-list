@@ -2,6 +2,32 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797762066395,
+      "id": "3237ed55-fa08-43ae-a93e-bd485ffe8d55",
+      "name": "THE JET ENGINE",
+      "changes": {
+        "value": {
+          "from": 0.25,
+          "to": 0.1
+        },
+        "holo": {
+          "from": 1,
+          "to": 0.5
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 0.25,
+        "holoOverride": 1,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "no one cares about the jet engine",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797762001572,
       "id": "9484f345-fbfb-4d82-bb6b-faa642aa3d80",
       "name": "Sinister Silence",
@@ -11010,31 +11036,6 @@
         "holoDemand": 8,
         "priceStatus": "fair",
         "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193401953,
-      "id": "c586d155-f78c-43f6-933c-3c11c4aa6600",
-      "name": "poocubed",
-      "changes": {
-        "value": {
-          "from": 0.258,
-          "to": 0.72
-        },
-        "priceStatus": {
-          "from": "fair",
-          "to": "over"
-        }
-      },
-      "before": {
-        "valueOverride": 0.258,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "A bit of demand bcs of doogs",
         "confirmed": true
       },
       "by": "purnaciroberto"
