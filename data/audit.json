@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797738878149,
+      "id": "1178244d-6482-4ef5-a299-c022eb193757",
+      "name": "CONVULSION",
+      "changes": {
+        "value": {
+          "from": 0.58,
+          "to": 0.33
+        }
+      },
+      "before": {
+        "valueOverride": 0.58,
+        "holoOverride": null,
+        "demand": 4,
+        "holoDemand": 3,
+        "priceStatus": "under",
+        "note": "An epic card used to trade legendaries\nrandom level never heard of it",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797738861619,
       "id": "7081880b-fe8c-4d3f-8557-a895b7aee521",
       "name": "Snowbound",
