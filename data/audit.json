@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739003120,
+      "id": "1085c65b-4d52-45d0-b7dd-f29e94266f4b",
+      "name": "cognitohazard",
+      "changes": {
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 0.4,
+        "holoOverride": 2.5,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "now that it fell off to epic its somewhat worth a bit more",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797738988803,
       "id": "68de8323-1894-46b9-9d39-cda105d81155",
       "name": "Maniacal Chains",
