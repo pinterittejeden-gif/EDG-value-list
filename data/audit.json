@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797727629238,
+      "id": "9ca78081-b7f1-4cd4-b5f8-c87ec4279a3c",
+      "name": "Penumbral",
+      "changes": {
+        "value": {
+          "from": 1,
+          "to": 1.1
+        }
+      },
+      "before": {
+        "valueOverride": 1,
+        "holoOverride": 4.3,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797727616966,
       "id": "d6f7ba38-9787-42a2-acf2-4585e69cbb91",
       "name": "Silent clubstep",
