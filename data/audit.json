@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797760775359,
+      "id": "b986f5e6-2368-40df-9082-060d509d14f1",
+      "name": "The Bloop",
+      "changes": {
+        "value": {
+          "from": 1.7,
+          "to": 1.5
+        },
+        "holo": {
+          "from": 5.15,
+          "to": 5
+        }
+      },
+      "before": {
+        "valueOverride": 1.7,
+        "holoOverride": 5.15,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797760725954,
       "id": "e7d15483-bd3b-48b5-ae5a-1a1538d9d7bf",
       "name": "Quanteuse processing",
@@ -11012,16 +11037,6 @@
         101,
         1626
       ]
-    },
-    {
-      "at": 1795121277995,
-      "by": "vxef",
-      "byId": "1172223881122152540",
-      "action": "reject",
-      "proposal": "cb444b4f-beb2-497d-9764-aaf08c24dbd3",
-      "proposalBy": "talkswithvenom",
-      "proposalById": "1407440985205641309",
-      "count": 1
     }
   ]
 }
