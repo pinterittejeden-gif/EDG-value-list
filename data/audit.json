@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739768691,
+      "id": "64b042d2-a084-4a84-83c6-fcc830e84a2e",
+      "name": "Losing Your Mind",
+      "changes": {
+        "value": {
+          "from": 0.45,
+          "to": 0.35
+        }
+      },
+      "before": {
+        "valueOverride": 0.45,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739754215,
       "id": "94000633-1b00-4e52-ae77-48fab8aecf9d",
       "name": "Edge of Destiny",
@@ -11191,31 +11212,6 @@
         "holoDemand": 6,
         "priceStatus": null,
         "note": "about to fall from #100, will prolly lose its Epic'ness\n\n- cduking",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "3237ed55-fa08-43ae-a93e-bd485ffe8d55",
-      "name": "THE JET ENGINE",
-      "changes": {
-        "value": {
-          "from": 0.25,
-          "to": 0.243
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 0.25,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 7,
-        "priceStatus": null,
-        "note": "felt like it\n- cduking",
         "confirmed": true
       },
       "by": "purnaciroberto"
