@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797725692623,
+      "id": "b0b509de-4eed-4415-b419-a02abdc481c1",
+      "name": "Tidal Wave",
+      "changes": {
+        "demand": {
+          "from": 7,
+          "to": 8
+        }
+      },
+      "before": {
+        "valueOverride": 4,
+        "holoOverride": 13,
+        "demand": 7,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797725608629,
       "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
       "name": "Green Bullet",
