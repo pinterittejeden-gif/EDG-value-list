@@ -2,6 +2,24 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797729394186,
+      "id": "64f09701-c651-41ef-ab1b-96a1c4913bd3",
+      "name": "Nullscapes",
+      "changes": {
+        "note": true
+      },
+      "before": {
+        "valueOverride": 2,
+        "holoOverride": 6,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "Often used as a filler for higher trades",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797729147314,
       "id": "b2252317-dcf2-432d-ba36-59642218803c",
       "name": "Saul Goodman",
