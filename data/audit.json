@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797761090746,
+      "id": "7274331e-37b4-4e90-8711-dec7a5d0f00f",
+      "name": "KILLSTEALER",
+      "changes": {
+        "value": {
+          "from": 1.4,
+          "to": 1.1
+        },
+        "holo": {
+          "from": 4.6,
+          "to": 4
+        }
+      },
+      "before": {
+        "valueOverride": 1.4,
+        "holoOverride": 4.6,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797761075200,
       "id": "59a49d83-77fd-4890-a04d-689f1947ad16",
       "name": "Damascus",
@@ -11008,35 +11033,6 @@
     {
       "id": "0e3577a5-b567-4ea0-b39b-43920d3b7caf",
       "name": "Sevvend Clubstep",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "94000633-1b00-4e52-ae77-48fab8aecf9d",
-      "name": "Edge of Destiny",
       "changes": {
         "demand": {
           "from": 7,
