@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739806266,
+      "id": "33f22458-6142-45b2-a45e-9cc488be8304",
+      "name": "Collapse (Nexel)",
+      "changes": {
+        "value": {
+          "from": 0.38,
+          "to": 0.28
+        }
+      },
+      "before": {
+        "valueOverride": 0.38,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739795828,
       "id": "46351fca-4eee-46c3-a8ac-c9f3d930e89d",
       "name": "Belladonna",
@@ -11198,26 +11219,6 @@
         "confirmed": true
       },
       "by": "purnaciroberto"
-    },
-    {
-      "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
-      "name": "GRIEF",
-      "changes": {
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        }
-      },
-      "before": {
-        "valueOverride": 20,
-        "holoOverride": 70,
-        "demand": 10,
-        "holoDemand": 10,
-        "priceStatus": null,
-        "note": "Mostly used for trading, or completing index's\nHolo: just hypergamy bro..",
-        "confirmed": true
-      },
-      "by": "vxef"
     }
   ]
 }
