@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797738861619,
+      "id": "7081880b-fe8c-4d3f-8557-a895b7aee521",
+      "name": "Snowbound",
+      "changes": {
+        "value": {
+          "from": 0.648,
+          "to": 0.348
+        }
+      },
+      "before": {
+        "valueOverride": 0.648,
+        "holoOverride": null,
+        "demand": 7,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "doggie, trick, diamond beat ts",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797738845162,
       "id": "213ff25e-eac6-47fb-baee-6180b436ec8d",
       "name": "Through The Gates",
