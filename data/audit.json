@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739848052,
+      "id": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
+      "name": "ORDINARY",
+      "changes": {
+        "demand": {
+          "from": 7,
+          "to": 6
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 6
+        }
+      },
+      "before": {
+        "valueOverride": 0.24,
+        "holoOverride": null,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "Popular level by vit12 (aka. Daily Dose of GD), wanted alot,",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739816488,
       "id": "0029b449-c191-4a9b-91a2-40a3c96037f6",
       "name": "Codependence (Solo)",
@@ -11191,26 +11216,6 @@
         "confirmed": true
       },
       "by": "purnaciroberto"
-    },
-    {
-      "id": "034634f7-f216-4f34-82dd-003eebd2897e",
-      "name": "Artemis 13",
-      "changes": {
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        }
-      },
-      "before": {
-        "valueOverride": 7,
-        "holoOverride": 24,
-        "demand": 9,
-        "holoDemand": 9,
-        "priceStatus": null,
-        "note": "Wanted for index preety much\nless wanted then grief for sure\n8.9/10 imo\n\n- cduking",
-        "confirmed": true
-      },
-      "by": "vxef"
     }
   ]
 }
