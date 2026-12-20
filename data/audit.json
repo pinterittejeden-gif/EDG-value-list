@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797738914202,
+      "id": "d79120ff-015e-457f-a164-52e98b40f411",
+      "name": "Subterminal Point",
+      "changes": {
+        "value": {
+          "from": 0.66,
+          "to": 0.37
+        }
+      },
+      "before": {
+        "valueOverride": 0.66,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "regular level",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797738901388,
       "id": "67708587-274e-4de8-9be9-55385bbcbc9f",
       "name": "Slaughterhouse ",
