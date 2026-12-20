@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797725812025,
+      "id": "034634f7-f216-4f34-82dd-003eebd2897e",
+      "name": "Artemis 13",
+      "changes": {
+        "demand": {
+          "from": 10,
+          "to": 9
+        }
+      },
+      "before": {
+        "valueOverride": 7,
+        "holoOverride": 27,
+        "demand": 10,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797725734913,
       "id": "4ece95db-18aa-4dd2-9fba-9991e1cce1bc",
       "name": "Amethyst",
