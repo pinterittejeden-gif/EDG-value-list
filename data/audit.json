@@ -2,6 +2,237 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797760783589,
+      "id": "67708587-274e-4de8-9be9-55385bbcbc9f",
+      "name": "Slaughterhouse ",
+      "changes": {
+        "value": {
+          "from": 0.5,
+          "to": 0.3
+        },
+        "holo": {
+          "from": null,
+          "to": 1.2
+        },
+        "demand": {
+          "from": 9,
+          "to": 6
+        },
+        "holoDemand": {
+          "from": 10,
+          "to": 8
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 0.5,
+        "holoOverride": null,
+        "demand": 9,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "Almost Perfect level to flex",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760783589,
+      "id": "92b9d057-f34a-4358-820e-f8bb0af88a43",
+      "name": "Deimos (ItsHybrid)",
+      "changes": {
+        "value": {
+          "from": 0.387,
+          "to": 0.3
+        },
+        "holo": {
+          "from": null,
+          "to": 1.2
+        },
+        "demand": {
+          "from": 7,
+          "to": 6
+        },
+        "holoDemand": {
+          "from": 7,
+          "to": 8
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 0.387,
+        "holoOverride": null,
+        "demand": 7,
+        "holoDemand": 7,
+        "priceStatus": "over",
+        "note": "Not bad card at all, very popular",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760783589,
+      "id": "b0c5c3a8-02a4-4a64-ad6f-46253ff77c9a",
+      "name": "KOCMOC",
+      "changes": {
+        "value": {
+          "from": 0.36,
+          "to": 0.3
+        },
+        "holo": {
+          "from": 2.8,
+          "to": 1.2
+        },
+        "holoDemand": {
+          "from": 7,
+          "to": 8
+        }
+      },
+      "before": {
+        "valueOverride": 0.36,
+        "holoOverride": 2.8,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760783589,
+      "id": "b0f62595-314d-4648-b23e-12756382c126",
+      "name": "Sakupen Circles",
+      "changes": {
+        "value": {
+          "from": 0.36,
+          "to": 0.3
+        },
+        "holo": {
+          "from": null,
+          "to": 1.2
+        },
+        "demand": {
+          "from": 7,
+          "to": 6
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 0.36,
+        "holoOverride": null,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "Robbed for #1, still one of the most popular and wanted level",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760783589,
+      "id": "007000f3-c6b4-440a-a4b3-af7e86e132e9",
+      "name": "Firework",
+      "changes": {
+        "value": {
+          "from": 0.432,
+          "to": 0.3
+        },
+        "holo": {
+          "from": null,
+          "to": 1.2
+        },
+        "demand": {
+          "from": 8,
+          "to": 6
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 0.432,
+        "holoOverride": null,
+        "demand": 8,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "a popular level both created and verified by Trick that might be worth to increase the value of the trade",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760783589,
+      "id": "d3a53d45-e7e1-4ec4-9395-441816eb8425",
+      "name": "Solar Flare",
+      "changes": {
+        "holo": {
+          "from": null,
+          "to": 1.2
+        },
+        "holoDemand": {
+          "from": 7,
+          "to": 8
+        }
+      },
+      "before": {
+        "valueOverride": 0.3,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "NO ONE goes for solar flare now",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797760783589,
+      "id": "21bb5019-d59c-4f9b-94de-281cf4b0ced7",
+      "name": "LIMBO",
+      "changes": {
+        "value": {
+          "from": 0.38,
+          "to": 0.3
+        },
+        "holo": {
+          "from": null,
+          "to": 1.2
+        },
+        "demand": {
+          "from": 8,
+          "to": 6
+        },
+        "holoDemand": {
+          "from": 9,
+          "to": 8
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 0.38,
+        "holoOverride": null,
+        "demand": 8,
+        "holoDemand": 9,
+        "priceStatus": "over",
+        "note": "banning whoever put 0.83 before.\nxtinct 🤮",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797760775359,
       "id": "b986f5e6-2368-40df-9082-060d509d14f1",
       "name": "The Bloop",
@@ -10899,144 +11130,6 @@
         "confirmed": true
       },
       "by": "vxef"
-    },
-    {
-      "id": "2c273751-18cc-4871-87e4-5a1a9879e05e",
-      "name": "Infinite Chaos",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "876b0b3b-0916-4764-94dc-2e433f8109c3",
-      "name": "Operation Evolution",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "56d52163-e3e2-4357-9843-29002b100e07",
-      "name": "NOMAD",
-      "changes": {
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 8
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1795121986960,
-      "by": "vxef",
-      "byId": "1172223881122152540",
-      "action": "anchors",
-      "ranks": [
-        1,
-        25,
-        100,
-        1626
-      ]
-    },
-    {
-      "id": "ed9c1e0f-05ee-4e4f-84eb-9cb172cd526e",
-      "name": "Trickshot",
-      "changes": {
-        "value": {
-          "from": 0.161,
-          "to": 0.08
-        }
-      },
-      "before": {
-        "valueOverride": 0.161,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1795121738792,
-      "by": "vxef",
-      "byId": "1172223881122152540",
-      "action": "anchors",
-      "ranks": [
-        1,
-        25,
-        100,
-        1626
-      ]
-    },
-    {
-      "at": 1795121699150,
-      "by": "vxef",
-      "byId": "1172223881122152540",
-      "action": "anchors",
-      "ranks": [
-        1,
-        25,
-        101,
-        1626
-      ]
     }
   ]
 }
