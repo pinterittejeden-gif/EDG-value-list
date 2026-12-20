@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739083107,
+      "id": "70810896-8147-445f-82d0-028cce2297da",
+      "name": "Master of Puppets",
+      "changes": {
+        "value": {
+          "from": 0.663,
+          "to": 0.32
+        }
+      },
+      "before": {
+        "valueOverride": 0.663,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "level known for chokepoints",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739068924,
       "id": "61ade6ee-e274-45b9-9537-3362259f8625",
       "name": "The Salt Factory",
@@ -11271,15 +11292,6 @@
       "owner": 0,
       "admins": 1,
       "mods": 1
-    },
-    {
-      "at": 1795099477449,
-      "by": "vxef",
-      "byId": "1172223881122152540",
-      "action": "roles",
-      "owner": 0,
-      "admins": 1,
-      "mods": 0
     }
   ]
 }
