@@ -2,6 +2,37 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797756522171,
+      "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
+      "name": "GRIEF",
+      "changes": {
+        "value": {
+          "from": 22,
+          "to": 23
+        }
+      },
+      "before": {
+        "valueOverride": 22,
+        "holoOverride": 80,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "Mostly used for trading, or completing index's\nHolo: just hypergamy bro..",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
+      "at": 1797756522171,
+      "by": "vxef",
+      "byId": "1172223881122152540",
+      "action": "approve",
+      "proposal": "02793b45-91c5-48ec-b036-30a9315fd0bd",
+      "proposalBy": "idyvist",
+      "proposalById": "758877387151900762",
+      "count": 1
+    },
+    {
       "at": 1797739848052,
       "id": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
       "name": "ORDINARY",
@@ -11173,46 +11204,6 @@
         "holoDemand": null,
         "priceStatus": null,
         "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "94fddf8f-5edf-4db6-8ba7-9106d5b67d08",
-      "name": "Society",
-      "changes": {
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        }
-      },
-      "before": {
-        "valueOverride": 6,
-        "holoOverride": 20,
-        "demand": 9,
-        "holoDemand": 9,
-        "priceStatus": null,
-        "note": "Only popular because former top 1\n\n- cduking",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "id": "9484f345-fbfb-4d82-bb6b-faa642aa3d80",
-      "name": "Sinister Silence",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.246
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 7,
-        "priceStatus": "fair",
-        "note": "only wanted for %100 holo",
         "confirmed": true
       },
       "by": "purnaciroberto"
