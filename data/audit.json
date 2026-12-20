@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739637499,
+      "id": "146c9eed-2b47-483c-93a2-6b336adea84a",
+      "name": "COMBUSTION",
+      "changes": {
+        "demand": {
+          "from": 7,
+          "to": 6
+        }
+      },
+      "before": {
+        "valueOverride": 0.31,
+        "holoOverride": null,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Comobusatrion",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739606919,
       "id": "d3a53d45-e7e1-4ec4-9395-441816eb8425",
       "name": "Solar Flare",
@@ -11244,29 +11265,6 @@
         "confirmed": true
       },
       "by": "purnaciroberto"
-    },
-    {
-      "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
-      "name": "Green Bullet",
-      "changes": {
-        "value": {
-          "from": 4.516,
-          "to": 3.2
-        },
-        "holo": {
-          "from": 14.194,
-          "to": 9
-        }
-      },
-      "before": {
-        "valueOverride": 4.516,
-        "holoOverride": 14.194,
-        "demand": 6,
-        "holoDemand": 8,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "proguyz78"
     }
   ]
 }
