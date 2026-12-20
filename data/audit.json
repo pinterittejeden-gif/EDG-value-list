@@ -2,6 +2,48 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797738592119,
+      "id": "4736d3e3-6166-44eb-941d-d94a5f2d6cc4",
+      "name": "Ultra Paracosm",
+      "changes": {
+        "value": {
+          "from": 1,
+          "to": 1.1
+        }
+      },
+      "before": {
+        "valueOverride": 1,
+        "holoOverride": 3.5,
+        "demand": 7,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
+      "at": 1797738592119,
+      "id": "45036980-77db-4bb5-9720-59ef3001a12e",
+      "name": "andromeda",
+      "changes": {
+        "value": {
+          "from": 1,
+          "to": 1.1
+        }
+      },
+      "before": {
+        "valueOverride": 1,
+        "holoOverride": 3.5,
+        "demand": 7,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "very wacky price rating. either overpriced, fair or underpriced, really depends on the trade and context",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797730071851,
       "id": "21bb5019-d59c-4f9b-94de-281cf4b0ced7",
       "name": "LIMBO",
