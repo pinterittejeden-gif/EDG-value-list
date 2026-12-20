@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739060452,
+      "id": "b0f62595-314d-4648-b23e-12756382c126",
+      "name": "Sakupen Circles",
+      "changes": {
+        "value": {
+          "from": 0.7,
+          "to": 0.36
+        }
+      },
+      "before": {
+        "valueOverride": 0.7,
+        "holoOverride": null,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "Robbed for #1, still one of the most popular and wanted level",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739046148,
       "id": "51a1538a-b53a-4f31-9fed-715b4e9e5951",
       "name": "CHIL",
@@ -11241,17 +11262,6 @@
     },
     {
       "at": 1795097516244,
-      "by": "import",
-      "action": "sheet-import",
-      "url": "https://docs.google.com/spreadsheets/d/1zSUN6pZ-kzTptvaG_gEPOAkldx38Qwuv16_4iNqG1d0/edit?gid=0#gid=0",
-      "priced": 45,
-      "holoPriced": 36,
-      "demands": 42,
-      "holoDemands": 34,
-      "unitValue": 775
-    },
-    {
-      "at": 1795097478584,
       "by": "import",
       "action": "sheet-import",
       "url": "https://docs.google.com/spreadsheets/d/1zSUN6pZ-kzTptvaG_gEPOAkldx38Qwuv16_4iNqG1d0/edit?gid=0#gid=0",
