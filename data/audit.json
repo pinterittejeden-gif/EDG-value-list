@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797725888640,
+      "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
+      "name": "GRIEF",
+      "changes": {
+        "value": {
+          "from": 20,
+          "to": 22
+        }
+      },
+      "before": {
+        "valueOverride": 20,
+        "holoOverride": 80,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "Mostly used for trading, or completing index's\nHolo: just hypergamy bro..",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797725812025,
       "id": "034634f7-f216-4f34-82dd-003eebd2897e",
       "name": "Artemis 13",
