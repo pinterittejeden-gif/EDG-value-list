@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797727065665,
+      "id": "a94a4e9e-c3e6-4d65-a77d-1533b33cd05d",
+      "name": "FOREST OF SPIKES",
+      "changes": {
+        "holoDemand": {
+          "from": 9,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 1,
+        "holoOverride": 3.5,
+        "demand": 6,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "A filler card for higher trades",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797726963170,
       "id": "8d117c28-8955-4cf9-9b72-4ca2e211534a",
       "name": "Spectre",
