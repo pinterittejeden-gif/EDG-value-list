@@ -2,6 +2,32 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797729671001,
+      "id": "7081880b-fe8c-4d3f-8557-a895b7aee521",
+      "name": "Snowbound",
+      "changes": {
+        "demand": {
+          "from": 4,
+          "to": 7
+        },
+        "holoDemand": {
+          "from": 5,
+          "to": 7
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 0.648,
+        "holoOverride": null,
+        "demand": 4,
+        "holoDemand": 5,
+        "priceStatus": "fair",
+        "note": "An epic card used to trade legendaries",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797729641391,
       "id": "72bf2c18-1299-408b-bca2-3da986956632",
       "name": "KOSETSU",
