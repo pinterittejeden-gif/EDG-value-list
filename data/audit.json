@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797727564136,
+      "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
+      "name": "METROPOLIS",
+      "changes": {
+        "demand": {
+          "from": 6,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 1.2,
+        "holoOverride": 3.4,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797727554809,
       "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
       "name": "METROPOLIS",
