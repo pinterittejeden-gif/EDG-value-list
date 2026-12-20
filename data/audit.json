@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797760725954,
+      "id": "e7d15483-bd3b-48b5-ae5a-1a1538d9d7bf",
+      "name": "Quanteuse processing",
+      "changes": {
+        "value": {
+          "from": 1.8,
+          "to": 1.6
+        },
+        "holo": {
+          "from": 5.3,
+          "to": 5
+        }
+      },
+      "before": {
+        "valueOverride": 1.8,
+        "holoOverride": 5.3,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Often used as a filler for higher trades",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797760711934,
       "id": "2d363340-d8ae-4049-a729-a5cf50c0252b",
       "name": "BOOBAWAMBA",
@@ -10996,14 +11021,6 @@
       "proposal": "cb444b4f-beb2-497d-9764-aaf08c24dbd3",
       "proposalBy": "talkswithvenom",
       "proposalById": "1407440985205641309",
-      "count": 1
-    },
-    {
-      "at": 1795121203575,
-      "by": "talkswithvenom",
-      "byId": "1407440985205641309",
-      "action": "suggest",
-      "proposal": "cb444b4f-beb2-497d-9764-aaf08c24dbd3",
       "count": 1
     }
   ]
