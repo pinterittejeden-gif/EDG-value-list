@@ -2,6 +2,28 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797729507207,
+      "id": "1178244d-6482-4ef5-a299-c022eb193757",
+      "name": "CONVULSION",
+      "changes": {
+        "priceStatus": {
+          "from": "fair",
+          "to": "under"
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 0.58,
+        "holoOverride": null,
+        "demand": 4,
+        "holoDemand": 3,
+        "priceStatus": "fair",
+        "note": "An epic card used to trade legendaries",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797729482620,
       "id": "1178244d-6482-4ef5-a299-c022eb193757",
       "name": "CONVULSION",
