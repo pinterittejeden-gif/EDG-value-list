@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739068924,
+      "id": "61ade6ee-e274-45b9-9537-3362259f8625",
+      "name": "The Salt Factory",
+      "changes": {
+        "value": {
+          "from": 0.666,
+          "to": 0.333
+        }
+      },
+      "before": {
+        "valueOverride": 0.666,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 4,
+        "priceStatus": "fair",
+        "note": "preety niche level, i didnt know if this level existed or nah",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739060452,
       "id": "b0f62595-314d-4648-b23e-12756382c126",
       "name": "Sakupen Circles",
@@ -11259,17 +11280,6 @@
       "owner": 0,
       "admins": 1,
       "mods": 0
-    },
-    {
-      "at": 1795097516244,
-      "by": "import",
-      "action": "sheet-import",
-      "url": "https://docs.google.com/spreadsheets/d/1zSUN6pZ-kzTptvaG_gEPOAkldx38Qwuv16_4iNqG1d0/edit?gid=0#gid=0",
-      "priced": 45,
-      "holoPriced": 36,
-      "demands": 42,
-      "holoDemands": 34,
-      "unitValue": 775
     }
   ]
 }
