@@ -2,6 +2,36 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797729147314,
+      "id": "b2252317-dcf2-432d-ba36-59642218803c",
+      "name": "Saul Goodman",
+      "changes": {
+        "value": {
+          "from": 0.723,
+          "to": 0.5
+        },
+        "demand": {
+          "from": 8,
+          "to": 6
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 0.723,
+        "holoOverride": null,
+        "demand": 8,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "Popular rn because of doogs",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797728881489,
       "id": "d3a53d45-e7e1-4ec4-9395-441816eb8425",
       "name": "Solar Flare",
