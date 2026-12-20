@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739426977,
+      "id": "01746dbe-64c3-486a-ba55-e2008bedaed1",
+      "name": "Pinnacle of Life",
+      "changes": {
+        "value": {
+          "from": 0.641,
+          "to": 0.341
+        }
+      },
+      "before": {
+        "valueOverride": 0.641,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 5,
+        "priceStatus": "fair",
+        "note": "An epic card used to trade legendaries",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739415546,
       "id": "f79695b9-ddb2-46ab-bef6-a231917db6d5",
       "name": "Apocalyptic Trilogy",
@@ -11278,29 +11299,6 @@
         "confirmed": true
       },
       "by": "purnaciroberto"
-    },
-    {
-      "id": "78d2148c-d0eb-468e-979a-aee250514f02",
-      "name": "ANNIHILATED",
-      "changes": {
-        "demand": {
-          "from": null,
-          "to": 10
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 10
-        }
-      },
-      "before": {
-        "valueOverride": 67,
-        "holoOverride": null,
-        "demand": null,
-        "holoDemand": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
     }
   ]
 }
