@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739780382,
+      "id": "2471e1cc-ff59-471f-bc1c-eca3651a8591",
+      "name": "Haunted Ship",
+      "changes": {
+        "value": {
+          "from": 0.444,
+          "to": 0.344
+        }
+      },
+      "before": {
+        "valueOverride": 0.444,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739768691,
       "id": "64b042d2-a084-4a84-83c6-fcc830e84a2e",
       "name": "Losing Your Mind",
@@ -11190,21 +11211,6 @@
           "to": "under"
         }
       },
-      "before": {
-        "valueOverride": 0.23,
-        "holoOverride": null,
-        "demand": 4,
-        "holoDemand": 6,
-        "priceStatus": null,
-        "note": "about to fall from #100, will prolly lose its Epic'ness\n\n- cduking",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "id": "9c12bb17-9512-4771-b6e9-9e51c819ed01",
-      "name": "Coalescence",
-      "changes": {},
       "before": {
         "valueOverride": 0.23,
         "holoOverride": null,
