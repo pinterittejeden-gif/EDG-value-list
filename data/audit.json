@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797739665404,
+      "id": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
+      "name": "BRITNEY NO SCLEARS",
+      "changes": {
+        "value": {
+          "from": 0.499,
+          "to": 0.299
+        }
+      },
+      "before": {
+        "valueOverride": 0.499,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797739647592,
       "id": "b2252317-dcf2-432d-ba36-59642218803c",
       "name": "Saul Goodman",
@@ -11224,37 +11245,6 @@
         "holoDemand": 10,
         "priceStatus": null,
         "note": "One of the most popular levels out on the list, because of its popularity and its difficulty, solid 9/10",
-        "confirmed": true
-      },
-      "by": "proguyz78"
-    },
-    {
-      "id": "b55de8a2-94d8-41c1-a933-17124e4461e9",
-      "name": "Antarctic Lights",
-      "changes": {
-        "value": {
-          "from": 3.871,
-          "to": 2.4
-        },
-        "holo": {
-          "from": 12.903,
-          "to": 7
-        },
-        "demand": {
-          "from": 8,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": 10,
-          "to": 5
-        }
-      },
-      "before": {
-        "valueOverride": 3.871,
-        "holoOverride": 12.903,
-        "demand": 8,
-        "holoDemand": 10,
-        "note": "",
         "confirmed": true
       },
       "by": "proguyz78"
