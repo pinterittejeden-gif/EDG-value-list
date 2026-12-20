@@ -2,6 +2,48 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797729760559,
+      "id": "1085c65b-4d52-45d0-b7dd-f29e94266f4b",
+      "name": "cognitohazard",
+      "changes": {
+        "value": {
+          "from": 0.7,
+          "to": 6.7
+        }
+      },
+      "before": {
+        "valueOverride": 0.7,
+        "holoOverride": 2.5,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "now that it fell off to epic its somewhat worth a bit more",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
+      "at": 1797729760559,
+      "id": "24d0f430-f42f-45b9-af35-b6eea34be7df",
+      "name": "The Lightning Rod",
+      "changes": {
+        "value": {
+          "from": 0.7,
+          "to": 6.7
+        }
+      },
+      "before": {
+        "valueOverride": 0.7,
+        "holoOverride": null,
+        "demand": 7,
+        "holoDemand": 6,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797729742981,
       "id": "24d0f430-f42f-45b9-af35-b6eea34be7df",
       "name": "The Lightning Rod",
