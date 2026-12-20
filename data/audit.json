@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797726963170,
+      "id": "8d117c28-8955-4cf9-9b72-4ca2e211534a",
+      "name": "Spectre",
+      "changes": {
+        "holo": {
+          "from": 3.5,
+          "to": 3.25
+        }
+      },
+      "before": {
+        "valueOverride": 0.8,
+        "holoOverride": 3.5,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797726936983,
       "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
       "name": "METROPOLIS",
