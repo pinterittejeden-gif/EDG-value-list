@@ -2,6 +2,48 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797729641391,
+      "id": "72bf2c18-1299-408b-bca2-3da986956632",
+      "name": "KOSETSU",
+      "changes": {
+        "value": {
+          "from": 0.575,
+          "to": 6.35
+        }
+      },
+      "before": {
+        "valueOverride": 0.575,
+        "holoOverride": null,
+        "demand": 6,
+        "holoDemand": 5,
+        "priceStatus": "fair",
+        "note": "An epic card used to trade legendaries. also used in alot of trading for holos",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
+      "at": 1797729641391,
+      "id": "51200df7-7a51-455c-b2c8-25cc6f6f0114",
+      "name": "NervHell",
+      "changes": {
+        "value": {
+          "from": 0.596,
+          "to": 6.35
+        }
+      },
+      "before": {
+        "valueOverride": 0.596,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797729611322,
       "id": "c40aeba7-841e-47e8-8c05-9e02dddedb83",
       "name": "Loops of Fury",
