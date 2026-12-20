@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797725127250,
+      "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
+      "name": "METROPOLIS",
+      "changes": {
+        "value": {
+          "from": 1.1,
+          "to": 0.85
+        },
+        "holo": {
+          "from": 4.2,
+          "to": 3.6
+        }
+      },
+      "before": {
+        "valueOverride": 1.1,
+        "holoOverride": 4.2,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxef"
+    },
+    {
       "at": 1797725093407,
       "id": "3d351b86-3762-4eee-95aa-8dbd16189531",
       "name": "Menace",
