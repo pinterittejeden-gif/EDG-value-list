@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797738924401,
+      "id": "b0c5c3a8-02a4-4a64-ad6f-46253ff77c9a",
+      "name": "KOCMOC",
+      "changes": {
+        "value": {
+          "from": 0.6,
+          "to": 0.36
+        }
+      },
+      "before": {
+        "valueOverride": 0.6,
+        "holoOverride": 2.8,
+        "demand": 8,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797738914202,
       "id": "d79120ff-015e-457f-a164-52e98b40f411",
       "name": "Subterminal Point",
