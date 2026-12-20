@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797727554809,
+      "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
+      "name": "METROPOLIS",
+      "changes": {
+        "value": {
+          "from": 0.85,
+          "to": 1.2
+        }
+      },
+      "before": {
+        "valueOverride": 0.85,
+        "holoOverride": 3.4,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1797727065665,
       "id": "a94a4e9e-c3e6-4d65-a77d-1533b33cd05d",
       "name": "FOREST OF SPIKES",
