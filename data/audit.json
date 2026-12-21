@@ -2,6 +2,28 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797830854214,
+      "id": "b0b509de-4eed-4415-b419-a02abdc481c1",
+      "name": "Tidal Wave",
+      "changes": {
+        "holo": {
+          "from": 13,
+          "to": 14
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 4,
+        "holoOverride": 13,
+        "demand": 8,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1797830733925,
       "id": "84080532-a440-4069-882c-88a286aabee1",
       "name": "ORBIT",
@@ -10996,27 +11018,6 @@
         "value": {
           "from": null,
           "to": 0.488
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193641214,
-      "id": "c6a61442-41b8-4ecd-b55a-7bbeb6d1cb47",
-      "name": "Stellar Night",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.491
         }
       },
       "before": {
