@@ -2,6 +2,14 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797868431618,
+      "by": "noobi008.",
+      "byId": "1469745420174360758",
+      "action": "suggest",
+      "proposal": "78e45291-d660-4172-97de-ebc7c757eab7",
+      "count": 1
+    },
+    {
       "at": 1797831054792,
       "id": "64f09701-c651-41ef-ab1b-96a1c4913bd3",
       "name": "Nullscapes",
@@ -11017,24 +11025,6 @@
         "confirmed": true
       },
       "by": "vxef"
-    },
-    {
-      "at": 1795193792758,
-      "id": "db14f08e-b813-475f-8518-6cdcd7db20b9",
-      "name": "BLAZEIT",
-      "changes": {
-        "note": true
-      },
-      "before": {
-        "valueOverride": 0.63,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 6,
-        "priceStatus": "fair",
-        "note": "Overpriced like all the new cards",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
     }
   ]
 }

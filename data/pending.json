@@ -2,6 +2,33 @@
   "schema": 1,
   "proposals": [
     {
+      "id": "78e45291-d660-4172-97de-ebc7c757eab7",
+      "at": 1797868431618,
+      "by": "noobi008.",
+      "byId": "1469745420174360758",
+      "kind": "suggestion",
+      "reason": "i collect alot of Without U's (1600+) along with other people who also have over 1000 copies and i am someone who does overpay a little bit for Without U's",
+      "message": "i collect alot of Without U's (1600+) along with other people who also have over 1000 copies and i am someone who does overpay a little bit for Without U's",
+      "changes": [
+        {
+          "id": "84b58614-9743-4ad8-bff8-8a2f49a645df",
+          "fields": [
+            "valueOverride",
+            "holoOverride",
+            "demand",
+            "holoDemand"
+          ],
+          "valueOverride": 0.01,
+          "holoOverride": 0.035,
+          "demand": 3,
+          "holoDemand": 3,
+          "priceStatus": null,
+          "note": ""
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "abe56bda-6aad-4ed4-b710-626dab42cd1e",
       "at": 1797809640555,
       "by": "tamegiraffe",
