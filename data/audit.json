@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797869607775,
+      "id": "b0c5c3a8-02a4-4a64-ad6f-46253ff77c9a",
+      "name": "KOCMOC",
+      "changes": {
+        "holo": {
+          "from": 2.8,
+          "to": 1.2
+        }
+      },
+      "before": {
+        "valueOverride": 0.36,
+        "holoOverride": 2.8,
+        "demand": 7,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797868431618,
       "by": "noobi008.",
       "byId": "1469745420174360758",
@@ -11000,31 +11021,6 @@
         "confirmed": true
       },
       "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193816057,
-      "id": "84080532-a440-4069-882c-88a286aabee1",
-      "name": "ORBIT",
-      "changes": {
-        "value": {
-          "from": 4,
-          "to": 3.5
-        },
-        "holo": {
-          "from": 10,
-          "to": 9
-        }
-      },
-      "before": {
-        "valueOverride": 4,
-        "holoOverride": 10,
-        "demand": 7,
-        "holoDemand": 8,
-        "priceStatus": "over",
-        "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
     }
   ]
 }
