@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797830718823,
+      "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
+      "name": "Green Bullet",
+      "changes": {
+        "holo": {
+          "from": 10,
+          "to": 11.5
+        }
+      },
+      "before": {
+        "valueOverride": 3.5,
+        "holoOverride": 10,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "under",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1797830580577,
       "id": "b55de8a2-94d8-41c1-a933-17124e4461e9",
       "name": "Antarctic Lights",
@@ -11005,27 +11026,6 @@
         "holoDemand": 8,
         "priceStatus": "fair",
         "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193590076,
-      "id": "b2252317-dcf2-432d-ba36-59642218803c",
-      "name": "Saul Goodman",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.723
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 8,
-        "holoDemand": 8,
-        "priceStatus": "over",
-        "note": "Popular rn because of doogs",
         "confirmed": true
       },
       "by": "purnaciroberto"
