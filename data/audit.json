@@ -2,6 +2,24 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797869681563,
+      "id": "581d8714-28e4-4f11-ab8a-e7ebcbd76b2e",
+      "name": "Dajski",
+      "changes": {
+        "note": true
+      },
+      "before": {
+        "valueOverride": 1,
+        "holoOverride": null,
+        "demand": 9,
+        "holoDemand": 9,
+        "priceStatus": "over",
+        "note": "currently overpayed for",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1797869607775,
       "id": "b0c5c3a8-02a4-4a64-ad6f-46253ff77c9a",
       "name": "KOCMOC",
@@ -10988,27 +11006,6 @@
         "value": {
           "from": null,
           "to": 0.45
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193846648,
-      "id": "94000633-1b00-4e52-ae77-48fab8aecf9d",
-      "name": "Edge of Destiny",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.466
         }
       },
       "before": {
