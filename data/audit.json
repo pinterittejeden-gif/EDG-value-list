@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797830733925,
+      "id": "84080532-a440-4069-882c-88a286aabee1",
+      "name": "ORBIT",
+      "changes": {
+        "holo": {
+          "from": 11,
+          "to": 12
+        }
+      },
+      "before": {
+        "valueOverride": 3.5,
+        "holoOverride": 11,
+        "demand": 8,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1797830718823,
       "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
       "name": "Green Bullet",
@@ -11000,27 +11021,6 @@
       },
       "before": {
         "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193616687,
-      "id": "c46ddc54-db3f-4641-888a-f087a38ea4c9",
-      "name": "BRITNEY NO SCLEARS",
-      "changes": {
-        "value": {
-          "from": 0.232,
-          "to": 0.499
-        }
-      },
-      "before": {
-        "valueOverride": 0.232,
         "holoOverride": null,
         "demand": 5,
         "holoDemand": 8,
