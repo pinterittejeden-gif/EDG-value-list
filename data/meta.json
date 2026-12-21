@@ -7,5 +7,12 @@
   "pending": 0,
   "valued": 111,
   "demandSet": 1680,
-  "revision": 537
+  "revision": 538,
+  "updatedAt": 1797866319365,
+  "pages": 9,
+  "lastChange": {
+    "added": 0,
+    "updated": 0,
+    "touched": 1
+  }
 }
