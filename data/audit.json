@@ -2,6 +2,35 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797830900407,
+      "id": "034634f7-f216-4f34-82dd-003eebd2897e",
+      "name": "Artemis 13",
+      "changes": {
+        "holo": {
+          "from": 27,
+          "to": 28
+        },
+        "demand": {
+          "from": 9,
+          "to": 8
+        },
+        "holoDemand": {
+          "from": 10,
+          "to": 8
+        }
+      },
+      "before": {
+        "valueOverride": 7,
+        "holoOverride": 27,
+        "demand": 9,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1797830854214,
       "id": "b0b509de-4eed-4415-b419-a02abdc481c1",
       "name": "Tidal Wave",
@@ -11006,27 +11035,6 @@
         "holoDemand": 8,
         "priceStatus": "over",
         "note": "for some reason overpriced? no clue why but people just offer alot for it. ah those cherryslop cards...",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193674216,
-      "id": "7236da3d-a27b-4a7d-b3ac-aa2a6aff1119",
-      "name": "Gaggatrondra",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.488
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
         "confirmed": true
       },
       "by": "purnaciroberto"
