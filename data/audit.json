@@ -2,6 +2,28 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1797831054792,
+      "id": "64f09701-c651-41ef-ab1b-96a1c4913bd3",
+      "name": "Nullscapes",
+      "changes": {
+        "holo": {
+          "from": 6,
+          "to": 6.5
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 2,
+        "holoOverride": 6,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "Often used as a filler for higher trades\nextremely overpriced for reasons i will never understand",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1797830955092,
       "id": "94fddf8f-5edf-4db6-8ba7-9106d5b67d08",
       "name": "Society",
@@ -11009,39 +11031,6 @@
         "demand": 5,
         "holoDemand": 6,
         "priceStatus": "fair",
-        "note": "Overpriced like all the new cards",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193765124,
-      "id": "db14f08e-b813-475f-8518-6cdcd7db20b9",
-      "name": "BLAZEIT",
-      "changes": {
-        "value": {
-          "from": 0.87,
-          "to": 0.63
-        },
-        "demand": {
-          "from": 8,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": 9,
-          "to": 6
-        },
-        "priceStatus": {
-          "from": "over",
-          "to": "fair"
-        }
-      },
-      "before": {
-        "valueOverride": 0.87,
-        "holoOverride": null,
-        "demand": 8,
-        "holoDemand": 9,
-        "priceStatus": "over",
         "note": "Overpriced like all the new cards",
         "confirmed": true
       },
