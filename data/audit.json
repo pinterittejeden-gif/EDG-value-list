@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798014647544,
+      "id": "4ae11fe6-fd93-4a4b-8481-3048d3edf736",
+      "name": "Acheron",
+      "changes": {
+        "holo": {
+          "from": 3.5,
+          "to": 3.3
+        }
+      },
+      "before": {
+        "valueOverride": 1,
+        "holoOverride": 3.5,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1798014634093,
       "id": "3d351b86-3762-4eee-95aa-8dbd16189531",
       "name": "Menace",
@@ -10997,27 +11018,6 @@
       },
       "before": {
         "valueOverride": 0.41,
-        "holoOverride": null,
-        "demand": 8,
-        "holoDemand": 9,
-        "priceStatus": "over",
-        "note": "😍😍😍😍😍😍😍😍😍😍😍 overpriced rn bcs of vapestinct",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795194127013,
-      "id": "21bb5019-d59c-4f9b-94de-281cf4b0ced7",
-      "name": "LIMBO",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.41
-        }
-      },
-      "before": {
-        "valueOverride": null,
         "holoOverride": null,
         "demand": 8,
         "holoDemand": 9,
