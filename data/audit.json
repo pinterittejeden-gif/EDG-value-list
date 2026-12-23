@@ -2,6 +2,32 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798043708452,
+      "id": "034634f7-f216-4f34-82dd-003eebd2897e",
+      "name": "Artemis 13",
+      "changes": {
+        "holo": {
+          "from": 28,
+          "to": 27
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 7
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 7,
+        "holoOverride": 28,
+        "demand": 8,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1798014647544,
       "id": "4ae11fe6-fd93-4a4b-8481-3048d3edf736",
       "name": "Acheron",
@@ -11005,27 +11031,6 @@
         "confirmed": true
       },
       "by": "endergamerz."
-    },
-    {
-      "at": 1795194159243,
-      "id": "21bb5019-d59c-4f9b-94de-281cf4b0ced7",
-      "name": "LIMBO",
-      "changes": {
-        "value": {
-          "from": 0.41,
-          "to": 1.2
-        }
-      },
-      "before": {
-        "valueOverride": 0.41,
-        "holoOverride": null,
-        "demand": 8,
-        "holoDemand": 9,
-        "priceStatus": "over",
-        "note": "😍😍😍😍😍😍😍😍😍😍😍 overpriced rn bcs of vapestinct",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
     }
   ]
 }
