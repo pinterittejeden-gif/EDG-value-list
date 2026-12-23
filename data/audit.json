@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798014577656,
+      "id": "c9227a33-a5d4-47d3-a025-a07781f228e1",
+      "name": "Abyss of Darkness",
+      "changes": {
+        "holo": {
+          "from": 3.1,
+          "to": 3
+        },
+        "holoDemand": {
+          "from": 9,
+          "to": 7
+        }
+      },
+      "before": {
+        "valueOverride": 0.8,
+        "holoOverride": 3.1,
+        "demand": 6,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1798014564401,
       "id": "06898192-2f94-4b57-a18b-d95cc73c69e5",
       "name": "Kyouki",
@@ -10998,27 +11023,6 @@
         "holoDemand": 8,
         "priceStatus": "fair",
         "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795194074472,
-      "id": "d3a53d45-e7e1-4ec4-9395-441816eb8425",
-      "name": "Solar Flare",
-      "changes": {
-        "value": {
-          "from": 0.206,
-          "to": 0.673
-        }
-      },
-      "before": {
-        "valueOverride": 0.206,
-        "holoOverride": 0.839,
-        "demand": 8,
-        "holoDemand": 9,
-        "priceStatus": "over",
-        "note": "At least 5 ppl are fighting for most",
         "confirmed": true
       },
       "by": "purnaciroberto"
