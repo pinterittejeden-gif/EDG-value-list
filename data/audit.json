@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798014634093,
+      "id": "3d351b86-3762-4eee-95aa-8dbd16189531",
+      "name": "Menace",
+      "changes": {
+        "holo": {
+          "from": 3.2,
+          "to": 3
+        }
+      },
+      "before": {
+        "valueOverride": 0.8,
+        "holoOverride": 3.2,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1798014577656,
       "id": "c9227a33-a5d4-47d3-a025-a07781f228e1",
       "name": "Abyss of Darkness",
@@ -11002,27 +11023,6 @@
         "holoDemand": 9,
         "priceStatus": "over",
         "note": "😍😍😍😍😍😍😍😍😍😍😍 overpriced rn bcs of vapestinct",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795194097299,
-      "id": "822815ac-fcb8-40b3-b42d-bd692095129c",
-      "name": "The Catacombs",
-      "changes": {
-        "value": {
-          "from": 0.206,
-          "to": 0.42
-        }
-      },
-      "before": {
-        "valueOverride": 0.206,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
         "confirmed": true
       },
       "by": "purnaciroberto"
