@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798014433694,
+      "id": "2d363340-d8ae-4049-a729-a5cf50c0252b",
+      "name": "BOOBAWAMBA",
+      "changes": {
+        "holo": {
+          "from": 5,
+          "to": 5.5
+        }
+      },
+      "before": {
+        "valueOverride": 1.7,
+        "holoOverride": 5,
+        "demand": 7,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "nice card ig",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1798014414351,
       "id": "64f09701-c651-41ef-ab1b-96a1c4913bd3",
       "name": "Nullscapes",
@@ -10985,27 +11006,6 @@
         "value": {
           "from": null,
           "to": 0.436
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795193909370,
-      "id": "2471e1cc-ff59-471f-bc1c-eca3651a8591",
-      "name": "Haunted Ship",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.444
         }
       },
       "before": {
