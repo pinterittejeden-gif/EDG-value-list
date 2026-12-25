@@ -2,6 +2,37 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798212336309,
+      "id": "b55de8a2-94d8-41c1-a933-17124e4461e9",
+      "name": "Antarctic Lights",
+      "changes": {
+        "value": {
+          "from": 3,
+          "to": 3.2
+        }
+      },
+      "before": {
+        "valueOverride": 3,
+        "holoOverride": 10,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "not getting out of the top 10 soon",
+        "confirmed": true
+      },
+      "by": "lilysquared_"
+    },
+    {
+      "at": 1798212336309,
+      "by": "lilysquared_",
+      "byId": "908366777417891921",
+      "action": "approve",
+      "proposal": "abe56bda-6aad-4ed4-b710-626dab42cd1e",
+      "proposalBy": "tamegiraffe",
+      "proposalById": "1500951757029642412",
+      "count": 1
+    },
+    {
       "at": 1798202769875,
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
       "name": "GRIEF",
@@ -10977,48 +11008,6 @@
         "holoDemand": 8,
         "priceStatus": "fair",
         "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795194216382,
-      "id": "fe68a17e-503f-4d9c-bec0-fde6bd847a69",
-      "name": "Make Paul Dance",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.41
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 6,
-        "priceStatus": "fair",
-        "note": "Making him dance rn",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795194183631,
-      "id": "21bb5019-d59c-4f9b-94de-281cf4b0ced7",
-      "name": "LIMBO",
-      "changes": {
-        "value": {
-          "from": 1.2,
-          "to": 0.83
-        }
-      },
-      "before": {
-        "valueOverride": 1.2,
-        "holoOverride": null,
-        "demand": 8,
-        "holoDemand": 9,
-        "priceStatus": "over",
-        "note": "😍😍😍😍😍😍😍😍😍😍😍 overpriced rn bcs of vapestinct",
         "confirmed": true
       },
       "by": "purnaciroberto"
