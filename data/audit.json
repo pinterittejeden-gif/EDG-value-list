@@ -2,6 +2,22 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798202769875,
+      "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
+      "name": "GRIEF",
+      "changes": {},
+      "before": {
+        "valueOverride": 23,
+        "holoOverride": 80,
+        "demand": 9,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "Mostly used for trading, or completing index's\nHolo: just hypergamy bro..",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798043708452,
       "id": "034634f7-f216-4f34-82dd-003eebd2897e",
       "name": "Artemis 13",
@@ -11006,31 +11022,6 @@
         "confirmed": true
       },
       "by": "purnaciroberto"
-    },
-    {
-      "at": 1795194179645,
-      "id": "4ae11fe6-fd93-4a4b-8481-3048d3edf736",
-      "name": "Acheron",
-      "changes": {
-        "value": {
-          "from": 0.903,
-          "to": 0.9
-        },
-        "holo": {
-          "from": 3.742,
-          "to": 3.7
-        }
-      },
-      "before": {
-        "valueOverride": 0.903,
-        "holoOverride": 3.742,
-        "demand": 8,
-        "holoDemand": 10,
-        "priceStatus": "over",
-        "note": "",
-        "confirmed": true
-      },
-      "by": "endergamerz."
     }
   ]
 }
