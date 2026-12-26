@@ -2,6 +2,17 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798290102241,
+      "by": "import",
+      "action": "sheet-import",
+      "url": "https://docs.google.com/spreadsheets/d/1zSUN6pZ-kzTptvaG_gEPOAkldx38Qwuv16_4iNqG1d0/edit?gid=0#gid=0",
+      "priced": 1,
+      "holoPriced": 0,
+      "demands": 0,
+      "holoDemands": 0,
+      "unitValue": 775
+    },
+    {
       "at": 1798212336309,
       "id": "b55de8a2-94d8-41c1-a933-17124e4461e9",
       "name": "Antarctic Lights",
@@ -10978,27 +10989,6 @@
         "value": {
           "from": null,
           "to": 0.38
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795194250745,
-      "id": "0029b449-c191-4a9b-91a2-40a3c96037f6",
-      "name": "Codependence (Solo)",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.395
         }
       },
       "before": {
