@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798392648831,
+      "id": "795f5f4f-4b8b-4e65-9eb6-dc09a66e6fb5",
+      "name": "Flamewall",
+      "changes": {
+        "holo": {
+          "from": 15,
+          "to": 15.5
+        }
+      },
+      "before": {
+        "valueOverride": 4.5,
+        "holoOverride": 15,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798290102241,
       "by": "import",
       "action": "sheet-import",
@@ -10968,27 +10989,6 @@
         "value": {
           "from": null,
           "to": 0.376
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795194306689,
-      "id": "33f22458-6142-45b2-a45e-9cc488be8304",
-      "name": "Collapse (Nexel)",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.38
         }
       },
       "before": {
