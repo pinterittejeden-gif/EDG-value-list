@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798392658810,
+      "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
+      "name": "Green Bullet",
+      "changes": {
+        "holo": {
+          "from": 11.5,
+          "to": 12
+        }
+      },
+      "before": {
+        "valueOverride": 3.5,
+        "holoOverride": 11.5,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "under",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798392648831,
       "id": "795f5f4f-4b8b-4e65-9eb6-dc09a66e6fb5",
       "name": "Flamewall",
@@ -10968,27 +10989,6 @@
         "value": {
           "from": null,
           "to": 0.366
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795194332586,
-      "id": "46351fca-4eee-46c3-a8ac-c9f3d930e89d",
-      "name": "Belladonna",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.376
         }
       },
       "before": {
