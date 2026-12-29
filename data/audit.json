@@ -2,6 +2,81 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798582336525,
+      "id": "8198f26d-fd16-4cbe-bf82-a2764e99f949",
+      "name": "Pentakill",
+      "changes": {
+        "value": {
+          "from": 9,
+          "to": 0
+        },
+        "holo": {
+          "from": 9,
+          "to": 0
+        }
+      },
+      "before": {
+        "valueOverride": 9,
+        "holoOverride": 9,
+        "demand": null,
+        "holoDemand": null,
+        "priceStatus": null,
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
+      "at": 1798582336525,
+      "id": "22f3a628-3d0b-4bfb-aa95-b73fb19c3899",
+      "name": "Nine Circles",
+      "changes": {
+        "value": {
+          "from": 9,
+          "to": 0
+        },
+        "holo": {
+          "from": 9,
+          "to": 0
+        }
+      },
+      "before": {
+        "valueOverride": 9,
+        "holoOverride": 9,
+        "demand": null,
+        "holoDemand": null,
+        "priceStatus": null,
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
+      "at": 1798582336525,
+      "id": "7abbef78-43ba-44eb-bf8f-85cf3dd24df3",
+      "name": "Mind Machine",
+      "changes": {
+        "value": {
+          "from": 9,
+          "to": 0
+        },
+        "holo": {
+          "from": 9,
+          "to": 0
+        }
+      },
+      "before": {
+        "valueOverride": 9,
+        "holoOverride": 9,
+        "demand": null,
+        "holoDemand": null,
+        "priceStatus": null,
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1798582316981,
       "id": "8198f26d-fd16-4cbe-bf82-a2764e99f949",
       "name": "Pentakill",
@@ -10987,66 +11062,6 @@
         "confirmed": true
       },
       "by": "endergamerz."
-    },
-    {
-      "at": 1795195604684,
-      "id": "ae0be266-2806-4af8-9cb1-d962a8a83010",
-      "name": "Based After Based",
-      "changes": {
-        "priceStatus": {
-          "from": "under",
-          "to": "fair"
-        }
-      },
-      "before": {
-        "valueOverride": 0.6,
-        "holoOverride": 2.9,
-        "demand": 5,
-        "holoDemand": 7,
-        "priceStatus": "under",
-        "note": "falls out of legendary soon. somewhat better than cognitohazard by a tiny margin",
-        "confirmed": true
-      },
-      "by": "endergamerz."
-    },
-    {
-      "at": 1795195556021,
-      "id": "7dd584da-369a-4bb8-86d3-68312926c102",
-      "name": "Sacrifice",
-      "changes": {
-        "value": {
-          "from": 0.5,
-          "to": 0.52
-        }
-      },
-      "before": {
-        "valueOverride": 0.5,
-        "holoOverride": 2.6,
-        "demand": 4,
-        "holoDemand": 6,
-        "priceStatus": "under",
-        "note": "",
-        "confirmed": true
-      },
-      "by": "endergamerz."
-    },
-    {
-      "at": 1795195456467,
-      "id": "da77ff62-f03a-40e5-a11c-4753ea7f568a",
-      "name": "Critical Heat",
-      "changes": {
-        "note": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
     }
   ]
 }
