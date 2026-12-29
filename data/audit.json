@@ -2,6 +2,44 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798582277394,
+      "id": "78d2148c-d0eb-468e-979a-aee250514f02",
+      "name": "ANNIHILATED",
+      "changes": {
+        "value": {
+          "from": 100,
+          "to": 0
+        },
+        "holo": {
+          "from": 450,
+          "to": 0
+        },
+        "demand": {
+          "from": 10,
+          "to": null
+        },
+        "holoDemand": {
+          "from": 10,
+          "to": null
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": null
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 100,
+        "holoOverride": 450,
+        "demand": 10,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "Value is near impossible to settle",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1798581773973,
       "id": "b380be19-8f0a-4d65-9259-3107e338f895",
       "name": "P a P a P",
@@ -10968,27 +11006,6 @@
         "holoDemand": 8,
         "priceStatus": "over",
         "note": "Popular level by vit12 (aka. Daily Dose of GD), wanted alot,",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795194578951,
-      "id": "876b0b3b-0916-4764-94dc-2e433f8109c3",
-      "name": "Operation Evolution",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.299
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
         "confirmed": true
       },
       "by": "purnaciroberto"
