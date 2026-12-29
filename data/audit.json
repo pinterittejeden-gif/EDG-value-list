@@ -2,6 +2,24 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798581751245,
+      "id": "b380be19-8f0a-4d65-9259-3107e338f895",
+      "name": "P a P a P",
+      "changes": {
+        "note": true
+      },
+      "before": {
+        "valueOverride": null,
+        "holoOverride": null,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": null,
+        "note": "Very overpriced like all the new cards I have seen this go for epics",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1798581743579,
       "id": "b380be19-8f0a-4d65-9259-3107e338f895",
       "name": "P a P a P",
@@ -10967,31 +10985,6 @@
         "holoDemand": 8,
         "priceStatus": "fair",
         "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795194487862,
-      "id": "345a0d2d-b272-4f17-9264-4ef3407f5314",
-      "name": "walter white",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.56
-        },
-        "demand": {
-          "from": 8,
-          "to": 6
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 8,
-        "holoDemand": 8,
-        "priceStatus": "over",
-        "note": "Up rn because of doogs",
         "confirmed": true
       },
       "by": "purnaciroberto"
