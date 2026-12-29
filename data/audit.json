@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798581743579,
+      "id": "b380be19-8f0a-4d65-9259-3107e338f895",
+      "name": "P a P a P",
+      "changes": {
+        "priceStatus": {
+          "from": "over",
+          "to": null
+        }
+      },
+      "before": {
+        "valueOverride": null,
+        "holoOverride": null,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "Very overpriced like all the new cards I have seen this go for epics",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1798556405085,
       "by": "import",
       "action": "sheet-import",
@@ -10971,27 +10992,6 @@
         "holoDemand": 8,
         "priceStatus": "over",
         "note": "Up rn because of doogs",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
-    },
-    {
-      "at": 1795194437504,
-      "id": "5dd207e6-8773-471c-a153-4fae56250ad4",
-      "name": "Wavterminal",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.326
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
         "confirmed": true
       },
       "by": "purnaciroberto"
