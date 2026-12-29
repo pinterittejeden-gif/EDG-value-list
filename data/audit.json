@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798582295484,
+      "id": "5095bed6-806c-4963-9b0d-d120e9a0e7f4",
+      "name": "Amok",
+      "changes": {
+        "value": {
+          "from": null,
+          "to": 0
+        },
+        "holo": {
+          "from": null,
+          "to": 0
+        }
+      },
+      "before": {
+        "valueOverride": null,
+        "holoOverride": null,
+        "demand": null,
+        "holoDemand": null,
+        "priceStatus": null,
+        "note": "",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1798582283872,
       "id": "5095bed6-806c-4963-9b0d-d120e9a0e7f4",
       "name": "Amok",
@@ -10989,31 +11014,6 @@
         "demand": 6,
         "holoDemand": 8,
         "priceStatus": "fair",
-        "note": "",
-        "confirmed": true
-      },
-      "by": "endergamerz."
-    },
-    {
-      "at": 1795194911699,
-      "id": "4ae11fe6-fd93-4a4b-8481-3048d3edf736",
-      "name": "Acheron",
-      "changes": {
-        "value": {
-          "from": 0.903,
-          "to": 0.9
-        },
-        "holo": {
-          "from": 3.742,
-          "to": 3.7
-        }
-      },
-      "before": {
-        "valueOverride": 0.903,
-        "holoOverride": 3.742,
-        "demand": 8,
-        "holoDemand": 10,
-        "priceStatus": "over",
         "note": "",
         "confirmed": true
       },
