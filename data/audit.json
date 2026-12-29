@@ -2,6 +2,36 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798582283872,
+      "id": "5095bed6-806c-4963-9b0d-d120e9a0e7f4",
+      "name": "Amok",
+      "changes": {
+        "value": {
+          "from": 5.5,
+          "to": null
+        },
+        "demand": {
+          "from": 9,
+          "to": null
+        },
+        "priceStatus": {
+          "from": "fair",
+          "to": null
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 5.5,
+        "holoOverride": null,
+        "demand": 9,
+        "holoDemand": null,
+        "priceStatus": "fair",
+        "note": "not sure, from 2 trades ive seen",
+        "confirmed": true
+      },
+      "by": "draki3poo"
+    },
+    {
       "at": 1798582277394,
       "id": "78d2148c-d0eb-468e-979a-aee250514f02",
       "name": "ANNIHILATED",
@@ -10988,27 +11018,6 @@
         "confirmed": true
       },
       "by": "endergamerz."
-    },
-    {
-      "at": 1795194617867,
-      "id": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
-      "name": "ORDINARY",
-      "changes": {
-        "value": {
-          "from": 0.27,
-          "to": 0.489
-        }
-      },
-      "before": {
-        "valueOverride": 0.27,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": 8,
-        "priceStatus": "over",
-        "note": "Popular level by vit12 (aka. Daily Dose of GD), wanted alot,",
-        "confirmed": true
-      },
-      "by": "purnaciroberto"
     }
   ]
 }
