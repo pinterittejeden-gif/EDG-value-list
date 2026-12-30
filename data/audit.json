@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798649183098,
+      "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
+      "name": "METROPOLIS",
+      "changes": {
+        "demand": {
+          "from": 7,
+          "to": 6
+        }
+      },
+      "before": {
+        "valueOverride": 0.9,
+        "holoOverride": 3.3,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "the metro wave is over",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798649083445,
       "id": "13ef0d6f-0f46-480e-b406-9f7aa64e2b14",
       "name": "Spin Cycle",
@@ -10887,35 +10908,6 @@
         "holoDemand": 6,
         "priceStatus": "fair",
         "note": "An epic card used to trade legendaries",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1797760379345,
-      "id": "56d52163-e3e2-4357-9843-29002b100e07",
-      "name": "NOMAD",
-      "changes": {
-        "value": {
-          "from": 0.305,
-          "to": 0.25
-        },
-        "holo": {
-          "from": null,
-          "to": 1
-        },
-        "holoDemand": {
-          "from": 8,
-          "to": 7
-        }
-      },
-      "before": {
-        "valueOverride": 0.305,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 8,
-        "priceStatus": "fair",
-        "note": "",
         "confirmed": true
       },
       "by": "vxef"
