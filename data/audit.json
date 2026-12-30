@@ -2,6 +2,22 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798648777964,
+      "id": "94fddf8f-5edf-4db6-8ba7-9106d5b67d08",
+      "name": "Society",
+      "changes": {},
+      "before": {
+        "valueOverride": 6,
+        "holoOverride": 25,
+        "demand": 8,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "Only popular because former top 1\n\n- cduking\n\nits also peak\n\n- iris",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1798648677734,
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
       "name": "GRIEF",
@@ -11064,31 +11080,6 @@
         "holoDemand": 6,
         "priceStatus": "under",
         "note": "took a value hit after falling from top 100",
-        "confirmed": true
-      },
-      "by": "lilysquared_"
-    },
-    {
-      "at": 1795981682159,
-      "id": "fc7f4470-f6af-4cc4-9587-f3f22ce3fa5e",
-      "name": "The Sulphur Sea",
-      "changes": {
-        "demand": {
-          "from": 3,
-          "to": 2
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 2
-        }
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": 3,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
         "confirmed": true
       },
       "by": "lilysquared_"
