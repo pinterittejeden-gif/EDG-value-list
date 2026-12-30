@@ -2,6 +2,14 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798662118553,
+      "by": "j_lord57",
+      "byId": "1521625550228033777",
+      "action": "suggest",
+      "proposal": "4c9bd1cd-7a73-45b6-86d8-52060a81200a",
+      "count": 1
+    },
+    {
       "at": 1798661987842,
       "by": "j_lord57",
       "byId": "1521625550228033777",
@@ -10778,43 +10786,6 @@
         "holoDemand": 6,
         "priceStatus": "fair",
         "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1797760379345,
-      "id": "1178244d-6482-4ef5-a299-c022eb193757",
-      "name": "CONVULSION",
-      "changes": {
-        "value": {
-          "from": 0.33,
-          "to": 0.25
-        },
-        "holo": {
-          "from": null,
-          "to": 1
-        },
-        "demand": {
-          "from": 4,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": 3,
-          "to": 7
-        },
-        "priceStatus": {
-          "from": "under",
-          "to": "fair"
-        }
-      },
-      "before": {
-        "valueOverride": 0.33,
-        "holoOverride": null,
-        "demand": 4,
-        "holoDemand": 3,
-        "priceStatus": "under",
-        "note": "An epic card used to trade legendaries\nrandom level never heard of it",
         "confirmed": true
       },
       "by": "vxef"

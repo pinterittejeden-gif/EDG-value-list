@@ -2,6 +2,34 @@
   "schema": 1,
   "proposals": [
     {
+      "id": "4c9bd1cd-7a73-45b6-86d8-52060a81200a",
+      "at": 1798662118553,
+      "by": "j_lord57",
+      "byId": "1521625550228033777",
+      "kind": "suggestion",
+      "reason": "New card, more demand",
+      "message": "New card, more demand",
+      "changes": [
+        {
+          "id": "1046333d-8181-48c5-961c-2c99de17bfee",
+          "fields": [
+            "valueOverride",
+            "holoOverride",
+            "demand",
+            "holoDemand",
+            "priceStatus"
+          ],
+          "valueOverride": 5,
+          "holoOverride": 6,
+          "demand": 9,
+          "holoDemand": 10,
+          "priceStatus": "over",
+          "note": ""
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "84ef5607-a5f3-49b2-958e-9c100e9b0d29",
       "at": 1798661987842,
       "by": "j_lord57",
