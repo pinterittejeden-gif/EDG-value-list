@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798647619243,
+      "id": "8d117c28-8955-4cf9-9b72-4ca2e211534a",
+      "name": "Spectre",
+      "changes": {
+        "holo": {
+          "from": 3.25,
+          "to": 3.1
+        }
+      },
+      "before": {
+        "valueOverride": 0.8,
+        "holoOverride": 3.25,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798647610721,
       "id": "034634f7-f216-4f34-82dd-003eebd2897e",
       "name": "Artemis 13",
@@ -10991,28 +11012,6 @@
         "holoDemand": 7,
         "priceStatus": "over",
         "note": "peak level, people uses it to flex, or set as banner",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1795287477054,
-      "id": "b0c5c3a8-02a4-4a64-ad6f-46253ff77c9a",
-      "name": "KOCMOC",
-      "changes": {
-        "value": {
-          "from": 0.92,
-          "to": 0.7
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 0.92,
-        "holoOverride": null,
-        "demand": 8,
-        "holoDemand": 9,
-        "priceStatus": "over",
-        "note": "Most favourited level imo",
         "confirmed": true
       },
       "by": "vxef"
