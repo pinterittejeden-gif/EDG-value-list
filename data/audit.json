@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798648865462,
+      "id": "3237ed55-fa08-43ae-a93e-bd485ffe8d55",
+      "name": "THE JET ENGINE",
+      "changes": {
+        "holo": {
+          "from": 0.5,
+          "to": 0
+        }
+      },
+      "before": {
+        "valueOverride": 0.06,
+        "holoOverride": 0.5,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "no one cares about the jet engine\nsell this now oml",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798648820861,
       "id": "3237ed55-fa08-43ae-a93e-bd485ffe8d55",
       "name": "THE JET ENGINE",
@@ -11268,31 +11289,6 @@
         "holoDemand": 10,
         "priceStatus": "over",
         "note": "this card is the son of a devil\noverpriced as hell",
-        "confirmed": true
-      },
-      "by": "spacevibes_"
-    },
-    {
-      "at": 1797273475430,
-      "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
-      "name": "Green Bullet",
-      "changes": {
-        "value": {
-          "from": 3.2,
-          "to": 3.5
-        },
-        "demand": {
-          "from": 6,
-          "to": 7
-        }
-      },
-      "before": {
-        "valueOverride": 3.2,
-        "holoOverride": 10.5,
-        "demand": 6,
-        "holoDemand": 7,
-        "priceStatus": "under",
-        "note": "",
         "confirmed": true
       },
       "by": "spacevibes_"
