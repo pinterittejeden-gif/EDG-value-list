@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798647976223,
+      "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
+      "name": "Green Bullet",
+      "changes": {
+        "holo": {
+          "from": 12,
+          "to": 13
+        }
+      },
+      "before": {
+        "valueOverride": 3.5,
+        "holoOverride": 12,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "under",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798647962834,
       "id": "f9158d5d-ecda-414c-a507-b8eb99d4d99f",
       "name": "Thinking Space II",
@@ -10999,41 +11020,6 @@
         "priceStatus": null,
         "note": "plane = map",
         "confirmed": true
-      },
-      "by": "zrissy"
-    },
-    {
-      "at": 1795364525741,
-      "id": "c0104eeb-f24e-431a-b070-6931d1e8adfe",
-      "name": "plane map (Solo)",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.0588
-        },
-        "holo": {
-          "from": null,
-          "to": 0.176
-        },
-        "demand": {
-          "from": null,
-          "to": 6
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 7
-        },
-        "note": true,
-        "confirmed": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": null,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": false
       },
       "by": "zrissy"
     }
