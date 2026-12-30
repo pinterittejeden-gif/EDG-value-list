@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798648490814,
+      "id": "4ece95db-18aa-4dd2-9fba-9991e1cce1bc",
+      "name": "Amethyst",
+      "changes": {
+        "holo": {
+          "from": 17,
+          "to": 18
+        },
+        "holoDemand": {
+          "from": 9,
+          "to": 8
+        }
+      },
+      "before": {
+        "valueOverride": 5,
+        "holoOverride": 17,
+        "demand": 7,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1798648467633,
       "id": "f9158d5d-ecda-414c-a507-b8eb99d4d99f",
       "name": "Thinking Space II",
@@ -11010,14 +11035,6 @@
       "demands": 0,
       "holoDemands": 0,
       "unitValue": 775
-    },
-    {
-      "at": 1795552148736,
-      "by": "ytforlife_59723",
-      "byId": "1426350278944358462",
-      "action": "suggest",
-      "proposal": "2172c5a2-98a5-4649-8df8-48af0d29e117",
-      "count": 1
     }
   ]
 }
