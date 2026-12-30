@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798648677734,
+      "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
+      "name": "GRIEF",
+      "changes": {
+        "holo": {
+          "from": 80,
+          "to": 85
+        }
+      },
+      "before": {
+        "valueOverride": 25,
+        "holoOverride": 80,
+        "demand": 10,
+        "holoDemand": 10,
+        "priceStatus": "over",
+        "note": "Mostly used for trading, or completing index's\nHolo: just hypergamy bro..",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1798648660095,
       "id": "84080532-a440-4069-882c-88a286aabee1",
       "name": "ORBIT",
@@ -11071,16 +11092,6 @@
         "confirmed": true
       },
       "by": "lilysquared_"
-    },
-    {
-      "at": 1795981682159,
-      "by": "lilysquared_",
-      "byId": "908366777417891921",
-      "action": "approve",
-      "proposal": "1aaa9024-28e8-4202-beb5-6a470b14afb2",
-      "proposalBy": "emeryaku",
-      "proposalById": "610560453705465856",
-      "count": 1
     }
   ]
 }
