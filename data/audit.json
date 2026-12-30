@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798647944716,
+      "id": "4ece95db-18aa-4dd2-9fba-9991e1cce1bc",
+      "name": "Amethyst",
+      "changes": {
+        "holo": {
+          "from": 16.5,
+          "to": 17
+        },
+        "holoDemand": {
+          "from": 8,
+          "to": 9
+        }
+      },
+      "before": {
+        "valueOverride": 5,
+        "holoOverride": 16.5,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798647929870,
       "id": "795f5f4f-4b8b-4e65-9eb6-dc09a66e6fb5",
       "name": "Flamewall",
@@ -11001,28 +11026,6 @@
       "demands": 0,
       "holoDemands": 0,
       "unitValue": 775
-    },
-    {
-      "at": 1795287696218,
-      "id": "9c12bb17-9512-4771-b6e9-9e51c819ed01",
-      "name": "Coalescence",
-      "changes": {
-        "value": {
-          "from": 0.17,
-          "to": 0.08
-        },
-        "note": true
-      },
-      "before": {
-        "valueOverride": 0.17,
-        "holoOverride": null,
-        "demand": 4,
-        "holoDemand": 6,
-        "priceStatus": "under",
-        "note": "about to fall from #100, will prolly lose its Epic'ness\n\n- cduking",
-        "confirmed": true
-      },
-      "by": "vxef"
     }
   ]
 }
