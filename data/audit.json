@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798647962834,
+      "id": "f9158d5d-ecda-414c-a507-b8eb99d4d99f",
+      "name": "Thinking Space II",
+      "changes": {
+        "holo": {
+          "from": 18,
+          "to": 19
+        }
+      },
+      "before": {
+        "valueOverride": 5.5,
+        "holoOverride": 18,
+        "demand": 8,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798647944716,
       "id": "4ece95db-18aa-4dd2-9fba-9991e1cce1bc",
       "name": "Amethyst",
@@ -11015,17 +11036,6 @@
         "confirmed": false
       },
       "by": "zrissy"
-    },
-    {
-      "at": 1795360036424,
-      "by": "import",
-      "action": "sheet-import",
-      "url": "https://docs.google.com/spreadsheets/d/1zSUN6pZ-kzTptvaG_gEPOAkldx38Qwuv16_4iNqG1d0/edit?gid=0#gid=0",
-      "priced": 0,
-      "holoPriced": 0,
-      "demands": 0,
-      "holoDemands": 0,
-      "unitValue": 775
     }
   ]
 }
