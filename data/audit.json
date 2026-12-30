@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798647540040,
+      "id": "a94a4e9e-c3e6-4d65-a77d-1533b33cd05d",
+      "name": "FOREST OF SPIKES",
+      "changes": {
+        "holo": {
+          "from": 3.5,
+          "to": 3.4
+        }
+      },
+      "before": {
+        "valueOverride": 1,
+        "holoOverride": 3.5,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "A filler card for higher trades",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798647527084,
       "id": "9d96d090-5022-4cde-801d-72e03e0b1a1b",
       "name": "Defeated Circles",
@@ -11010,31 +11031,6 @@
         "holoDemand": 7,
         "priceStatus": "under",
         "note": "falls out of legendary soon, nobody wants it",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1795287270446,
-      "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
-      "name": "METROPOLIS",
-      "changes": {
-        "value": {
-          "from": 3.3,
-          "to": 2
-        },
-        "holo": {
-          "from": 11,
-          "to": 7
-        }
-      },
-      "before": {
-        "valueOverride": 3.3,
-        "holoOverride": 11,
-        "demand": 9,
-        "holoDemand": 10,
-        "priceStatus": "over",
-        "note": "new card, extremely inflated",
         "confirmed": true
       },
       "by": "vxef"
