@@ -2,6 +2,24 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798650362767,
+      "id": "fedf5860-8cb3-44e0-976e-c8a46caa6fbc",
+      "name": "DOUBLE DYNAMO (2P)",
+      "changes": {
+        "note": true
+      },
+      "before": {
+        "valueOverride": null,
+        "holoOverride": null,
+        "demand": 1,
+        "holoDemand": null,
+        "priceStatus": null,
+        "note": "",
+        "confirmed": true
+      },
+      "by": "vxefexv"
+    },
+    {
       "at": 1798649984603,
       "by": "vxefexv",
       "byId": "1407440985205641309",
@@ -10854,39 +10872,6 @@
         "holoDemand": 8,
         "priceStatus": "fair",
         "note": "Really all of the mid tier epics are the exact same, price is set by the curve",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1797760379345,
-      "id": "72bf2c18-1299-408b-bca2-3da986956632",
-      "name": "KOSETSU",
-      "changes": {
-        "value": {
-          "from": 0.335,
-          "to": 0.25
-        },
-        "holo": {
-          "from": null,
-          "to": 1
-        },
-        "demand": {
-          "from": 6,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": 5,
-          "to": 7
-        }
-      },
-      "before": {
-        "valueOverride": 0.335,
-        "holoOverride": null,
-        "demand": 6,
-        "holoDemand": 5,
-        "priceStatus": "fair",
-        "note": "An epic card used to trade legendaries. also used in alot of trading for holos",
         "confirmed": true
       },
       "by": "vxef"
