@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798648164551,
+      "id": "94fddf8f-5edf-4db6-8ba7-9106d5b67d08",
+      "name": "Society",
+      "changes": {
+        "holo": {
+          "from": 24.5,
+          "to": 25
+        }
+      },
+      "before": {
+        "valueOverride": 6,
+        "holoOverride": 24.5,
+        "demand": 8,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "Only popular because former top 1\n\n- cduking\n\nits also peak\n\n- iris",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798648041541,
       "id": "b55de8a2-94d8-41c1-a933-17124e4461e9",
       "name": "Antarctic Lights",
@@ -10981,41 +11002,6 @@
         "priceStatus": "fair",
         "note": "plane = map",
         "confirmed": true
-      },
-      "by": "zrissy"
-    },
-    {
-      "at": 1795365227223,
-      "id": "24c0102b-6475-41c9-a36f-e8fa4f58197e",
-      "name": "plane map (2P)",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 0.0134
-        },
-        "holo": {
-          "from": null,
-          "to": 0.0401
-        },
-        "demand": {
-          "from": null,
-          "to": 1
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 1
-        },
-        "note": true,
-        "confirmed": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": null,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": false
       },
       "by": "zrissy"
     }
