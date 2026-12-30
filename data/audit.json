@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798647412011,
+      "id": "9ca78081-b7f1-4cd4-b5f8-c87ec4279a3c",
+      "name": "Penumbral",
+      "changes": {
+        "value": {
+          "from": 1.1,
+          "to": 1.2
+        },
+        "holo": {
+          "from": 4,
+          "to": 4.1
+        }
+      },
+      "before": {
+        "valueOverride": 1.1,
+        "holoOverride": 4,
+        "demand": 5,
+        "holoDemand": 6,
+        "priceStatus": "under",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798640301086,
       "by": "import",
       "action": "sheet-import",
@@ -11028,27 +11053,6 @@
         "holoDemand": 9,
         "priceStatus": "over",
         "note": "",
-        "confirmed": true
-      },
-      "by": "endergamerz."
-    },
-    {
-      "at": 1795267519150,
-      "id": "034634f7-f216-4f34-82dd-003eebd2897e",
-      "name": "Artemis 13",
-      "changes": {
-        "holo": {
-          "from": 24,
-          "to": 23
-        }
-      },
-      "before": {
-        "valueOverride": 7,
-        "holoOverride": 24,
-        "demand": 10,
-        "holoDemand": 10,
-        "priceStatus": "over",
-        "note": "Wanted for index preety much\nless wanted then grief for sure\n8.9/10 imo\n\n- cduking",
         "confirmed": true
       },
       "by": "endergamerz."
