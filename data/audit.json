@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798648520011,
+      "id": "b0b509de-4eed-4415-b419-a02abdc481c1",
+      "name": "Tidal Wave",
+      "changes": {
+        "holoDemand": {
+          "from": 10,
+          "to": 9
+        }
+      },
+      "before": {
+        "valueOverride": 4,
+        "holoOverride": 15,
+        "demand": 8,
+        "holoDemand": 10,
+        "priceStatus": "fair",
+        "note": "everyone want tidal wave holo ts overpriced",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1798648505683,
       "id": "795f5f4f-4b8b-4e65-9eb6-dc09a66e6fb5",
       "name": "Flamewall",
@@ -11036,14 +11057,6 @@
       "byId": "610560453705465856",
       "action": "suggest",
       "proposal": "1aaa9024-28e8-4202-beb5-6a470b14afb2",
-      "count": 1
-    },
-    {
-      "at": 1795720996278,
-      "by": "ssblue.",
-      "byId": "1170165728217940068",
-      "action": "suggest",
-      "proposal": "fee1e9bb-19fc-483c-8e3c-2ebff6c2605d",
       "count": 1
     }
   ]
