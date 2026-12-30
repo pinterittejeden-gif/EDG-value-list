@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798648178006,
+      "id": "034634f7-f216-4f34-82dd-003eebd2897e",
+      "name": "Artemis 13",
+      "changes": {
+        "holo": {
+          "from": 27,
+          "to": 28
+        },
+        "priceStatus": {
+          "from": "fair",
+          "to": "over"
+        }
+      },
+      "before": {
+        "valueOverride": 7,
+        "holoOverride": 27,
+        "demand": 8,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "why does everyone have holo a13",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798648164551,
       "id": "94fddf8f-5edf-4db6-8ba7-9106d5b67d08",
       "name": "Society",
@@ -10983,27 +11008,6 @@
       "demands": 0,
       "holoDemands": 0,
       "unitValue": 775
-    },
-    {
-      "at": 1795404913065,
-      "id": "c0104eeb-f24e-431a-b070-6931d1e8adfe",
-      "name": "plane map (Solo)",
-      "changes": {
-        "priceStatus": {
-          "from": "fair",
-          "to": null
-        }
-      },
-      "before": {
-        "valueOverride": 0.0588,
-        "holoOverride": 0.176,
-        "demand": 4,
-        "holoDemand": 4,
-        "priceStatus": "fair",
-        "note": "plane = map",
-        "confirmed": true
-      },
-      "by": "zrissy"
     }
   ]
 }
