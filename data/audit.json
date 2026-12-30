@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798657411919,
+      "id": "b0b509de-4eed-4415-b419-a02abdc481c1",
+      "name": "Tidal Wave",
+      "changes": {
+        "value": {
+          "from": 4,
+          "to": 4.2
+        }
+      },
+      "before": {
+        "valueOverride": 4,
+        "holoOverride": 15,
+        "demand": 8,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "everyone want tidal wave holo ts overpriced",
+        "confirmed": true
+      },
+      "by": "vxefexv"
+    },
+    {
       "at": 1798652735536,
       "id": "3237ed55-fa08-43ae-a93e-bd485ffe8d55",
       "name": "THE JET ENGINE",
@@ -10815,35 +10836,6 @@
         "holoDemand": 7,
         "priceStatus": "fair",
         "note": "doggie, trick, diamond beat ts",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1797760379345,
-      "id": "213ff25e-eac6-47fb-baee-6180b436ec8d",
-      "name": "Through The Gates",
-      "changes": {
-        "value": {
-          "from": 0.31,
-          "to": 0.25
-        },
-        "holo": {
-          "from": null,
-          "to": 1
-        },
-        "holoDemand": {
-          "from": 5,
-          "to": 7
-        }
-      },
-      "before": {
-        "valueOverride": 0.31,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 5,
-        "priceStatus": "fair",
-        "note": "An epic card used to trade legendaries",
         "confirmed": true
       },
       "by": "vxef"
