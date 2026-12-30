@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798648041541,
+      "id": "b55de8a2-94d8-41c1-a933-17124e4461e9",
+      "name": "Antarctic Lights",
+      "changes": {
+        "holo": {
+          "from": 10,
+          "to": 11
+        }
+      },
+      "before": {
+        "valueOverride": 3.2,
+        "holoOverride": 10,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "not getting out of the top 10 soon",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798647991995,
       "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
       "name": "Green Bullet",
@@ -10995,27 +11016,6 @@
         "priceStatus": null,
         "note": "",
         "confirmed": false
-      },
-      "by": "zrissy"
-    },
-    {
-      "at": 1795364833091,
-      "id": "c0104eeb-f24e-431a-b070-6931d1e8adfe",
-      "name": "plane map (Solo)",
-      "changes": {
-        "priceStatus": {
-          "from": null,
-          "to": "fair"
-        }
-      },
-      "before": {
-        "valueOverride": 0.0588,
-        "holoOverride": 0.176,
-        "demand": 4,
-        "holoDemand": 4,
-        "priceStatus": null,
-        "note": "plane = map",
-        "confirmed": true
       },
       "by": "zrissy"
     }
