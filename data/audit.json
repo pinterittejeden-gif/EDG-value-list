@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798647610721,
+      "id": "034634f7-f216-4f34-82dd-003eebd2897e",
+      "name": "Artemis 13",
+      "changes": {
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 7,
+        "holoOverride": 27,
+        "demand": 8,
+        "holoDemand": 7,
+        "priceStatus": "over",
+        "note": "why does everyone have holo a13",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1798647591561,
       "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
       "name": "METROPOLIS",
@@ -10992,27 +11013,6 @@
         "holoDemand": 9,
         "priceStatus": "over",
         "note": "Most favourited level imo",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1795287431004,
-      "id": "7dd584da-369a-4bb8-86d3-68312926c102",
-      "name": "Sacrifice",
-      "changes": {
-        "value": {
-          "from": 0.52,
-          "to": 0.65
-        }
-      },
-      "before": {
-        "valueOverride": 0.52,
-        "holoOverride": 2.6,
-        "demand": 4,
-        "holoDemand": 6,
-        "priceStatus": "under",
-        "note": "",
         "confirmed": true
       },
       "by": "vxef"
