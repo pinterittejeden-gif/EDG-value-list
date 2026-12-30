@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798652735536,
+      "id": "3237ed55-fa08-43ae-a93e-bd485ffe8d55",
+      "name": "THE JET ENGINE",
+      "changes": {
+        "value": {
+          "from": null,
+          "to": 0.07
+        }
+      },
+      "before": {
+        "valueOverride": null,
+        "holoOverride": null,
+        "demand": 5,
+        "holoDemand": 7,
+        "priceStatus": "fair",
+        "note": "no one cares about the jet engine\nsell this now oml",
+        "confirmed": true
+      },
+      "by": "vxefexv"
+    },
+    {
       "at": 1798651750781,
       "id": "24d0f430-f42f-45b9-af35-b6eea34be7df",
       "name": "The Lightning Rod",
@@ -10820,39 +10841,6 @@
         "valueOverride": 0.31,
         "holoOverride": null,
         "demand": 5,
-        "holoDemand": 5,
-        "priceStatus": "fair",
-        "note": "An epic card used to trade legendaries",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1797760379345,
-      "id": "f79695b9-ddb2-46ab-bef6-a231917db6d5",
-      "name": "Apocalyptic Trilogy",
-      "changes": {
-        "value": {
-          "from": 0.285,
-          "to": 0.25
-        },
-        "holo": {
-          "from": null,
-          "to": 1
-        },
-        "demand": {
-          "from": 4,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": 5,
-          "to": 7
-        }
-      },
-      "before": {
-        "valueOverride": 0.285,
-        "holoOverride": null,
-        "demand": 4,
         "holoDemand": 5,
         "priceStatus": "fair",
         "note": "An epic card used to trade legendaries",
