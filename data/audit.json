@@ -2,6 +2,17 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798640301086,
+      "by": "import",
+      "action": "sheet-import",
+      "url": "https://docs.google.com/spreadsheets/d/1zSUN6pZ-kzTptvaG_gEPOAkldx38Qwuv16_4iNqG1d0/edit?gid=0#gid=0",
+      "priced": 1,
+      "holoPriced": 0,
+      "demands": 0,
+      "holoDemands": 0,
+      "unitValue": 775
+    },
+    {
       "at": 1798582336525,
       "id": "8198f26d-fd16-4cbe-bf82-a2764e99f949",
       "name": "Pentakill",
@@ -11038,27 +11049,6 @@
         "holoDemand": 10,
         "priceStatus": "over",
         "note": "Wanted for index preety much\nless wanted then grief for sure\n8.9/10 imo\n\n- cduking",
-        "confirmed": true
-      },
-      "by": "endergamerz."
-    },
-    {
-      "at": 1795267497126,
-      "id": "94fddf8f-5edf-4db6-8ba7-9106d5b67d08",
-      "name": "Society",
-      "changes": {
-        "holo": {
-          "from": 20,
-          "to": 23
-        }
-      },
-      "before": {
-        "valueOverride": 6,
-        "holoOverride": 20,
-        "demand": 9,
-        "holoDemand": 10,
-        "priceStatus": "fair",
-        "note": "Only popular because former top 1\n\n- cduking",
         "confirmed": true
       },
       "by": "endergamerz."
