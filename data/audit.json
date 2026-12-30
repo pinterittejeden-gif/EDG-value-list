@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798648612735,
+      "id": "b55de8a2-94d8-41c1-a933-17124e4461e9",
+      "name": "Antarctic Lights",
+      "changes": {
+        "holo": {
+          "from": 11,
+          "to": 11.5
+        }
+      },
+      "before": {
+        "valueOverride": 3.2,
+        "holoOverride": 11,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "not getting out of the top 10 soon",
+        "confirmed": true
+      },
+      "by": "spacevibes_"
+    },
+    {
       "at": 1798648520011,
       "id": "b0b509de-4eed-4415-b419-a02abdc481c1",
       "name": "Tidal Wave",
@@ -11050,14 +11071,6 @@
       "demands": 0,
       "holoDemands": 0,
       "unitValue": 775
-    },
-    {
-      "at": 1795767883797,
-      "by": "emeryaku",
-      "byId": "610560453705465856",
-      "action": "suggest",
-      "proposal": "1aaa9024-28e8-4202-beb5-6a470b14afb2",
-      "count": 1
     }
   ]
 }
