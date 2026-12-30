@@ -2,6 +2,31 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798647909389,
+      "id": "b0b509de-4eed-4415-b419-a02abdc481c1",
+      "name": "Tidal Wave",
+      "changes": {
+        "holo": {
+          "from": 14,
+          "to": 15
+        },
+        "holoDemand": {
+          "from": 9,
+          "to": 10
+        }
+      },
+      "before": {
+        "valueOverride": 4,
+        "holoOverride": 14,
+        "demand": 8,
+        "holoDemand": 9,
+        "priceStatus": "fair",
+        "note": "everyone want tidal wave holo ts overpriced",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798647719722,
       "id": "06898192-2f94-4b57-a18b-d95cc73c69e5",
       "name": "Kyouki",
@@ -10991,27 +11016,6 @@
         "holoDemand": 6,
         "priceStatus": "over",
         "note": "really popular learny level",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1795287640604,
-      "id": "b0f62595-314d-4648-b23e-12756382c126",
-      "name": "Sakupen Circles",
-      "changes": {
-        "value": {
-          "from": 1.02,
-          "to": 0.7
-        }
-      },
-      "before": {
-        "valueOverride": 1.02,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": 8,
-        "priceStatus": "over",
-        "note": "Robbed for #1, still one of the most popular and wanted level",
         "confirmed": true
       },
       "by": "vxef"
