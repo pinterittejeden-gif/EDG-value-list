@@ -8,6 +8,14 @@ const MAX_CHANGES = 200;
 
 const MAX_AUDIT = 500;
 
+const POINT_TIERS = [ "Rare", "Uncommon", "Common" ];
+
+const AVERAGE_RARE_SITE_VALUE = 112.0625;
+
+const AVERAGE_RARE_VALUE = 0.06;
+
+const POINTS_SCALE = AVERAGE_RARE_VALUE / AVERAGE_RARE_SITE_VALUE;
+
 const CARD_FIELDS = [ "valueOverride", "holoOverride", "demand", "holoDemand", "priceStatus", "note" ];
 
 const MAX_IDS_PER_ROLE = 200;
@@ -561,6 +569,7 @@ async function putRoles(req, env) {
   }, 403);
   const body = await req.json().catch(() => null);
   const roles = validateRoles(body);
+  const oldRoles = normalizeRoles(await readJson(env, "data/roles.json").catch(() => ({})));
   const now = Date.now();
   const audit = await readJson(env, "data/audit.json").catch(() => ({
     entries: []
@@ -575,7 +584,13 @@ async function putRoles(req, env) {
     admins: roles.admins.length,
     mods: roles.mods.length,
     helpers: roles.helpers.length,
-    blocked: roles.blocked.length
+    blocked: roles.blocked.length,
+    changes: {
+      roles: {
+        before: oldRoles,
+        after: roles
+      }
+    }
   });
   audit.entries = audit.entries.slice(0, MAX_AUDIT);
   const files = {
@@ -592,10 +607,134 @@ async function putRoles(req, env) {
   };
   const sha = await commitFiles(env, files, "Update editor roles");
   rolesCache = null;
+  await notifyDiscord(env, user, "Update editor roles", rolesDiffLines(oldRoles, roles));
   return json({
     roles,
     sha
   });
+}
+
+function fmtDiscordNumber(v) {
+  if (v == null) return null;
+  const n = Number(v);
+  if (!Number.isFinite(n)) return null;
+  if (n === 0) return "0.00";
+  if (n >= 1) return n.toFixed(2);
+  if (n >= .1) return n.toFixed(3);
+  return n.toFixed(4);
+}
+
+function fmtDiscordValue(v, card) {
+  if (v != null) return fmtDiscordNumber(v);
+  if (card && POINT_TIERS.includes(card.tier)) {
+    const p = Number(card.officialValue);
+    if (Number.isFinite(p)) return fmtDiscordNumber(p * POINTS_SCALE);
+  }
+  return "curve";
+}
+
+function fmtDiscordHolo(v) {
+  return v == null ? "3x" : fmtDiscordNumber(v);
+}
+
+function discordDemand(v) {
+  return v == null ? "N/A" : String(Math.round(v));
+}
+
+function discordPrice(v) {
+  return v === "over" ? "overpriced" : v === "under" ? "underpriced" : v === "fair" ? "fair" : v ? String(v) : "none";
+}
+
+function clipText(s) {
+  s = String(s == null ? "" : s);
+  return s.length > 80 ? s.slice(0, 77) + "..." : s;
+}
+
+function DiscordCardLines(entry, card) {
+  const changes = entry.changes || {};
+  const name = entry.name || (card && card.name) || "Card";
+  const lines = [];
+  if (changes.value) lines.push(`Changed Value of ${name}: ${fmtDiscordValue(changes.value.from, card)} -> ${fmtDiscordValue(changes.value.to, card)}`);
+  if (changes.holo) lines.push(`Changed Holo of ${name}: ${fmtDiscordHolo(changes.holo.from)} -> ${fmtDiscordHolo(changes.holo.to)}`);
+  if (changes.demand) lines.push(`Changed Demand of ${name}: ${discordDemand(changes.demand.from)} -> ${discordDemand(changes.demand.to)}`);
+  if (changes.holoDemand) lines.push(`Changed Holo Demand of ${name}: ${discordDemand(changes.holoDemand.from)} -> ${discordDemand(changes.holoDemand.to)}`);
+  if (changes.priceStatus) lines.push(`Changed Price of ${name}: ${discordPrice(changes.priceStatus.from)} -> ${discordPrice(changes.priceStatus.to)}`);
+  if (changes.note) {
+    const oldNote = entry.before && entry.before.note ? String(entry.before.note) : "";
+    const newNote = card && card.note ? String(card.note) : "";
+    lines.push(`Updated Note for ${name}: "${clipText(oldNote)}" -> "${clipText(newNote)}"`);
+  }
+  if (changes.confirmed) lines.push(`Confirmed ${name}`);
+  return lines;
+}
+
+function anchorsDiffLines(before, after) {
+  const lines = [];
+  const oldMap = new Map((before && Array.isArray(before.anchors) ? before.anchors : []).map(a => [ Number(a.rank), a ]));
+  const newMap = new Map((after && Array.isArray(after.anchors) ? after.anchors : []).map(a => [ Number(a.rank), a ]));
+  const ranks = [ ...new Set([ ...oldMap.keys(), ...newMap.keys() ]) ].sort((a, b) => a - b);
+  for (const rank of ranks) {
+    const a = oldMap.get(rank);
+    const b = newMap.get(rank);
+    if (!a && b) lines.push(`Added anchor rank ${rank}: ${b.value}${b.label ? " (" + b.label + ")" : ""}`);
+    else if (a && !b) lines.push(`Removed anchor rank ${rank}: ${a.value}${a.label ? " (" + a.label + ")" : ""}`);
+    else if (a && b && (Number(a.value) !== Number(b.value) || String(a.label || "") !== String(b.label || ""))) {
+      lines.push(`Changed anchor rank ${rank}: ${a.value} -> ${b.value}${b.label ? " (" + b.label + ")" : ""}`);
+    }
+  }
+  return lines;
+}
+
+function rolesDiffLines(before, after) {
+  const lines = [];
+  for (const key of [ "owner", "admins", "mods", "helpers", "blocked" ]) {
+    const a = new Set((before && before[key]) || []);
+    const b = new Set((after && after[key]) || []);
+    for (const id of b) if (!a.has(id)) lines.push(`Added ${id} to ${key}`);
+    for (const id of a) if (!b.has(id)) lines.push(`Removed ${id} from ${key}`);
+  }
+  return lines;
+}
+
+async function notifyDiscord(env, user, summary, lines, extraMentions = []) {
+  const url = env.DISCORD_WEBHOOK_URL;
+  if (!url) return;
+  const mention = user && user.id ? `<@${user.id}>` : "";
+  const who = [ mention, user && user.username ? `(${user.username})` : "" ].filter(Boolean).join(" ");
+  const header = `${who}${summary ? " — " + summary : ""}`;
+  const mentions = [ user && user.id, ...extraMentions ].filter(Boolean);
+  const allowed = { parse: [], users: mentions };
+  const chunks = [];
+  let current = header;
+  for (const line of lines || []) {
+    const next = current + "\n" + line;
+    if (next.length > 1900) {
+      chunks.push(current);
+      current = (mention ? mention + " — " : "") + line;
+    } else current = next;
+  }
+  chunks.push(current);
+  for (const content of chunks) {
+    for (let attempt = 0; attempt < 4; attempt++) {
+      try {
+        const res = await fetch(url, {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ content, allowed_mentions: allowed })
+        });
+        if (res.status === 429) {
+          const data = await res.json().catch(() => null);
+          await new Promise(r => setTimeout(r, Math.min(3000, Math.ceil((Number(data && data.retry_after) || 1) * 1000))));
+          continue;
+        }
+        if (!res.ok) throw new Error("webhook HTTP " + res.status);
+        break;
+      } catch (err) {
+        if (attempt === 3) break;
+        await new Promise(r => setTimeout(r, 600 * (attempt + 1)));
+      }
+    }
+  }
 }
 
 async function applyAndCommit(env, user, changes, anchors, message, extraFiles, extraAudit) {
@@ -617,15 +756,24 @@ async function applyAndCommit(env, user, changes, anchors, message, extraFiles, 
     entries: []
   }));
   audit.entries = Array.isArray(audit.entries) ? audit.entries : [];
+  const oldAnchors = anchors ? await readJson(env, "data/anchors.json").catch(() => null) : null;
+  let cleanAnchors = null;
   if (anchors) {
     const clean = validateAnchors(anchors);
+    cleanAnchors = clean;
     files["data/anchors.json"] = serializePretty(clean);
     auditEntries.push({
       at: now,
       by: user.username,
       byId: user.id,
       action: "anchors",
-      ranks: clean.anchors.map(a => a.rank)
+      ranks: clean.anchors.map(a => a.rank),
+      changes: {
+        anchors: {
+          before: oldAnchors && Array.isArray(oldAnchors.anchors) ? oldAnchors.anchors : [],
+          after: clean.anchors
+        }
+      }
     });
   }
   if (applied > 0) {
@@ -653,6 +801,19 @@ async function applyAndCommit(env, user, changes, anchors, message, extraFiles, 
   files["data/audit.json"] = serializePretty(audit);
   if (extraFiles) Object.assign(files, extraFiles);
   const sha = await commitFiles(env, files, String(message || "Update values").slice(0, 120));
+  const lines = [];
+  for (const entry of auditEntries) {
+    if (entry.changes && entry.id) lines.push(...DiscordCardLines(entry, byId.get(entry.id)));
+  }
+  if (cleanAnchors) lines.push(...anchorsDiffLines(oldAnchors, cleanAnchors));
+  const extraMentions = [];
+  for (const e of extra) {
+    if (e && e.action === "approve" && e.proposalBy) {
+      lines.unshift(`Proposal by ${e.proposalById ? `<@${e.proposalById}>` : e.proposalBy} (${e.proposalBy})`);
+      if (e.proposalById) extraMentions.push(String(e.proposalById));
+    }
+  }
+  await notifyDiscord(env, user, message, lines, extraMentions);
   return {
     sha,
     applied

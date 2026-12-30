@@ -4,6 +4,9 @@
   var API = String(CFG.apiBase || "").replace(/\/+$/, "");
   var PATHS = CFG.paths || {};
   var LIMITS = CFG.limits || {};
+  var POINTS = CFG.points || {};
+  var POINT_TIERS = Array.isArray(POINTS.tiers) ? POINTS.tiers : [];
+  var POINTS_SCALE = Number(POINTS.averageRareSiteValue) > 0 ? Number(POINTS.averageRareValue) / Number(POINTS.averageRareSiteValue) : null;
   var TIER_ORDER = [ "Apex", "Mythic", "Legendary", "Epic", "Rare", "Uncommon", "Common", "Limited" ];
   var MAX_AUDIT = Number(LIMITS.maxAuditEntries) || 500;
   var TOKEN_KEY = "dg.editor.token";
@@ -141,9 +144,21 @@
     var seeds = { Apex: 10, Mythic: 9, Legendary: 8, Epic: 7, Rare: 5, Uncommon: 3, Common: 1 };
     return seeds[tier] != null ? seeds[tier] : null;
   }
+  function isPointTier(card) {
+    return !!card && POINT_TIERS.indexOf(card.tier) !== -1;
+  }
+  function pointValue(card) {
+    var p = num(card.officialValue);
+    return p == null || POINTS_SCALE == null ? null : p * POINTS_SCALE;
+  }
   function displayValue(card) {
     if (!card) return null;
+    if (isPointTier(card) && card.valueSource !== "manual") {
+      var pv = pointValue(card);
+      if (pv != null) return pv;
+    }
     if (card.valueOverride != null) return num(card.valueOverride);
+    if (isPointTier(card)) return pointValue(card);
     return curveValue(card.rank);
   }
   function holoOf(card) {
@@ -981,7 +996,7 @@
       type: "number",
       step: "0.001",
       min: "0",
-      placeholder: "blank = curve",
+      placeholder: isPointTier(card) ? "blank = site-point default" : "blank = curve",
       value: card.valueOverride != null ? String(card.valueOverride) : ""
     });
     var holoInput = h("input", {
@@ -1199,7 +1214,7 @@
       type: "number",
       step: "0.001",
       min: "0",
-      placeholder: "blank = use curve",
+      placeholder: isPointTier(card) ? "blank = site-point default" : "blank = use curve",
       value: card.valueOverride != null ? String(card.valueOverride) : ""
     });
     var holoInput = h("input", {
@@ -1997,8 +2012,17 @@
     if (by === "sheet" || by === "import") return "sheet sync";
     return "@" + by;
   }
-  function changelogValue(v) {
-    return v == null ? "curve" : fmtValue(v);
+  function changelogValue(v, card) {
+    if (v != null) return fmtValue(v);
+    if (card && isPointTier(card)) {
+      var pv = pointValue(card);
+      return pv == null ? "N/A" : fmtValue(pv);
+    }
+    return "curve";
+  }
+  function clip(s) {
+    s = String(s == null ? "" : s);
+    return s.length > 80 ? s.slice(0, 77) + "..." : s;
   }
   function changelogHolo(v) {
     return v == null ? "3x" : fmtValue(v);
@@ -2009,14 +2033,19 @@
   function changelogPrice(v) {
     return v ? priceLabel(v) : "none";
   }
-  function changeLines(name, changes) {
+  function changeLines(name, changes, card, before) {
     var lines = [];
-    if (changes.value) lines.push("Changed Value of " + name + ": " + changelogValue(changes.value.from) + " -> " + changelogValue(changes.value.to));
+    if (changes.value) lines.push("Changed Value of " + name + ": " + changelogValue(changes.value.from, card) + " -> " + changelogValue(changes.value.to, card));
     if (changes.holo) lines.push("Changed Holo of " + name + ": " + changelogHolo(changes.holo.from) + " -> " + changelogHolo(changes.holo.to));
     if (changes.demand) lines.push("Changed Demand of " + name + ": " + changelogDemand(changes.demand.from) + " -> " + changelogDemand(changes.demand.to));
     if (changes.holoDemand) lines.push("Changed Holo Demand of " + name + ": " + changelogDemand(changes.holoDemand.from) + " -> " + changelogDemand(changes.holoDemand.to));
     if (changes.priceStatus) lines.push("Changed Price of " + name + ": " + changelogPrice(changes.priceStatus.from) + " -> " + changelogPrice(changes.priceStatus.to));
-    if (changes.note) lines.push("Updated Note for " + name);
+    if (changes.note) {
+      var oldNote = before && before.note ? String(before.note) : "";
+      var newNote = card && card.note ? String(card.note) : "";
+      lines.push("Updated Note for " + name + (oldNote || newNote ? ": \"" + clip(oldNote) + "\" -> \"" + clip(newNote) + "\"" : ""));
+    }
+    if (changes.confirmed) lines.push("Confirmed " + name);
     return lines;
   }
   function fmtDateTime(ms) {
@@ -2033,7 +2062,7 @@
     var body = $("#changelogBody");
     body.textContent = "";
     var entries = (state.audit.entries || []).filter(function(e) {
-      return e && e.changes && (e.changes.value || e.changes.holo || e.changes.demand || e.changes.holoDemand || e.changes.priceStatus || e.changes.note);
+      return e && ((e.changes && (e.changes.value || e.changes.holo || e.changes.demand || e.changes.holoDemand || e.changes.priceStatus || e.changes.note || e.changes.confirmed)) || e.action === "scale");
     });
     if (!entries.length) {
       body.append(h("p", {
@@ -2047,7 +2076,9 @@
         return x.id === e.id;
       });
       var name = e.name || (card && card.name) || "Card";
-      var lines = changeLines(name, e.changes);
+      var lines;
+      if (e.action === "scale") lines = [ e.note || "Scaled the point tiers." ];
+      else lines = changeLines(name, e.changes, card, e.before);
       if (!lines.length) return;
       var at = e.at || (card && card.updatedAt) || null;
       body.append(h("div", {
@@ -2112,7 +2143,7 @@
           class: "audit-item"
         }, h("strong", {
           text: e.by || "unknown"
-        }), " · ", e.action === "propose" ? "proposal" : e.action === "suggest" ? "suggestion" : e.action === "approve" ? "approval" : e.action === "reject" ? "rejection" : e.action === "block" ? "block" : e.action === "roles" ? "roles" : e.action === "anchors" ? "anchors" : e.name || e.id, " · " + timeAgo(e.at)));
+        }), " · ", e.action === "scale" ? "scale" : e.action === "propose" ? "proposal" : e.action === "suggest" ? "suggestion" : e.action === "approve" ? "approval" : e.action === "reject" ? "rejection" : e.action === "block" ? "block" : e.action === "roles" ? "roles" : e.action === "anchors" ? "anchors" : e.name || e.id, " · " + timeAgo(e.at)));
       });
     }
     return box;
@@ -2646,7 +2677,7 @@
         renderAll();
         if (justSignedIn) {
           if (state.auth.role === "viewer") {
-            toast("Signed in as " + state.auth.username + ", but you are not on the editor list. Send your Discord ID to vxef.", "error");
+            toast("Signed in as " + state.auth.username + ", but you are not on the editor list. Send your Discord ID to vxefexv.", "error");
           } else {
             toast("Signed in as " + state.auth.username + " (" + state.auth.role + ").", "ok");
           }

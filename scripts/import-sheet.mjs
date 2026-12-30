@@ -2,7 +2,7 @@ import { readFile, writeFile } from "node:fs/promises";
 
 import path from "node:path";
 
-import { ROOT, readJson, writeJson, writeJsonLines } from "./lib.mjs";
+import { ROOT, POINT_TIERS, readJson, writeJson, writeJsonLines } from "./lib.mjs";
 
 const SHEET_ID = "1zSUN6pZ-kzTptvaG_gEPOAkldx38Qwuv16_4iNqG1d0";
 
@@ -168,9 +168,10 @@ for (const row of sheetRows) {
     }
   }
   if (!card) continue;
+  const pointTier = POINT_TIERS.includes(card.tier);
   const manual = card.valueSource === "manual" || card.demandSource === "manual" || card.holoDemandSource === "manual" || card.priceStatus != null || (card.valueOverride != null && card.valueSource !== "sheet") || (card.holoOverride != null && card.valueSource !== "sheet") || (card.demand != null && card.demandSource !== "sheet" && card.demandSource !== "seed") || (card.holoDemand != null && card.holoDemandSource !== "sheet");
   let sheetUnits = null;
-  if (row.value != null) {
+  if (row.value != null && !pointTier) {
     sheetUnits = unit(row.value);
     numericCards.push({
       card,
@@ -178,6 +179,19 @@ for (const row of sheetRows) {
     });
   }
   if (manual) continue;
+  if (pointTier) {
+    if (row.demand != null) {
+      card.demand = row.demand;
+      card.demandSource = "sheet";
+      demands++;
+    }
+    if (row.holoDemand != null) {
+      card.holoDemand = row.holoDemand;
+      card.holoDemandSource = "sheet";
+      holoDemands++;
+    }
+    continue;
+  }
   const beforeValue = card.valueOverride == null ? null : card.valueOverride;
   const beforeHolo = card.holoOverride == null ? null : card.holoOverride;
   const beforeDemand = card.demand == null ? null : card.demand;

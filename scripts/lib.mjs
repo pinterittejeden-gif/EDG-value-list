@@ -14,6 +14,8 @@ export const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 
 
 export const TIER_ORDER = [ "Apex", "Mythic", "Legendary", "Epic", "Rare", "Uncommon", "Common" ];
 
+export const POINT_TIERS = [ "Rare", "Uncommon", "Common" ];
+
 export const DEMAND_SEED = {
   Apex: 10,
   Mythic: 9,

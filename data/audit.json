@@ -2,6 +2,25 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798649984603,
+      "by": "vxefexv",
+      "byId": "1407440985205641309",
+      "action": "scale",
+      "name": "Rare / Uncommon / Common",
+      "tiers": [
+        "Rare",
+        "Uncommon",
+        "Common"
+      ],
+      "averageRareSiteValue": 112.0625,
+      "averageRareValue": 0.06,
+      "factor": 0.0005354155047406581,
+      "clearedValueOverrides": 304,
+      "clearedHoloOverrides": 8,
+      "touchedCards": 304,
+      "note": "Rare, Uncommon and Common now default to site value * (0.06 / 112.0625). The mean rare site value is 112.0625 (110 is the most common), so the mean rare EDG is 0.06. Cleared 304 old value overrides and 8 holo overrides on those tiers. Top tiers unchanged."
+    },
+    {
       "at": 1798649478281,
       "id": "c586d155-f78c-43f6-933c-3c11c4aa6600",
       "name": "poocubed",
@@ -10868,35 +10887,6 @@
         "holoDemand": 5,
         "priceStatus": "fair",
         "note": "An epic card used to trade legendaries. also used in alot of trading for holos",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1797760379345,
-      "id": "db14f08e-b813-475f-8518-6cdcd7db20b9",
-      "name": "BLAZEIT",
-      "changes": {
-        "value": {
-          "from": 0.31,
-          "to": 0.25
-        },
-        "holo": {
-          "from": null,
-          "to": 1
-        },
-        "holoDemand": {
-          "from": 6,
-          "to": 7
-        }
-      },
-      "before": {
-        "valueOverride": 0.31,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 6,
-        "priceStatus": "fair",
-        "note": "",
         "confirmed": true
       },
       "by": "vxef"

@@ -19,5 +19,10 @@ window.DG_CONFIG = {
   limits: {
     maxAuditEntries: 500,
     maxCommitRetries: 2
+  },
+  points: {
+    tiers: ["Rare", "Uncommon", "Common"],
+    averageRareSiteValue: 112.0625,
+    averageRareValue: 0.06
   }
 };

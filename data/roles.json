@@ -1,7 +1,9 @@
 {
   "schema": 2,
   "note": "Discord user IDs only. The owner is always recognised by the Worker OWNER_USERNAMES / OWNER_DISCORD_IDS too.",
-  "owner": [],
+  "owner": [
+    "1407440985205641309"
+  ],
   "admins": [
     "908366777417891921"
   ],
