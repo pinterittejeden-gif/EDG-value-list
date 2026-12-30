@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798647527084,
+      "id": "9d96d090-5022-4cde-801d-72e03e0b1a1b",
+      "name": "Defeated Circles",
+      "changes": {
+        "holo": {
+          "from": 3.5,
+          "to": 3.6
+        }
+      },
+      "before": {
+        "valueOverride": 1,
+        "holoOverride": 3.5,
+        "demand": 6,
+        "holoDemand": 8,
+        "priceStatus": "fair",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798647470012,
       "id": "298bb7f4-38e4-4376-b8b6-8659cf2d2c00",
       "name": "Anathema",
@@ -11015,45 +11036,6 @@
         "priceStatus": "over",
         "note": "new card, extremely inflated",
         "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1795287218383,
-      "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
-      "name": "METROPOLIS",
-      "changes": {
-        "value": {
-          "from": null,
-          "to": 3.3
-        },
-        "holo": {
-          "from": null,
-          "to": 11
-        },
-        "demand": {
-          "from": null,
-          "to": 9
-        },
-        "holoDemand": {
-          "from": null,
-          "to": 10
-        },
-        "priceStatus": {
-          "from": null,
-          "to": "over"
-        },
-        "note": true,
-        "confirmed": true
-      },
-      "before": {
-        "valueOverride": null,
-        "holoOverride": null,
-        "demand": null,
-        "holoDemand": null,
-        "priceStatus": null,
-        "note": "",
-        "confirmed": false
       },
       "by": "vxef"
     }
