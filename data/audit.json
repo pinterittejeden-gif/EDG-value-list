@@ -2,6 +2,14 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798661987842,
+      "by": "j_lord57",
+      "byId": "1521625550228033777",
+      "action": "suggest",
+      "proposal": "84ef5607-a5f3-49b2-958e-9c100e9b0d29",
+      "count": 1
+    },
+    {
       "at": 1798657411919,
       "id": "b0b509de-4eed-4415-b419-a02abdc481c1",
       "name": "Tidal Wave",
@@ -10807,35 +10815,6 @@
         "holoDemand": 3,
         "priceStatus": "under",
         "note": "An epic card used to trade legendaries\nrandom level never heard of it",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1797760379345,
-      "id": "7081880b-fe8c-4d3f-8557-a895b7aee521",
-      "name": "Snowbound",
-      "changes": {
-        "value": {
-          "from": 0.348,
-          "to": 0.25
-        },
-        "holo": {
-          "from": null,
-          "to": 1
-        },
-        "demand": {
-          "from": 7,
-          "to": 5
-        }
-      },
-      "before": {
-        "valueOverride": 0.348,
-        "holoOverride": null,
-        "demand": 7,
-        "holoDemand": 7,
-        "priceStatus": "fair",
-        "note": "doggie, trick, diamond beat ts",
         "confirmed": true
       },
       "by": "vxef"
