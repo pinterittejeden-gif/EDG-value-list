@@ -2,6 +2,27 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798647991995,
+      "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
+      "name": "Green Bullet",
+      "changes": {
+        "priceStatus": {
+          "from": "under",
+          "to": "fair"
+        }
+      },
+      "before": {
+        "valueOverride": 3.5,
+        "holoOverride": 13,
+        "demand": 6,
+        "holoDemand": 7,
+        "priceStatus": "under",
+        "note": "",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798647976223,
       "id": "c32b8cbb-ada5-456e-b1c9-a4e091fe3e72",
       "name": "Green Bullet",
@@ -10992,31 +11013,6 @@
         "holoOverride": 0.176,
         "demand": 4,
         "holoDemand": 4,
-        "priceStatus": null,
-        "note": "plane = map",
-        "confirmed": true
-      },
-      "by": "zrissy"
-    },
-    {
-      "at": 1795364550362,
-      "id": "c0104eeb-f24e-431a-b070-6931d1e8adfe",
-      "name": "plane map (Solo)",
-      "changes": {
-        "demand": {
-          "from": 6,
-          "to": 4
-        },
-        "holoDemand": {
-          "from": 7,
-          "to": 4
-        }
-      },
-      "before": {
-        "valueOverride": 0.0588,
-        "holoOverride": 0.176,
-        "demand": 6,
-        "holoDemand": 7,
         "priceStatus": null,
         "note": "plane = map",
         "confirmed": true
