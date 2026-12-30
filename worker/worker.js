@@ -697,7 +697,7 @@ function rolesDiffLines(before, after) {
 }
 
 async function notifyDiscord(env, user, summary, lines, extraMentions = []) {
-  const url = env.DISCORD_WEBHOOK_URL;
+  const url = String(env.DISCORD_WEBHOOK_URL || "").replace(/^\uFEFF/, "").trim();
   if (!url) return;
   const mention = user && user.id ? `<@${user.id}>` : "";
   const who = [ mention, user && user.username ? `(${user.username})` : "" ].filter(Boolean).join(" ");
@@ -730,6 +730,7 @@ async function notifyDiscord(env, user, summary, lines, extraMentions = []) {
         if (!res.ok) throw new Error("webhook HTTP " + res.status);
         break;
       } catch (err) {
+        console.error("discord webhook error: " + (err && err.message ? err.message : String(err)));
         if (attempt === 3) break;
         await new Promise(r => setTimeout(r, 600 * (attempt + 1)));
       }
