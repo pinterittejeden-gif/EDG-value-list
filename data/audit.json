@@ -2,6 +2,36 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798647591561,
+      "id": "5a7db296-3286-4056-8ed6-5dd92658125f",
+      "name": "METROPOLIS",
+      "changes": {
+        "value": {
+          "from": 1,
+          "to": 0.9
+        },
+        "holo": {
+          "from": 3.5,
+          "to": 3.3
+        },
+        "priceStatus": {
+          "from": "over",
+          "to": "fair"
+        },
+        "note": true
+      },
+      "before": {
+        "valueOverride": 1,
+        "holoOverride": 3.5,
+        "demand": 7,
+        "holoDemand": 8,
+        "priceStatus": "over",
+        "note": "slightly overpriced as it still has less cards in circulation then most other legendary cards",
+        "confirmed": true
+      },
+      "by": "gmo7"
+    },
+    {
       "at": 1798647569506,
       "id": "f3dd5ead-dda4-415c-affb-2308dd09a0d4",
       "name": "GRIEF",
@@ -10983,27 +11013,6 @@
         "holoDemand": 6,
         "priceStatus": "under",
         "note": "",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1795287417657,
-      "id": "ae0be266-2806-4af8-9cb1-d962a8a83010",
-      "name": "Based After Based",
-      "changes": {
-        "value": {
-          "from": 0.6,
-          "to": 0.7
-        }
-      },
-      "before": {
-        "valueOverride": 0.6,
-        "holoOverride": 2.9,
-        "demand": 5,
-        "holoDemand": 7,
-        "priceStatus": "fair",
-        "note": "falls out of legendary soon. somewhat better than cognitohazard by a tiny margin",
         "confirmed": true
       },
       "by": "vxef"
