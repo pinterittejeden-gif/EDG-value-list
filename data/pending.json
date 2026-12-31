@@ -2,6 +2,34 @@
   "schema": 1,
   "proposals": [
     {
+      "id": "1cc0010c-0d4c-4095-879e-d4891ce64aa9",
+      "at": 1798692867904,
+      "by": "chihangplays",
+      "byId": "1014338336942456912",
+      "kind": "suggestion",
+      "reason": "More and more people has dajski",
+      "message": "More and more people has dajski",
+      "changes": [
+        {
+          "id": "581d8714-28e4-4f11-ab8a-e7ebcbd76b2e",
+          "fields": [
+            "valueOverride",
+            "demand",
+            "holoDemand",
+            "priceStatus",
+            "note"
+          ],
+          "valueOverride": 0.4,
+          "holoOverride": null,
+          "demand": 8,
+          "holoDemand": 9,
+          "priceStatus": "fair",
+          "note": ""
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "6a706f3c-5f1f-4042-a140-a9250ec15a04",
       "at": 1798683629247,
       "by": "koakaiedits_52716",

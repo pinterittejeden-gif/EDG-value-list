@@ -2,6 +2,14 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798692867904,
+      "by": "chihangplays",
+      "byId": "1014338336942456912",
+      "action": "suggest",
+      "proposal": "1cc0010c-0d4c-4095-879e-d4891ce64aa9",
+      "count": 1
+    },
+    {
       "at": 1798683629247,
       "by": "koakaiedits_52716",
       "byId": "1552177843125878796",
@@ -10728,39 +10736,6 @@
         "holoDemand": 6,
         "priceStatus": "fair",
         "note": "level known for chokepoints",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1797760379345,
-      "id": "99bfbecd-4821-4914-85fd-dd0bb613510e",
-      "name": "Silentlocked",
-      "changes": {
-        "value": {
-          "from": 0.63,
-          "to": 0.25
-        },
-        "holo": {
-          "from": 2,
-          "to": 1
-        },
-        "demand": {
-          "from": 7,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": 6,
-          "to": 7
-        }
-      },
-      "before": {
-        "valueOverride": 0.63,
-        "holoOverride": 2,
-        "demand": 7,
-        "holoDemand": 6,
-        "priceStatus": "fair",
-        "note": "Deadlocked remake, crazy level",
         "confirmed": true
       },
       "by": "vxef"
