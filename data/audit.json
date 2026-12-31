@@ -2,6 +2,14 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798683629247,
+      "by": "koakaiedits_52716",
+      "byId": "1552177843125878796",
+      "action": "suggest",
+      "proposal": "6a706f3c-5f1f-4042-a140-a9250ec15a04",
+      "count": 1
+    },
+    {
       "at": 1798662118553,
       "by": "j_lord57",
       "byId": "1521625550228033777",
@@ -10753,39 +10761,6 @@
         "holoDemand": 6,
         "priceStatus": "fair",
         "note": "Deadlocked remake, crazy level",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1797760379345,
-      "id": "cfb5fb27-a0d8-48bc-8ed9-bae291e24f1a",
-      "name": "Eyes in the Water",
-      "changes": {
-        "value": {
-          "from": 0.6,
-          "to": 0.25
-        },
-        "holo": {
-          "from": null,
-          "to": 1
-        },
-        "demand": {
-          "from": 6,
-          "to": 5
-        },
-        "holoDemand": {
-          "from": 6,
-          "to": 7
-        }
-      },
-      "before": {
-        "valueOverride": 0.6,
-        "holoOverride": null,
-        "demand": 6,
-        "holoDemand": 6,
-        "priceStatus": "fair",
-        "note": "",
         "confirmed": true
       },
       "by": "vxef"
