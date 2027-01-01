@@ -2,6 +2,14 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798817926834,
+      "by": "ignotus6043_33792",
+      "byId": "1155136419543666688",
+      "action": "suggest",
+      "proposal": "90847220-2ff9-4ba3-83ab-0823467e27f5",
+      "count": 1
+    },
+    {
       "at": 1798815429537,
       "by": "import",
       "action": "sheet-import",
@@ -10639,39 +10647,6 @@
         "holoDemand": 6,
         "priceStatus": "under",
         "note": "unknown and niche level",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1797760379345,
-      "id": "a7dce4c2-1503-4a62-94b5-15afaf40e0dc",
-      "name": "Prismline",
-      "changes": {
-        "value": {
-          "from": 0.312,
-          "to": 0.25
-        },
-        "holo": {
-          "from": null,
-          "to": 1
-        },
-        "holoDemand": {
-          "from": 6,
-          "to": 7
-        },
-        "priceStatus": {
-          "from": "under",
-          "to": "fair"
-        }
-      },
-      "before": {
-        "valueOverride": 0.312,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 6,
-        "priceStatus": "under",
-        "note": "preety niche level",
         "confirmed": true
       },
       "by": "vxef"

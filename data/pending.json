@@ -2,6 +2,31 @@
   "schema": 1,
   "proposals": [
     {
+      "id": "90847220-2ff9-4ba3-83ab-0823467e27f5",
+      "at": 1798817926834,
+      "by": "ignotus6043_33792",
+      "byId": "1155136419543666688",
+      "kind": "suggestion",
+      "reason": "Don't see why this should be 1.5x higher (0.3) if it's only slightly more wanted (saying as someone with 46 copies)",
+      "message": "Don't see why this should be 1.5x higher (0.3) if it's only slightly more wanted (saying as someone with 46 copies)",
+      "changes": [
+        {
+          "id": "21bb5019-d59c-4f9b-94de-281cf4b0ced7",
+          "fields": [
+            "valueOverride",
+            "note"
+          ],
+          "valueOverride": 0.25,
+          "holoOverride": 1.2,
+          "demand": 6,
+          "holoDemand": 8,
+          "priceStatus": "fair",
+          "note": ""
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "99329a88-e6e3-495a-9f33-1736902bbc8e",
       "at": 1798804674604,
       "by": "xboxninjaytt_99605",
