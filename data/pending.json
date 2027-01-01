@@ -2,6 +2,30 @@
   "schema": 1,
   "proposals": [
     {
+      "id": "84d03bc3-c2a3-4399-991d-a66f90404955",
+      "at": 1798804548877,
+      "by": "xboxninjaytt_99605",
+      "byId": "1406219330185724024",
+      "kind": "suggestion",
+      "reason": "Because I found many players who were willing to give me Antarctic Lights with lower price (just my opinion)",
+      "message": "Because I found many players who were willing to give me Antarctic Lights with lower price (just my opinion)",
+      "changes": [
+        {
+          "id": "b55de8a2-94d8-41c1-a933-17124e4461e9",
+          "fields": [
+            "demand"
+          ],
+          "valueOverride": 3.2,
+          "holoOverride": 11.5,
+          "demand": 5,
+          "holoDemand": 8,
+          "priceStatus": "fair",
+          "note": "not getting out of the top 10 soon"
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "1cc0010c-0d4c-4095-879e-d4891ce64aa9",
       "at": 1798692867904,
       "by": "chihangplays",

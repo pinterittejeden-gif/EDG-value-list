@@ -2,6 +2,14 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798804548877,
+      "by": "xboxninjaytt_99605",
+      "byId": "1406219330185724024",
+      "action": "suggest",
+      "proposal": "84d03bc3-c2a3-4399-991d-a66f90404955",
+      "count": 1
+    },
+    {
       "at": 1798692867904,
       "by": "chihangplays",
       "byId": "1014338336942456912",
@@ -10707,35 +10715,6 @@
         "holoDemand": 4,
         "priceStatus": "fair",
         "note": "preety niche level, i didnt know if this level existed or nah",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1797760379345,
-      "id": "70810896-8147-445f-82d0-028cce2297da",
-      "name": "Master of Puppets",
-      "changes": {
-        "value": {
-          "from": 0.32,
-          "to": 0.25
-        },
-        "holo": {
-          "from": null,
-          "to": 1
-        },
-        "holoDemand": {
-          "from": 6,
-          "to": 7
-        }
-      },
-      "before": {
-        "valueOverride": 0.32,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 6,
-        "priceStatus": "fair",
-        "note": "level known for chokepoints",
         "confirmed": true
       },
       "by": "vxef"
