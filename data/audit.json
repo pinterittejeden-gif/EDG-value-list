@@ -2,6 +2,14 @@
   "schema": 1,
   "entries": [
     {
+      "at": 1798804674604,
+      "by": "xboxninjaytt_99605",
+      "byId": "1406219330185724024",
+      "action": "suggest",
+      "proposal": "99329a88-e6e3-495a-9f33-1736902bbc8e",
+      "count": 1
+    },
+    {
       "at": 1798804548877,
       "by": "xboxninjaytt_99605",
       "byId": "1406219330185724024",
@@ -10686,35 +10694,6 @@
         "holoDemand": 7,
         "priceStatus": "over",
         "note": "People know it becayse it was the hardest level with the letter \"C\" at the begining",
-        "confirmed": true
-      },
-      "by": "vxef"
-    },
-    {
-      "at": 1797760379345,
-      "id": "61ade6ee-e274-45b9-9537-3362259f8625",
-      "name": "The Salt Factory",
-      "changes": {
-        "value": {
-          "from": 0.333,
-          "to": 0.25
-        },
-        "holo": {
-          "from": null,
-          "to": 1
-        },
-        "holoDemand": {
-          "from": 4,
-          "to": 7
-        }
-      },
-      "before": {
-        "valueOverride": 0.333,
-        "holoOverride": null,
-        "demand": 5,
-        "holoDemand": 4,
-        "priceStatus": "fair",
-        "note": "preety niche level, i didnt know if this level existed or nah",
         "confirmed": true
       },
       "by": "vxef"

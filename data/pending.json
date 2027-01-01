@@ -2,6 +2,32 @@
   "schema": 1,
   "proposals": [
     {
+      "id": "99329a88-e6e3-495a-9f33-1736902bbc8e",
+      "at": 1798804674604,
+      "by": "xboxninjaytt_99605",
+      "byId": "1406219330185724024",
+      "kind": "suggestion",
+      "reason": "Because December is a new card and a lot of people want it for 100% completion",
+      "message": "Because December is a new card and a lot of people want it for 100% completion",
+      "changes": [
+        {
+          "id": "023a0424-71a2-444b-9d41-342855f6f78f",
+          "fields": [
+            "demand",
+            "holoDemand",
+            "priceStatus"
+          ],
+          "valueOverride": null,
+          "holoOverride": null,
+          "demand": 2,
+          "holoDemand": 3,
+          "priceStatus": "fair",
+          "note": ""
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "84d03bc3-c2a3-4399-991d-a66f90404955",
       "at": 1798804548877,
       "by": "xboxninjaytt_99605",
