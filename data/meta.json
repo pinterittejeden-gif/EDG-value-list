@@ -1,11 +1,27 @@
 {
   "schema": 1,
-  "syncedAt": 1798623528792,
-  "generatedAt": 1798657411919,
-  "total": 1688,
-  "confirmed": 1688,
+  "syncedAt": 1798797485846,
+  "generatedAt": 1798815429564,
+  "total": 1689,
+  "confirmed": 1689,
   "pending": 0,
   "valued": 106,
-  "demandSet": 1683,
-  "revision": 611
+  "demandSet": 1684,
+  "revision": 613,
+  "updatedAt": 1798815418089,
+  "pages": 9,
+  "lastChange": {
+    "added": 1,
+    "updated": 0,
+    "touched": 1683
+  },
+  "sheetImport": {
+    "url": "https://docs.google.com/spreadsheets/d/1zSUN6pZ-kzTptvaG_gEPOAkldx38Qwuv16_4iNqG1d0/edit?gid=0#gid=0",
+    "unitValue": 775,
+    "priced": 0,
+    "holoPriced": 0,
+    "demands": 0,
+    "holoDemands": 0,
+    "at": 1798815429564
+  }
 }
